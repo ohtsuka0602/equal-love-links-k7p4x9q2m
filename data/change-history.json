@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-11-28T14:46:04.246Z",
+    "checkedAt": "2026-11-28T20:44:11.767Z",
     "updatedAt": "2026-11-28T02:44:05.878Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -8,26 +8,6 @@
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/10685": {
-        "hash": "480bef0994937ceb6e7f97dbfcfe800a2cb3297bbc5b17fcab7367310b58baec",
-        "item": {
-          "title": "テレビ朝日「アイ=ラブ！げーみんぐ ...",
-          "date": "2026-11-28",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10685",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12487": {
-        "hash": "0becc46c2437593de2d32097c67bd50e8ddaab1e86c440842efd17af1c817567",
-        "item": {
-          "title": "日本テレビ系「ベストアーティスト 2...",
-          "date": "2026-11-28",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12487",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12267": {
         "hash": "dae57f480f4f2a39977eb99135a08fa4d9cbf1f0def5b5ed2e0ec53e56c015f2",
         "item": {
