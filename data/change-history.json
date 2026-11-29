@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-11-29T10:58:43.147Z",
-    "updatedAt": "2026-11-29T10:58:43.147Z",
+    "checkedAt": "2026-11-29T14:44:49.175Z",
+    "updatedAt": "2026-11-29T14:44:49.175Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -152,6 +152,22 @@
       }
     },
     "youtube": {
+      "FefRNzUE97I": {
+        "hash": "2434ef9425e2a7374b5b9f025ccaa415c8137399d2f9b915e5aa7689a0ff4e92",
+        "item": {
+          "videoId": "FefRNzUE97I",
+          "title": "【蟹旅行】富山に初上陸！🦀地元グルメを食べ飲み歩きで大優勝！！！🍺【珍道中】",
+          "url": "https://www.youtube.com/watch?v=FefRNzUE97I",
+          "thumbnail": "https://i.ytimg.com/vi/FefRNzUE97I/maxresdefault.jpg",
+          "publishedAt": "2026-11-29T11:30:13Z",
+          "channelId": "UC0r-2f003yXdV5En7qHlrGw",
+          "channelName": "つんはしご",
+          "sourceName": "諸橋 沙夏",
+          "memberNames": [
+            "諸橋 沙夏"
+          ]
+        }
+      },
       "TqBbNKi_-f8": {
         "hash": "c99a9c4ae2e154366510b8f669f39a214e05114f85ebf8b85781ed8d40397c93",
         "item": {
@@ -208,22 +224,6 @@
           "url": "https://www.youtube.com/watch?v=1riE18NmNgw",
           "thumbnail": "https://i.ytimg.com/vi/1riE18NmNgw/maxresdefault.jpg",
           "publishedAt": "2026-11-14T04:00:21Z",
-          "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
-          "channelName": "みりにゃと申します。",
-          "sourceName": "大谷 映美里",
-          "memberNames": [
-            "大谷 映美里"
-          ]
-        }
-      },
-      "dugXInNnJUE": {
-        "hash": "1ea64c94aba2dbcc52ad8829f84a18c09e38558a50878c8e3502a41e3dfc78e2",
-        "item": {
-          "videoId": "dugXInNnJUE",
-          "title": "サッポロ一番塩らーめんアレンジにときめくみりにゃ #shorts",
-          "url": "https://www.youtube.com/watch?v=dugXInNnJUE",
-          "thumbnail": "https://i.ytimg.com/vi/dugXInNnJUE/maxresdefault.jpg",
-          "publishedAt": "2026-11-12T03:22:08Z",
           "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
           "channelName": "みりにゃと申します。",
           "sourceName": "大谷 映美里",
@@ -447,6 +447,20 @@
     }
   },
   "history": [
+    {
+      "id": "youtube:added:FefRNzUE97I:2434ef9425e2",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-11-29T14:44:49.175Z",
+      "title": "【蟹旅行】富山に初上陸！🦀地元グルメを食べ飲み歩きで大優勝！！！🍺【珍道中】",
+      "url": "https://www.youtube.com/watch?v=FefRNzUE97I",
+      "date": "2026-11-29T11:30:13Z",
+      "category": "",
+      "memberNames": [
+        "諸橋 沙夏"
+      ],
+      "sourceName": "諸橋 沙夏"
+    },
     {
       "id": "youtube:added:TqBbNKi_-f8:c99a9c4ae2e1",
       "type": "youtube",
@@ -1646,18 +1660,6 @@
       "category": "",
       "memberNames": [],
       "sourceName": "=LOVE オフィシャル"
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12381:271a21ea8ad1",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-02T02:45:02.657Z",
-      "title": "フジテレビ系「めざましテレビ」※髙松...",
-      "url": "https://equal-love.jp/schedule/detail/12381",
-      "date": "2026-11-04",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
     }
   ]
 }
