@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-11-29T20:45:43.064Z",
+    "checkedAt": "2026-11-29T20:46:33.279Z",
     "updatedAt": "2026-11-29T14:44:49.175Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -8,36 +8,6 @@
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12309": {
-        "hash": "383738355f10df883d7a58da9f8f2bcdf653cef436b2cc7c6660b1bd8cd2202a",
-        "item": {
-          "title": "FM NACK5『＝LOVE大場花菜...",
-          "date": "2026-11-29",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12309",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/11191": {
-        "hash": "233e5952aa5a2893e9e7e0aec21e3b5742529bae3d4650fc00d7cafe3848c3c8",
-        "item": {
-          "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
-          "date": "2026-11-29",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/11191",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12267": {
-        "hash": "dae57f480f4f2a39977eb99135a08fa4d9cbf1f0def5b5ed2e0ec53e56c015f2",
-        "item": {
-          "title": "AT-X「マヂラブ・野口衣織のマヂで...",
-          "date": "2026-11-29",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12267",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/10453": {
         "hash": "badc0226127eab6a81246d096041883e987864c08e3579034ee8bee36f46ecb3",
         "item": {
