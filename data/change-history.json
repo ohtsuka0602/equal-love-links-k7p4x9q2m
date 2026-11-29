@@ -1,13 +1,33 @@
 {
   "meta": {
-    "checkedAt": "2026-11-28T21:53:29.399Z",
-    "updatedAt": "2026-11-28T02:44:05.878Z",
+    "checkedAt": "2026-11-29T02:44:11.627Z",
+    "updatedAt": "2026-11-29T02:44:11.627Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
+      "https://equal-love.jp/schedule/detail/12309": {
+        "hash": "383738355f10df883d7a58da9f8f2bcdf653cef436b2cc7c6660b1bd8cd2202a",
+        "item": {
+          "title": "FM NACK5『＝LOVE大場花菜...",
+          "date": "2026-11-29",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12309",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/11191": {
+        "hash": "233e5952aa5a2893e9e7e0aec21e3b5742529bae3d4650fc00d7cafe3848c3c8",
+        "item": {
+          "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
+          "date": "2026-11-29",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/11191",
+          "category": "メディア"
+        }
+      },
       "https://equal-love.jp/schedule/detail/12267": {
         "hash": "dae57f480f4f2a39977eb99135a08fa4d9cbf1f0def5b5ed2e0ec53e56c015f2",
         "item": {
@@ -427,6 +447,30 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12309:383738355f10",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-11-29T02:44:11.627Z",
+      "title": "FM NACK5『＝LOVE大場花菜...",
+      "url": "https://equal-love.jp/schedule/detail/12309",
+      "date": "2026-11-29",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/11191:233e5952aa5a",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-11-29T02:44:11.627Z",
+      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
+      "url": "https://equal-love.jp/schedule/detail/11191",
+      "date": "2026-11-29",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/10685:480bef099493",
       "type": "schedule",
@@ -1609,30 +1653,6 @@
       "title": "【出演情報】フジテレビ系「めざましテレビ」11月のマンスリーエンタメプレゼンターを髙松瞳が務めさせていただくことが決定！",
       "url": "https://sp.equal-love.jp/news/detail/12380",
       "date": "2026-11-02",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12368:4bcec45144aa",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-01T18:54:11.091Z",
-      "title": "読売テレビ・日本テレビ系全国ネット「...",
-      "url": "https://equal-love.jp/schedule/detail/12368",
-      "date": "2026-11-11",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10502:d82617ef4344",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-01T18:54:11.091Z",
-      "title": "SHOWROOM『＝LOVE 山本杏...",
-      "url": "https://equal-love.jp/schedule/detail/10502",
-      "date": "2026-11-12",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
