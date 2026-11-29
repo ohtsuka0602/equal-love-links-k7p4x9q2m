@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-11-29T02:45:46.760Z",
-    "updatedAt": "2026-11-29T02:44:11.627Z",
+    "checkedAt": "2026-11-29T08:45:08.830Z",
+    "updatedAt": "2026-11-29T08:45:08.830Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -50,6 +50,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/11720": {
+        "hash": "ba1dd15e140d93bc7be76413f59d5958a6e25497c1272138b4058786a0f8f549",
+        "item": {
+          "title": "【＝LOVE Official Fan Club】山本杏奈へのバースデーメッセージを募集♪",
+          "date": "2026-11-29",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/11720",
+          "category": "お知らせ"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12502": {
         "hash": "86083b8a3e6289e78a06660d752c926c290e8eeff0c1f69a742f58d06ba51010",
         "item": {
@@ -137,16 +147,6 @@
           "date": "2026-11-24",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12492",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12490": {
-        "hash": "cba5e38d6f7166d9abd6c1799ea6d5cbc5abe818612cf706408214ecc3f0fabf",
-        "item": {
-          "title": "【出演情報】日本テレビ「DayDay.」※齋藤樹愛羅、諸橋沙夏",
-          "date": "2026-11-24",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12490",
           "category": "メディア"
         }
       }
@@ -447,6 +447,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/11720:ba1dd15e140d",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-11-29T08:45:08.830Z",
+      "title": "【＝LOVE Official Fan Club】山本杏奈へのバースデーメッセージを募集♪",
+      "url": "https://sp.equal-love.jp/news/detail/11720",
+      "date": "2026-11-29",
+      "category": "お知らせ",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12309:383738355f10",
       "type": "schedule",
@@ -1641,18 +1653,6 @@
       "title": "フジテレビ系「めざましテレビ」※髙松...",
       "url": "https://equal-love.jp/schedule/detail/12382",
       "date": "2026-11-10",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12380:595d091bc8e3",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-01T23:53:52.171Z",
-      "title": "【出演情報】フジテレビ系「めざましテレビ」11月のマンスリーエンタメプレゼンターを髙松瞳が務めさせていただくことが決定！",
-      "url": "https://sp.equal-love.jp/news/detail/12380",
-      "date": "2026-11-02",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
