@@ -1,9 +1,21 @@
 {
   "meta": {
-    "checkedAt": "2026-11-30T08:45:17.307Z",
-    "updatedAt": "2026-11-30T02:47:11.597Z"
+    "checkedAt": "2026-11-30T12:17:24.999Z",
+    "updatedAt": "2026-11-30T12:17:24.999Z"
   },
   "news": [
+    {
+      "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」※＝LOVE",
+      "date": "2026-11-30",
+      "url": "https://sp.equal-love.jp/news/detail/12506",
+      "category": "メディア"
+    },
+    {
+      "title": "【出演情報】YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#4※野口衣織",
+      "date": "2026-11-30",
+      "url": "https://sp.equal-love.jp/news/detail/12500",
+      "category": "メディア"
+    },
     {
       "title": "【出演情報】TBS系「ラヴィット！」※齋藤樹愛羅",
       "date": "2026-11-30",
@@ -50,18 +62,6 @@
       "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」グッズ事前配送ラインナップのお知らせ",
       "date": "2026-11-24",
       "url": "https://sp.equal-love.jp/news/detail/12499",
-      "category": "グッズ"
-    },
-    {
-      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」事前販売グッズラインナップのお知らせ",
-      "date": "2026-11-24",
-      "url": "https://sp.equal-love.jp/news/detail/12498",
-      "category": "グッズ"
-    },
-    {
-      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」プレミアムチケットグッズのお知らせ",
-      "date": "2026-11-24",
-      "url": "https://sp.equal-love.jp/news/detail/12497",
       "category": "グッズ"
     }
   ]
