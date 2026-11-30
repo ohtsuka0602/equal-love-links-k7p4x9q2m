@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-11-30T02:45:07.790Z",
-    "updatedAt": "2026-11-29T14:44:49.175Z",
+    "checkedAt": "2026-11-30T02:47:11.734Z",
+    "updatedAt": "2026-11-30T02:47:11.734Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -20,6 +20,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12494": {
+        "hash": "2a43b54cbab7d673d141bf8c222fb93503beb53d34f5ca9950b4da003ba87adf",
+        "item": {
+          "title": "【出演情報】TBS系「ラヴィット！」※齋藤樹愛羅",
+          "date": "2026-11-30",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12494",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/11720": {
         "hash": "ba1dd15e140d93bc7be76413f59d5958a6e25497c1272138b4058786a0f8f549",
         "item": {
@@ -108,16 +118,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12497",
           "category": "グッズ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12492": {
-        "hash": "b1ecee78a36e63f3f4c628669e8d9b83c07dbda44854a8766a09c11901dcb001",
-        "item": {
-          "title": "【出演情報】日本テレビ「ヒルナンデス！」※齋藤樹愛羅、諸橋沙夏",
-          "date": "2026-11-24",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12492",
-          "category": "メディア"
         }
       }
     },
@@ -417,6 +417,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12494:2a43b54cbab7",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-11-30T02:47:11.734Z",
+      "title": "【出演情報】TBS系「ラヴィット！」※齋藤樹愛羅",
+      "url": "https://sp.equal-love.jp/news/detail/12494",
+      "date": "2026-11-30",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "youtube:added:FefRNzUE97I:2434ef9425e2",
       "type": "youtube",
@@ -1618,18 +1630,6 @@
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
-    },
-    {
-      "id": "youtube:added:rzJCv_6Dy-Q:acb839dbeb15",
-      "type": "youtube",
-      "action": "added",
-      "occurredAt": "2026-11-02T14:44:31.989Z",
-      "title": "＝LOVE（イコールラブ）/ 21st Single『恋、はじめました。』2026.10.19 TBS系 CDTVライブ！ライブ！【期間限定公開】",
-      "url": "https://www.youtube.com/watch?v=rzJCv_6Dy-Q",
-      "date": "2026-11-02T13:00:27Z",
-      "category": "",
-      "memberNames": [],
-      "sourceName": "=LOVE オフィシャル"
     }
   ]
 }
