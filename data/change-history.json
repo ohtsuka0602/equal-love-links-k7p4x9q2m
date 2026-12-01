@@ -1,20 +1,110 @@
 {
   "meta": {
-    "checkedAt": "2026-11-30T20:46:10.198Z",
-    "updatedAt": "2026-11-30T12:17:25.197Z",
+    "checkedAt": "2026-12-01T02:45:11.056Z",
+    "updatedAt": "2026-12-01T02:45:11.056Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/10453": {
-        "hash": "badc0226127eab6a81246d096041883e987864c08e3579034ee8bee36f46ecb3",
+      "https://equal-love.jp/schedule/detail/12495": {
+        "hash": "495d001a6de257c94e68836d62aad350ce8b6efecbec04961abd56e1b129738f",
+        "item": {
+          "title": "TBS系「ラヴィット！」※齋藤樹愛羅",
+          "date": "2026-12-01",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12495",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12386": {
+        "hash": "38b06b40a2edeb12e9e9aadbe1de84b7a1eab0270c60cabdccf073529cbe3b92",
+        "item": {
+          "title": "フジテレビ系列「2026 FNS歌謡...",
+          "date": "2026-12-02",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12386",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10749": {
+        "hash": "4c36c8bba4a008f14bab957a4e7ff959940a9e1a44121a57ee99d4d3435308c3",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2026-12-04",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10749",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12472": {
+        "hash": "d518892b9c38c50ee8631ea69285fc63008539c81a852f2a4e0b78dc25175308",
+        "item": {
+          "title": "テレビ朝日「ラブ!!Jリーグ」 ※大...",
+          "date": "2026-12-04",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12472",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10454": {
+        "hash": "24dc4679f45758bfab3c32af3fd9430c8d678290ebc230e27aaa93703b9b5b12",
         "item": {
           "title": "ニッポン放送「＝LOVEのイコラフ」",
-          "date": "2026-11-30",
+          "date": "2026-12-07",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10453",
+          "url": "https://equal-love.jp/schedule/detail/10454",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10750": {
+        "hash": "39b5fc662d4eadb435951cf6b6175b0842e8333f27c6832938c943b129e7e8d5",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2026-12-11",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10750",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12501": {
+        "hash": "ffcdfc985f8acac13da9bad632e246573027d04b1be3b6527b8e805d57714e5d",
+        "item": {
+          "title": "YouTube「マヂラブ・野口衣織の...",
+          "date": "2026-12-11",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12501",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12505": {
+        "hash": "4d1cf689ea3e4deefd829c49098cb5bb249de858e2a086e8e037071a9b8a12b0",
+        "item": {
+          "title": "テレビ東京「出没！アド街ック天国」※...",
+          "date": "2026-12-12",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12505",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10455": {
+        "hash": "163514ee0ed551f0e095e0ef69d85c7fcaa4db52fc7b3504e56952095acb9465",
+        "item": {
+          "title": "ニッポン放送「＝LOVEのイコラフ」",
+          "date": "2026-12-14",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10455",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12507": {
+        "hash": "9a1801d3dd710ca309bc78c891e14ffba320d54ef374796db04e1b435f8e5f0e",
+        "item": {
+          "title": "TBS系「CDTVライブ！ライブ！ク...",
+          "date": "2026-12-14",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12507",
           "category": "メディア"
         }
       }
@@ -417,6 +507,126 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12495:495d001a6de2",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-01T02:45:11.056Z",
+      "title": "TBS系「ラヴィット！」※齋藤樹愛羅",
+      "url": "https://equal-love.jp/schedule/detail/12495",
+      "date": "2026-12-01",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12386:38b06b40a2ed",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-01T02:45:11.056Z",
+      "title": "フジテレビ系列「2026 FNS歌謡...",
+      "url": "https://equal-love.jp/schedule/detail/12386",
+      "date": "2026-12-02",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/10749:4c36c8bba4a0",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-01T02:45:11.056Z",
+      "title": "Artistspoken「イマフレラ...",
+      "url": "https://equal-love.jp/schedule/detail/10749",
+      "date": "2026-12-04",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12472:d518892b9c38",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-01T02:45:11.056Z",
+      "title": "テレビ朝日「ラブ!!Jリーグ」 ※大...",
+      "url": "https://equal-love.jp/schedule/detail/12472",
+      "date": "2026-12-04",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/10454:24dc4679f457",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-01T02:45:11.056Z",
+      "title": "ニッポン放送「＝LOVEのイコラフ」",
+      "url": "https://equal-love.jp/schedule/detail/10454",
+      "date": "2026-12-07",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/10750:39b5fc662d4e",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-01T02:45:11.056Z",
+      "title": "Artistspoken「イマフレラ...",
+      "url": "https://equal-love.jp/schedule/detail/10750",
+      "date": "2026-12-11",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12501:ffcdfc985f8a",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-01T02:45:11.056Z",
+      "title": "YouTube「マヂラブ・野口衣織の...",
+      "url": "https://equal-love.jp/schedule/detail/12501",
+      "date": "2026-12-11",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12505:4d1cf689ea3e",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-01T02:45:11.056Z",
+      "title": "テレビ東京「出没！アド街ック天国」※...",
+      "url": "https://equal-love.jp/schedule/detail/12505",
+      "date": "2026-12-12",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/10455:163514ee0ed5",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-01T02:45:11.056Z",
+      "title": "ニッポン放送「＝LOVEのイコラフ」",
+      "url": "https://equal-love.jp/schedule/detail/10455",
+      "date": "2026-12-14",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12507:9a1801d3dd71",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-01T02:45:11.056Z",
+      "title": "TBS系「CDTVライブ！ライブ！ク...",
+      "url": "https://equal-love.jp/schedule/detail/12507",
+      "date": "2026-12-14",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12506:922577d04025",
       "type": "news",
@@ -1508,126 +1718,6 @@
       "url": "https://sp.equal-love.jp/news/detail/12391",
       "date": "2026-11-07",
       "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12389:f2ab5b2a3cc6",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-07T08:45:15.882Z",
-      "title": "野口衣織がエステル役で出演するTVアニメ『ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ』キャスト舞台挨拶付き先行上映会の開催が決定！",
-      "url": "https://sp.equal-love.jp/news/detail/12389",
-      "date": "2026-11-07",
-      "category": "ライブ/イベント",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12371:9e278126f53c",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-06T20:35:13.475Z",
-      "title": "MTV・TELASA「MTV VMA...",
-      "url": "https://equal-love.jp/schedule/detail/12371",
-      "date": "2026-11-15",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/11593:9f3a37c852e0",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-06T20:35:13.475Z",
-      "title": "握手会 ＝LOVE 21stシングル発売記念...",
-      "url": "https://equal-love.jp/schedule/detail/11593",
-      "date": "2026-11-15",
-      "category": "",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10451:6e6d2208d1db",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-06T20:35:13.475Z",
-      "title": "ニッポン放送「＝LOVEのイコラフ」",
-      "url": "https://equal-love.jp/schedule/detail/10451",
-      "date": "2026-11-16",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12271:a65860a88456",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-05T02:45:41.843Z",
-      "title": "宝島社「sweet 12月号」※大谷...",
-      "url": "https://equal-love.jp/schedule/detail/12271",
-      "date": "2026-11-12",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12270:de0b47ac4456",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-05T02:45:01.611Z",
-      "title": "【掲載情報】宝島社「sweet 12月号」※大谷映美里、音嶋莉沙、髙松瞳、野口衣織、諸橋沙夏",
-      "url": "https://sp.equal-love.jp/news/detail/12270",
-      "date": "2026-11-05",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12388:655bd9cd79a4",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-04T14:45:53.353Z",
-      "title": "日本テレビ「沸騰ワード10」※野口衣...",
-      "url": "https://equal-love.jp/schedule/detail/12388",
-      "date": "2026-11-06",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12387:4953a65b50c8",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-04T09:51:12.697Z",
-      "title": "【出演情報】日本テレビ「沸騰ワード10」※野口衣織",
-      "url": "https://sp.equal-love.jp/news/detail/12387",
-      "date": "2026-11-04",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12245:06ec216ee2a4",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-03T20:29:55.944Z",
-      "title": "＝LOVE 諸橋沙夏 2nd Sol...",
-      "url": "https://equal-love.jp/schedule/detail/12245",
-      "date": "2026-11-14",
-      "category": "ライブ/イベント",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:changed:https://sp.equal-love.jp/news/detail/12364:aa7f059320f8",
-      "type": "news",
-      "action": "changed",
-      "occurredAt": "2026-11-03T08:45:45.992Z",
-      "title": "＝LOVE 諸橋沙夏 2nd Solo concert ～ Serenade For You ～ 配信チケット発売のお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12364",
-      "date": "2026-10-30",
-      "category": "ライブ/イベント",
       "memberNames": [],
       "sourceName": ""
     }
