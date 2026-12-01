@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-01T02:45:11.056Z",
-    "updatedAt": "2026-12-01T02:45:11.056Z",
+    "checkedAt": "2026-12-01T02:46:38.772Z",
+    "updatedAt": "2026-12-01T02:46:38.772Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12508": {
+        "hash": "f7fe7595db6a872ca5d41995b948a455dccb88ba8d99e6c4eb2e6342e1292b7d",
+        "item": {
+          "title": "「AOKIレディースフレッシャーズ」の新キャンペーンキャラクターに大谷映美里、大場花菜、音嶋莉沙、髙松瞳、野口衣織の就任が決定！",
+          "date": "2026-12-01",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12508",
+          "category": "お知らせ"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12506": {
         "hash": "922577d04025bd37dfd8481fff24a4df2a403a72537cef8aa440263d353ff7ab",
         "item": {
@@ -198,16 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/11719",
           "category": "お知らせ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12499": {
-        "hash": "5c77f693c30e39349b64efeae0a234a38428d654c3a2aa356d5f3979a3a75327",
-        "item": {
-          "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」グッズ事前配送ラインナップのお知らせ",
-          "date": "2026-11-24",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12499",
-          "category": "グッズ"
         }
       }
     },
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12508:f7fe7595db6a",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-01T02:46:38.772Z",
+      "title": "「AOKIレディースフレッシャーズ」の新キャンペーンキャラクターに大谷映美里、大場花菜、音嶋莉沙、髙松瞳、野口衣織の就任が決定！",
+      "url": "https://sp.equal-love.jp/news/detail/12508",
+      "date": "2026-12-01",
+      "category": "お知らせ",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12495:495d001a6de2",
       "type": "schedule",
@@ -1706,18 +1718,6 @@
       "url": "https://sp.equal-love.jp/news/detail/12396",
       "date": "2026-11-07",
       "category": "お知らせ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12391:d301827df1c7",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-07T08:45:15.882Z",
-      "title": "【出演情報】TVアニメ『勇者パーティーにかわいい⼦がいたので、告⽩してみた。』第2期制作決定！ハピネス役として野口衣織が出演いたします！",
-      "url": "https://sp.equal-love.jp/news/detail/12391",
-      "date": "2026-11-07",
-      "category": "メディア",
       "memberNames": [],
       "sourceName": ""
     }
