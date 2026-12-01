@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-01T08:47:00.895Z",
-    "updatedAt": "2026-12-01T02:46:38.772Z",
+    "checkedAt": "2026-12-01T14:49:10.337Z",
+    "updatedAt": "2026-12-01T14:49:10.337Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12510": {
+        "hash": "25df8be08de50b11cd0b2d52515984a5898d95fbe1493961af27bfa5d0ec9442",
+        "item": {
+          "title": "【掲載情報】光文社「FLASH」※瀧脇笙古",
+          "date": "2026-12-01",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12510",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12508": {
         "hash": "f7fe7595db6a872ca5d41995b948a455dccb88ba8d99e6c4eb2e6342e1292b7d",
         "item": {
@@ -197,16 +207,6 @@
           "date": "2026-11-25",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12482",
-          "category": "お知らせ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/11719": {
-        "hash": "03ef104e7527f74dc34fc829757f400dacf10595d8b84f3e005afbaed5caec12",
-        "item": {
-          "title": "【＝LOVE Official Fan Club】齋藤樹愛羅へのバースデーメッセージを募集♪",
-          "date": "2026-11-25",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/11719",
           "category": "お知らせ"
         }
       }
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12510:25df8be08de5",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-01T14:49:10.337Z",
+      "title": "【掲載情報】光文社「FLASH」※瀧脇笙古",
+      "url": "https://sp.equal-love.jp/news/detail/12510",
+      "date": "2026-12-01",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12508:f7fe7595db6a",
       "type": "news",
@@ -1706,18 +1718,6 @@
       "url": "https://equal-love.jp/schedule/detail/12165",
       "date": "2026-11-14",
       "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12396:6f3920eae8a7",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-07T14:44:41.399Z",
-      "title": "外部メール配信サービスへの不正アクセスによるメールアドレス漏えいに関するお詫びとお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12396",
-      "date": "2026-11-07",
-      "category": "お知らせ",
       "memberNames": [],
       "sourceName": ""
     }
