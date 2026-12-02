@@ -1,23 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-02T14:54:29.075Z",
-    "updatedAt": "2026-12-02T08:48:09.828Z",
+    "checkedAt": "2026-12-02T20:44:49.500Z",
+    "updatedAt": "2026-12-02T20:44:49.500Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12386": {
-        "hash": "38b06b40a2edeb12e9e9aadbe1de84b7a1eab0270c60cabdccf073529cbe3b92",
-        "item": {
-          "title": "フジテレビ系列「2026 FNS歌謡...",
-          "date": "2026-12-02",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12386",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/10749": {
         "hash": "4c36c8bba4a008f14bab957a4e7ff959940a9e1a44121a57ee99d4d3435308c3",
         "item": {
@@ -105,6 +95,16 @@
           "date": "2026-12-14",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12507",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10751": {
+        "hash": "b7159fc9aa1f29c1c317980092f31c30542f7638d8c891e8f6350f886710cedf",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10751",
           "category": "メディア"
         }
       }
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/10751:b7159fc9aa1f",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-02T20:44:49.500Z",
+      "title": "Artistspoken「イマフレラ...",
+      "url": "https://equal-love.jp/schedule/detail/10751",
+      "date": "2026-12-18",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12509:ec97b82a1148",
       "type": "news",
@@ -1704,18 +1716,6 @@
       "occurredAt": "2026-11-08T02:45:32.586Z",
       "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
       "url": "https://equal-love.jp/schedule/detail/11188",
-      "date": "2026-11-08",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12394:e69e0bcf634c",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-07T23:57:29.273Z",
-      "title": "【出演情報】日本テレビ系「ベストアーティスト 2026」※＝LOVE",
-      "url": "https://sp.equal-love.jp/news/detail/12394",
       "date": "2026-11-08",
       "category": "メディア",
       "memberNames": [],

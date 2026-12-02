@@ -1,16 +1,9 @@
 {
   "meta": {
-    "checkedAt": "2026-12-02T14:47:50.647Z",
-    "updatedAt": "2026-12-01T20:49:13.258Z"
+    "checkedAt": "2026-12-02T20:44:49.360Z",
+    "updatedAt": "2026-12-02T20:44:49.360Z"
   },
   "schedule": [
-    {
-      "title": "フジテレビ系列「2026 FNS歌謡...",
-      "date": "2026-12-02",
-      "url": "https://equal-love.jp/schedule/detail/12386",
-      "category": "メディア",
-      "time": ""
-    },
     {
       "title": "Artistspoken「イマフレラ...",
       "date": "2026-12-04",
@@ -71,6 +64,13 @@
       "title": "TBS系「CDTVライブ！ライブ！ク...",
       "date": "2026-12-14",
       "url": "https://equal-love.jp/schedule/detail/12507",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "Artistspoken「イマフレラ...",
+      "date": "2026-12-18",
+      "url": "https://equal-love.jp/schedule/detail/10751",
       "category": "メディア",
       "time": ""
     }
