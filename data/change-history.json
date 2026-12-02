@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-02T06:10:33.227Z",
-    "updatedAt": "2026-12-01T20:49:13.393Z",
+    "checkedAt": "2026-12-02T08:48:09.828Z",
+    "updatedAt": "2026-12-02T08:48:09.828Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12509": {
+        "hash": "ec97b82a11482b04955801535c8babfe9b9591b78412450cd45223747c284905",
+        "item": {
+          "title": "生写真セット(21stcw「夏名残サマーチューン」)発売！",
+          "date": "2026-12-02",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12509",
+          "category": "グッズ"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12510": {
         "hash": "25df8be08de50b11cd0b2d52515984a5898d95fbe1493961af27bfa5d0ec9442",
         "item": {
@@ -198,16 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12486",
           "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12482": {
-        "hash": "a1570f0555e9c45b1ef65894042cac743797c26a2cb1728ae64112b47aab54f5",
-        "item": {
-          "title": "【＝LOVE Official Fan Club】 9周年記念「＝LOVE オリジナルラバーコードクリップ」プレゼント決定！",
-          "date": "2026-11-25",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12482",
-          "category": "お知らせ"
         }
       }
     },
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12509:ec97b82a1148",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-02T08:48:09.828Z",
+      "title": "生写真セット(21stcw「夏名残サマーチューン」)発売！",
+      "url": "https://sp.equal-love.jp/news/detail/12509",
+      "date": "2026-12-02",
+      "category": "グッズ",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/10506:c61a0fee7faf",
       "type": "schedule",
@@ -1705,18 +1717,6 @@
       "title": "【出演情報】日本テレビ系「ベストアーティスト 2026」※＝LOVE",
       "url": "https://sp.equal-love.jp/news/detail/12394",
       "date": "2026-11-08",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12164:ccb88b052bbc",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-07T19:02:39.456Z",
-      "title": "【出演情報】日本テレビ「サクサクヒムヒム☆推しの降る夜☆」※大谷映美里、齋藤樹愛羅、佐々木舞香、野口衣織",
-      "url": "https://sp.equal-love.jp/news/detail/12164",
-      "date": "2026-11-07",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
