@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-03T08:44:42.320Z",
-    "updatedAt": "2026-12-02T20:44:49.500Z",
+    "checkedAt": "2026-12-03T08:46:46.279Z",
+    "updatedAt": "2026-12-03T08:46:46.279Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12514": {
+        "hash": "cf7d7b944717d35d8f15ca2cce969b6e3cdda9e164e80e09311496ce020d6a47",
+        "item": {
+          "title": "『生誕祭イベント~supported by IKONOIJOY Puzzle~』（1月）FC限定チケット受付開始のお知らせ",
+          "date": "2026-12-03",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12514",
+          "category": "ライブ/イベント"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12509": {
         "hash": "ec97b82a11482b04955801535c8babfe9b9591b78412450cd45223747c284905",
         "item": {
@@ -197,16 +207,6 @@
           "date": "2026-11-27",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12504",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12486": {
-        "hash": "c5ec80fff09cd7bfc1a5dbab64d624f8e91f5cbf7f06c4c621c77f19c629fd82",
-        "item": {
-          "title": "【出演情報】日本テレビ系「ベストアーティスト 2026」※＝LOVE",
-          "date": "2026-11-25",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12486",
           "category": "メディア"
         }
       }
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12514:cf7d7b944717",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-03T08:46:46.279Z",
+      "title": "『生誕祭イベント~supported by IKONOIJOY Puzzle~』（1月）FC限定チケット受付開始のお知らせ",
+      "url": "https://sp.equal-love.jp/news/detail/12514",
+      "date": "2026-12-03",
+      "category": "ライブ/イベント",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/10751:b7159fc9aa1f",
       "type": "schedule",
@@ -1704,18 +1716,6 @@
       "occurredAt": "2026-11-08T02:45:32.586Z",
       "title": "FM NACK5『＝LOVE大場花菜...",
       "url": "https://equal-love.jp/schedule/detail/12306",
-      "date": "2026-11-08",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/11188:bea19ad26ed9",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-08T02:45:32.586Z",
-      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
-      "url": "https://equal-love.jp/schedule/detail/11188",
       "date": "2026-11-08",
       "category": "メディア",
       "memberNames": [],
