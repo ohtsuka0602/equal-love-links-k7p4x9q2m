@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-04T14:44:49.706Z",
-    "updatedAt": "2026-12-03T08:46:46.279Z",
+    "checkedAt": "2026-12-04T14:45:27.914Z",
+    "updatedAt": "2026-12-04T14:45:27.914Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -25,6 +25,16 @@
           "date": "2026-12-04",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12472",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12496": {
+        "hash": "3f91e3ac55172995b606daa318666dcd8b2bfd00b286087590214f11d49b4832",
+        "item": {
+          "title": "TBS系「夜明けのラヴィット！」※齋...",
+          "date": "2026-12-05",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12496",
           "category": "メディア"
         }
       },
@@ -95,16 +105,6 @@
           "date": "2026-12-14",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12507",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/10751": {
-        "hash": "b7159fc9aa1f29c1c317980092f31c30542f7638d8c891e8f6350f886710cedf",
-        "item": {
-          "title": "Artistspoken「イマフレラ...",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10751",
           "category": "メディア"
         }
       }
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12496:3f91e3ac5517",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-04T14:45:27.914Z",
+      "title": "TBS系「夜明けのラヴィット！」※齋...",
+      "url": "https://equal-love.jp/schedule/detail/12496",
+      "date": "2026-12-05",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12514:cf7d7b944717",
       "type": "news",
@@ -1705,18 +1717,6 @@
       "title": "TELASAオリジナル「アイ=ラブ！...",
       "url": "https://equal-love.jp/schedule/detail/12176",
       "date": "2026-11-14",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12306:43571587cbb3",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-08T02:45:32.586Z",
-      "title": "FM NACK5『＝LOVE大場花菜...",
-      "url": "https://equal-love.jp/schedule/detail/12306",
-      "date": "2026-11-08",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""

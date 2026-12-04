@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-04T08:44:26.072Z",
-    "updatedAt": "2026-12-02T20:44:49.360Z"
+    "checkedAt": "2026-12-04T14:45:27.775Z",
+    "updatedAt": "2026-12-04T14:45:27.775Z"
   },
   "schedule": [
     {
@@ -15,6 +15,13 @@
       "title": "テレビ朝日「ラブ!!Jリーグ」 ※大...",
       "date": "2026-12-04",
       "url": "https://equal-love.jp/schedule/detail/12472",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "TBS系「夜明けのラヴィット！」※齋...",
+      "date": "2026-12-05",
+      "url": "https://equal-love.jp/schedule/detail/12496",
       "category": "メディア",
       "time": ""
     },
@@ -64,13 +71,6 @@
       "title": "TBS系「CDTVライブ！ライブ！ク...",
       "date": "2026-12-14",
       "url": "https://equal-love.jp/schedule/detail/12507",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "Artistspoken「イマフレラ...",
-      "date": "2026-12-18",
-      "url": "https://equal-love.jp/schedule/detail/10751",
       "category": "メディア",
       "time": ""
     }
