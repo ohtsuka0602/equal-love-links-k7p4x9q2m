@@ -1,23 +1,9 @@
 {
   "meta": {
-    "checkedAt": "2026-12-04T14:45:27.775Z",
-    "updatedAt": "2026-12-04T14:45:27.775Z"
+    "checkedAt": "2026-12-04T20:45:29.175Z",
+    "updatedAt": "2026-12-04T20:45:29.175Z"
   },
   "schedule": [
-    {
-      "title": "Artistspoken「イマフレラ...",
-      "date": "2026-12-04",
-      "url": "https://equal-love.jp/schedule/detail/10749",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "テレビ朝日「ラブ!!Jリーグ」 ※大...",
-      "date": "2026-12-04",
-      "url": "https://equal-love.jp/schedule/detail/12472",
-      "category": "メディア",
-      "time": ""
-    },
     {
       "title": "TBS系「夜明けのラヴィット！」※齋...",
       "date": "2026-12-05",
@@ -71,6 +57,20 @@
       "title": "TBS系「CDTVライブ！ライブ！ク...",
       "date": "2026-12-14",
       "url": "https://equal-love.jp/schedule/detail/12507",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "Artistspoken「イマフレラ...",
+      "date": "2026-12-18",
+      "url": "https://equal-love.jp/schedule/detail/10751",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "AT-X「マヂラブ・野口衣織のマヂで...",
+      "date": "2026-12-19",
+      "url": "https://equal-love.jp/schedule/detail/12398",
       "category": "メディア",
       "time": ""
     }

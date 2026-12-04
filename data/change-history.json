@@ -1,33 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-04T20:44:50.304Z",
-    "updatedAt": "2026-12-04T14:45:27.914Z",
+    "checkedAt": "2026-12-04T20:45:29.343Z",
+    "updatedAt": "2026-12-04T20:45:29.343Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/10749": {
-        "hash": "4c36c8bba4a008f14bab957a4e7ff959940a9e1a44121a57ee99d4d3435308c3",
-        "item": {
-          "title": "Artistspoken「イマフレラ...",
-          "date": "2026-12-04",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10749",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12472": {
-        "hash": "d518892b9c38c50ee8631ea69285fc63008539c81a852f2a4e0b78dc25175308",
-        "item": {
-          "title": "テレビ朝日「ラブ!!Jリーグ」 ※大...",
-          "date": "2026-12-04",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12472",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12496": {
         "hash": "3f91e3ac55172995b606daa318666dcd8b2bfd00b286087590214f11d49b4832",
         "item": {
@@ -105,6 +85,26 @@
           "date": "2026-12-14",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12507",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10751": {
+        "hash": "b7159fc9aa1f29c1c317980092f31c30542f7638d8c891e8f6350f886710cedf",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10751",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12398": {
+        "hash": "b31ef7251a49533bde720debf34afd471c2b2f31dc6af97648a7174854454d8d",
+        "item": {
+          "title": "AT-X「マヂラブ・野口衣織のマヂで...",
+          "date": "2026-12-19",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12398",
           "category": "メディア"
         }
       }
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12398:b31ef7251a49",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-04T20:45:29.343Z",
+      "title": "AT-X「マヂラブ・野口衣織のマヂで...",
+      "url": "https://equal-love.jp/schedule/detail/12398",
+      "date": "2026-12-19",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12496:3f91e3ac5517",
       "type": "schedule",
@@ -1708,18 +1720,6 @@
         "大谷 映美里"
       ],
       "sourceName": "大谷 映美里"
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12176:0f5c390d9fc3",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-08T18:49:07.722Z",
-      "title": "TELASAオリジナル「アイ=ラブ！...",
-      "url": "https://equal-love.jp/schedule/detail/12176",
-      "date": "2026-11-14",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
     }
   ]
 }
