@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-05T08:44:22.302Z",
-    "updatedAt": "2026-12-04T20:45:29.175Z"
+    "checkedAt": "2026-12-05T14:43:46.922Z",
+    "updatedAt": "2026-12-05T14:43:46.922Z"
   },
   "schedule": [
     {
@@ -47,6 +47,20 @@
       "time": ""
     },
     {
+      "title": "NHK総合「Venue101」※＝L...",
+      "date": "2026-12-12",
+      "url": "https://equal-love.jp/schedule/detail/12523",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "日本テレビ系「1億人の大質問!?笑っ...",
+      "date": "2026-12-12",
+      "url": "https://equal-love.jp/schedule/detail/12521",
+      "category": "メディア",
+      "time": ""
+    },
+    {
       "title": "ニッポン放送「＝LOVEのイコラフ」",
       "date": "2026-12-14",
       "url": "https://equal-love.jp/schedule/detail/10455",
@@ -57,20 +71,6 @@
       "title": "TBS系「CDTVライブ！ライブ！ク...",
       "date": "2026-12-14",
       "url": "https://equal-love.jp/schedule/detail/12507",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "Artistspoken「イマフレラ...",
-      "date": "2026-12-18",
-      "url": "https://equal-love.jp/schedule/detail/10751",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "AT-X「マヂラブ・野口衣織のマヂで...",
-      "date": "2026-12-19",
-      "url": "https://equal-love.jp/schedule/detail/12398",
       "category": "メディア",
       "time": ""
     }
