@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-05T08:44:22.440Z",
-    "updatedAt": "2026-12-04T20:45:29.343Z",
+    "checkedAt": "2026-12-05T08:46:05.924Z",
+    "updatedAt": "2026-12-05T08:46:05.924Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12515": {
+        "hash": "959eb85cc9c00a5796cbf0c57a9978f97c48883cb0e52a537ec050815b364a77",
+        "item": {
+          "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」FC先行チケット受付開始のお知らせ",
+          "date": "2026-12-05",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12515",
+          "category": "ライブ/イベント"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12514": {
         "hash": "cf7d7b944717d35d8f15ca2cce969b6e3cdda9e164e80e09311496ce020d6a47",
         "item": {
@@ -197,16 +207,6 @@
           "date": "2026-11-27",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12502",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12504": {
-        "hash": "958c77a85c7d1316b9114f89214a31a18ec7ef2ebd4058d6a4c6d082e63710bd",
-        "item": {
-          "title": "【出演情報】テレビ東京「出没！アド街ック天国」※瀧脇笙古",
-          "date": "2026-11-27",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12504",
           "category": "メディア"
         }
       }
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12515:959eb85cc9c0",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-05T08:46:05.924Z",
+      "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」FC先行チケット受付開始のお知らせ",
+      "url": "https://sp.equal-love.jp/news/detail/12515",
+      "date": "2026-12-05",
+      "category": "ライブ/イベント",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12398:b31ef7251a49",
       "type": "schedule",
@@ -1706,20 +1718,6 @@
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
-    },
-    {
-      "id": "youtube:added:-F-CmPDKHbI:04ca80cf17fe",
-      "type": "youtube",
-      "action": "added",
-      "occurredAt": "2026-11-09T14:45:33.811Z",
-      "title": "みりにゃの平和な1日の過ごし方",
-      "url": "https://www.youtube.com/watch?v=-F-CmPDKHbI",
-      "date": "2026-11-09T12:00:21Z",
-      "category": "",
-      "memberNames": [
-        "大谷 映美里"
-      ],
-      "sourceName": "大谷 映美里"
     }
   ]
 }
