@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-05T14:43:47.055Z",
-    "updatedAt": "2026-12-05T14:43:47.055Z",
+    "checkedAt": "2026-12-05T14:45:21.508Z",
+    "updatedAt": "2026-12-05T14:45:21.508Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,26 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12522": {
+        "hash": "d6b1b04da2f9b122b28cc670f58154d9958fed179293dc1396d81f8ce3c2b85a",
+        "item": {
+          "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
+          "date": "2026-12-05",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12522",
+          "category": "メディア"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12520": {
+        "hash": "1ed627fd9afa840fc17e8e9f8a1f17d22da27c30ae3e12a0de7dfd5215bfa5dc",
+        "item": {
+          "title": "【出演情報】日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅",
+          "date": "2026-12-05",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12520",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12515": {
         "hash": "959eb85cc9c00a5796cbf0c57a9978f97c48883cb0e52a537ec050815b364a77",
         "item": {
@@ -187,26 +207,6 @@
           "date": "2026-11-30",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12494",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/11720": {
-        "hash": "ba1dd15e140d93bc7be76413f59d5958a6e25497c1272138b4058786a0f8f549",
-        "item": {
-          "title": "【＝LOVE Official Fan Club】山本杏奈へのバースデーメッセージを募集♪",
-          "date": "2026-11-29",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/11720",
-          "category": "お知らせ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12502": {
-        "hash": "86083b8a3e6289e78a06660d752c926c290e8eeff0c1f69a742f58d06ba51010",
-        "item": {
-          "title": "【出演情報】テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
-          "date": "2026-11-27",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12502",
           "category": "メディア"
         }
       }
@@ -507,6 +507,30 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12522:d6b1b04da2f9",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-05T14:45:21.508Z",
+      "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12522",
+      "date": "2026-12-05",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12520:1ed627fd9afa",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-05T14:45:21.508Z",
+      "title": "【出演情報】日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅",
+      "url": "https://sp.equal-love.jp/news/detail/12520",
+      "date": "2026-12-05",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12523:003439a23d75",
       "type": "schedule",
@@ -1692,30 +1716,6 @@
       "url": "https://sp.equal-love.jp/news/detail/12400",
       "date": "2026-11-10",
       "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12397:49eff4d99e4c",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-10T08:48:06.573Z",
-      "title": "【出演情報】AT-X「マヂラブ・野口衣織のマヂでラブになるTV」#5※野口衣織",
-      "url": "https://sp.equal-love.jp/news/detail/12397",
-      "date": "2026-11-10",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12399:eb78f1990097",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-10T08:48:06.573Z",
-      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」三井ショッピングパーク チケット抽選販売受付開始のお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12399",
-      "date": "2026-11-10",
-      "category": "ライブ/イベント",
       "memberNames": [],
       "sourceName": ""
     }
