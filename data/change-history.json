@@ -1,13 +1,33 @@
 {
   "meta": {
-    "checkedAt": "2026-12-06T02:45:02.960Z",
-    "updatedAt": "2026-12-05T14:45:21.508Z",
+    "checkedAt": "2026-12-06T02:45:48.511Z",
+    "updatedAt": "2026-12-06T02:45:48.511Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
+      "https://equal-love.jp/schedule/detail/11192": {
+        "hash": "8847ce318d6d0ed09f0f446e932369c0febb559afb7b82b1249006ea013e9571",
+        "item": {
+          "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
+          "date": "2026-12-06",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/11192",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12310": {
+        "hash": "aa02ad72b8224d17e3086b7de53c8b695ad34ee2d3df7b507ffef55a00cbdff7",
+        "item": {
+          "title": "FM NACK5『＝LOVE大場花菜...",
+          "date": "2026-12-06",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12310",
+          "category": "メディア"
+        }
+      },
       "https://equal-love.jp/schedule/detail/10454": {
         "hash": "24dc4679f45758bfab3c32af3fd9430c8d678290ebc230e27aaa93703b9b5b12",
         "item": {
@@ -28,16 +48,6 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/10750": {
-        "hash": "39b5fc662d4eadb435951cf6b6175b0842e8333f27c6832938c943b129e7e8d5",
-        "item": {
-          "title": "Artistspoken「イマフレラ...",
-          "date": "2026-12-11",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10750",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12501": {
         "hash": "ffcdfc985f8acac13da9bad632e246573027d04b1be3b6527b8e805d57714e5d",
         "item": {
@@ -45,6 +55,16 @@
           "date": "2026-12-11",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12501",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10750": {
+        "hash": "39b5fc662d4eadb435951cf6b6175b0842e8333f27c6832938c943b129e7e8d5",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2026-12-11",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10750",
           "category": "メディア"
         }
       },
@@ -58,13 +78,13 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12523": {
-        "hash": "003439a23d75f27fd13605a3bc4ff2659442af480a9c6337b67af00f80b8748a",
+      "https://equal-love.jp/schedule/detail/12469": {
+        "hash": "a2b229786b31257d216ff06a9cdde6e3fdda7ffaaaaa762d8ebb786f3e106442",
         "item": {
-          "title": "NHK総合「Venue101」※＝L...",
+          "title": "TELASAオリジナル「アイ=ラブ！...",
           "date": "2026-12-12",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12523",
+          "url": "https://equal-love.jp/schedule/detail/12469",
           "category": "メディア"
         }
       },
@@ -78,33 +98,13 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/10455": {
-        "hash": "163514ee0ed551f0e095e0ef69d85c7fcaa4db52fc7b3504e56952095acb9465",
+      "https://equal-love.jp/schedule/detail/12523": {
+        "hash": "003439a23d75f27fd13605a3bc4ff2659442af480a9c6337b67af00f80b8748a",
         "item": {
-          "title": "ニッポン放送「＝LOVEのイコラフ」",
-          "date": "2026-12-14",
+          "title": "NHK総合「Venue101」※＝L...",
+          "date": "2026-12-12",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10455",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12507": {
-        "hash": "9a1801d3dd710ca309bc78c891e14ffba320d54ef374796db04e1b435f8e5f0e",
-        "item": {
-          "title": "TBS系「CDTVライブ！ライブ！ク...",
-          "date": "2026-12-14",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12507",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/10751": {
-        "hash": "b7159fc9aa1f29c1c317980092f31c30542f7638d8c891e8f6350f886710cedf",
-        "item": {
-          "title": "Artistspoken「イマフレラ...",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10751",
+          "url": "https://equal-love.jp/schedule/detail/12523",
           "category": "メディア"
         }
       }
@@ -507,6 +507,42 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/11192:8847ce318d6d",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-06T02:45:48.511Z",
+      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
+      "url": "https://equal-love.jp/schedule/detail/11192",
+      "date": "2026-12-06",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12310:aa02ad72b822",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-06T02:45:48.511Z",
+      "title": "FM NACK5『＝LOVE大場花菜...",
+      "url": "https://equal-love.jp/schedule/detail/12310",
+      "date": "2026-12-06",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12469:a2b229786b31",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-06T02:45:48.511Z",
+      "title": "TELASAオリジナル「アイ=ラブ！...",
+      "url": "https://equal-love.jp/schedule/detail/12469",
+      "date": "2026-12-12",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12522:d6b1b04da2f9",
       "type": "news",
@@ -1682,42 +1718,6 @@
         "大谷 映美里"
       ],
       "sourceName": "大谷 映美里"
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12169:9c257938f313",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-11T21:32:36.031Z",
-      "title": "【出演情報】BS-TBS「ねこ自慢」※髙松瞳",
-      "url": "https://sp.equal-love.jp/news/detail/12169",
-      "date": "2026-11-11",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12401:48fddc9f6700",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-10T14:45:55.292Z",
-      "title": "日本テレビ「ZIP!」 ※野口衣織、...",
-      "url": "https://equal-love.jp/schedule/detail/12401",
-      "date": "2026-11-12",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12400:b285435e0e58",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-10T10:22:17.633Z",
-      "title": "【出演情報】日本テレビ「ZIP!」 ※野口衣織、山本杏奈",
-      "url": "https://sp.equal-love.jp/news/detail/12400",
-      "date": "2026-11-10",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
     }
   ]
 }
