@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-07T02:45:50.233Z",
-    "updatedAt": "2026-12-05T14:45:21.316Z"
+    "checkedAt": "2026-12-07T08:45:30.563Z",
+    "updatedAt": "2026-12-07T08:45:30.563Z"
   },
   "news": [
+    {
+      "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」番組観覧ご招待のお知らせ",
+      "date": "2026-12-07",
+      "url": "https://sp.equal-love.jp/news/detail/12516",
+      "category": "ライブ/イベント"
+    },
     {
       "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
       "date": "2026-12-05",
@@ -56,12 +62,6 @@
       "title": "【出演情報】YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#4※野口衣織",
       "date": "2026-11-30",
       "url": "https://sp.equal-love.jp/news/detail/12500",
-      "category": "メディア"
-    },
-    {
-      "title": "【出演情報】TBS系「ラヴィット！」※齋藤樹愛羅",
-      "date": "2026-11-30",
-      "url": "https://sp.equal-love.jp/news/detail/12494",
       "category": "メディア"
     }
   ]
