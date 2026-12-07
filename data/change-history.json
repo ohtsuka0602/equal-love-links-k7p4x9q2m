@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-07T20:46:24.261Z",
+    "checkedAt": "2026-12-07T20:47:25.515Z",
     "updatedAt": "2026-12-07T12:05:52.490Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -8,16 +8,6 @@
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/10454": {
-        "hash": "24dc4679f45758bfab3c32af3fd9430c8d678290ebc230e27aaa93703b9b5b12",
-        "item": {
-          "title": "ニッポン放送「＝LOVEのイコラフ」",
-          "date": "2026-12-07",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10454",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/10506": {
         "hash": "c61a0fee7faffb5e131d411cc0d8b15ca22384dfdde87cda6ec039cc7be670a9",
         "item": {
@@ -105,6 +95,16 @@
           "date": "2026-12-14",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10455",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10751": {
+        "hash": "b7159fc9aa1f29c1c317980092f31c30542f7638d8c891e8f6350f886710cedf",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10751",
           "category": "メディア"
         }
       }
