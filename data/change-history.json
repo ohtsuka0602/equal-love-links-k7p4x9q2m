@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-08T20:45:53.237Z",
+    "checkedAt": "2026-12-08T20:46:39.620Z",
     "updatedAt": "2026-12-08T02:45:33.140Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -8,16 +8,6 @@
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/11689": {
-        "hash": "c69e362dcc18230f35d982824d7739a6f4545d0f8a7b768207dc72890655769c",
-        "item": {
-          "title": "フジテレビ・FODプレミアム「キミは...",
-          "date": "2026-12-08",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/11689",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/10506": {
         "hash": "c61a0fee7faffb5e131d411cc0d8b15ca22384dfdde87cda6ec039cc7be670a9",
         "item": {
@@ -105,6 +95,16 @@
           "date": "2026-12-14",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10455",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10751": {
+        "hash": "b7159fc9aa1f29c1c317980092f31c30542f7638d8c891e8f6350f886710cedf",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10751",
           "category": "メディア"
         }
       }
