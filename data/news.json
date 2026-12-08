@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-07T20:46:24.086Z",
-    "updatedAt": "2026-12-07T12:05:52.335Z"
+    "checkedAt": "2026-12-08T02:45:32.952Z",
+    "updatedAt": "2026-12-08T02:45:32.952Z"
   },
   "news": [
+    {
+      "title": "【出演情報】TVアニメ「雑用付与術師が自分の最強に気付くまで」ラウラ役で野口衣織の出演決定！",
+      "date": "2026-12-08",
+      "url": "https://sp.equal-love.jp/news/detail/12524",
+      "category": "メディア"
+    },
     {
       "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」特殊席＆注釈付き一般席＆ステージ見切れ席＆ステージバック席販売決定・FC販売受付開始のお知らせ",
       "date": "2026-12-07",
@@ -57,12 +63,6 @@
       "date": "2026-12-01",
       "url": "https://sp.equal-love.jp/news/detail/12508",
       "category": "お知らせ"
-    },
-    {
-      "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」※＝LOVE",
-      "date": "2026-11-30",
-      "url": "https://sp.equal-love.jp/news/detail/12506",
-      "category": "メディア"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-08T02:43:57.270Z",
-    "updatedAt": "2026-12-08T02:43:57.270Z",
+    "checkedAt": "2026-12-08T02:45:33.140Z",
+    "updatedAt": "2026-12-08T02:45:33.140Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12524": {
+        "hash": "1f481dec6abda5fe8bd05fec76b46189e638e1acac9706096edc98a8aeaf1197",
+        "item": {
+          "title": "【出演情報】TVアニメ「雑用付与術師が自分の最強に気付くまで」ラウラ役で野口衣織の出演決定！",
+          "date": "2026-12-08",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12524",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12517": {
         "hash": "09eaeb1f927d7b4e759db95c7991288e5bdeac3b57f7d7daa836673aa1e566b7",
         "item": {
@@ -198,16 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12508",
           "category": "お知らせ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12506": {
-        "hash": "922577d04025bd37dfd8481fff24a4df2a403a72537cef8aa440263d353ff7ab",
-        "item": {
-          "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」※＝LOVE",
-          "date": "2026-11-30",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12506",
-          "category": "メディア"
         }
       }
     },
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12524:1f481dec6abd",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-08T02:45:33.140Z",
+      "title": "【出演情報】TVアニメ「雑用付与術師が自分の最強に気付くまで」ラウラ役で野口衣織の出演決定！",
+      "url": "https://sp.equal-love.jp/news/detail/12524",
+      "date": "2026-12-08",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/11689:c69e362dcc18",
       "type": "schedule",
@@ -1700,18 +1712,6 @@
       "occurredAt": "2026-11-13T08:45:59.967Z",
       "title": "【出演情報】NHK「第77回NHK紅白歌合戦」に＝LOVEが初出場決定！！",
       "url": "https://sp.equal-love.jp/news/detail/12408",
-      "date": "2026-11-13",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12410:05cce2797fb0",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-13T08:44:11.509Z",
-      "title": "NHK総合「第77回NHK紅白歌合戦...",
-      "url": "https://equal-love.jp/schedule/detail/12410",
       "date": "2026-11-13",
       "category": "メディア",
       "memberNames": [],
