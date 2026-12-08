@@ -1,13 +1,23 @@
 {
   "meta": {
-    "checkedAt": "2026-12-07T20:47:25.515Z",
-    "updatedAt": "2026-12-07T12:05:52.490Z",
+    "checkedAt": "2026-12-08T02:43:57.270Z",
+    "updatedAt": "2026-12-08T02:43:57.270Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
+      "https://equal-love.jp/schedule/detail/11689": {
+        "hash": "c69e362dcc18230f35d982824d7739a6f4545d0f8a7b768207dc72890655769c",
+        "item": {
+          "title": "フジテレビ・FODプレミアム「キミは...",
+          "date": "2026-12-08",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/11689",
+          "category": "メディア"
+        }
+      },
       "https://equal-love.jp/schedule/detail/10506": {
         "hash": "c61a0fee7faffb5e131d411cc0d8b15ca22384dfdde87cda6ec039cc7be670a9",
         "item": {
@@ -95,16 +105,6 @@
           "date": "2026-12-14",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10455",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/10751": {
-        "hash": "b7159fc9aa1f29c1c317980092f31c30542f7638d8c891e8f6350f886710cedf",
-        "item": {
-          "title": "Artistspoken「イマフレラ...",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10751",
           "category": "メディア"
         }
       }
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/11689:c69e362dcc18",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-08T02:43:57.270Z",
+      "title": "フジテレビ・FODプレミアム「キミは...",
+      "url": "https://equal-love.jp/schedule/detail/11689",
+      "date": "2026-12-08",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12517:09eaeb1f927d",
       "type": "news",
@@ -1702,18 +1714,6 @@
       "url": "https://equal-love.jp/schedule/detail/12410",
       "date": "2026-11-13",
       "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12288:8322526b3d5c",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-12T20:44:20.012Z",
-      "title": "握手会 ＝LOVE映像商品 『＝LOVE S...",
-      "url": "https://equal-love.jp/schedule/detail/12288",
-      "date": "2026-11-17",
-      "category": "",
       "memberNames": [],
       "sourceName": ""
     }

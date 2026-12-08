@@ -1,9 +1,16 @@
 {
   "meta": {
-    "checkedAt": "2026-12-07T20:47:25.384Z",
-    "updatedAt": "2026-12-07T20:47:25.384Z"
+    "checkedAt": "2026-12-08T02:43:57.108Z",
+    "updatedAt": "2026-12-08T02:43:57.108Z"
   },
   "schedule": [
+    {
+      "title": "フジテレビ・FODプレミアム「キミは...",
+      "date": "2026-12-08",
+      "url": "https://equal-love.jp/schedule/detail/11689",
+      "category": "メディア",
+      "time": ""
+    },
     {
       "title": "SHOWROOM『＝LOVE 山本杏...",
       "date": "2026-12-10",
@@ -64,13 +71,6 @@
       "title": "ニッポン放送「＝LOVEのイコラフ」",
       "date": "2026-12-14",
       "url": "https://equal-love.jp/schedule/detail/10455",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "Artistspoken「イマフレラ...",
-      "date": "2026-12-18",
-      "url": "https://equal-love.jp/schedule/detail/10751",
       "category": "メディア",
       "time": ""
     }
