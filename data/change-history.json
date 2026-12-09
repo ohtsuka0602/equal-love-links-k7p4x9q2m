@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-09T14:44:02.837Z",
-    "updatedAt": "2026-12-08T02:45:33.140Z",
+    "checkedAt": "2026-12-09T14:45:34.256Z",
+    "updatedAt": "2026-12-09T14:45:34.256Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12530": {
+        "hash": "6d5d58761f8605662bac5983e3bd91d64ef4672742425ff52b9e5600011de18a",
+        "item": {
+          "title": "【出演情報】テレビ朝日系「くりぃむクイズ ミラクル9」※音嶋莉沙、瀧脇笙古",
+          "date": "2026-12-09",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12530",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12524": {
         "hash": "1f481dec6abda5fe8bd05fec76b46189e638e1acac9706096edc98a8aeaf1197",
         "item": {
@@ -198,16 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12510",
           "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12508": {
-        "hash": "f7fe7595db6a872ca5d41995b948a455dccb88ba8d99e6c4eb2e6342e1292b7d",
-        "item": {
-          "title": "「AOKIレディースフレッシャーズ」の新キャンペーンキャラクターに大谷映美里、大場花菜、音嶋莉沙、髙松瞳、野口衣織の就任が決定！",
-          "date": "2026-12-01",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12508",
-          "category": "お知らせ"
         }
       }
     },
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12530:6d5d58761f86",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-09T14:45:34.256Z",
+      "title": "【出演情報】テレビ朝日系「くりぃむクイズ ミラクル9」※音嶋莉沙、瀧脇笙古",
+      "url": "https://sp.equal-love.jp/news/detail/12530",
+      "date": "2026-12-09",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12524:1f481dec6abd",
       "type": "news",
@@ -1701,18 +1713,6 @@
       "title": "Artistspoken「イマフレラ...",
       "url": "https://equal-love.jp/schedule/detail/10747",
       "date": "2026-11-20",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12408:d4c7588287af",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-13T08:45:59.967Z",
-      "title": "【出演情報】NHK「第77回NHK紅白歌合戦」に＝LOVEが初出場決定！！",
-      "url": "https://sp.equal-love.jp/news/detail/12408",
-      "date": "2026-11-13",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
