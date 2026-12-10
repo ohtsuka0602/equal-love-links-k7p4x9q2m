@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-10T20:44:28.626Z",
-    "updatedAt": "2026-12-09T14:45:34.256Z",
+    "checkedAt": "2026-12-10T20:46:28.394Z",
+    "updatedAt": "2026-12-10T20:46:28.394Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12528": {
+        "hash": "e9eb8cb5cf58c7899be9db80b949084315b4e9c1cc02a9effac63cc260d28d18",
+        "item": {
+          "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
+          "date": "2026-12-11",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12528",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12530": {
         "hash": "6d5d58761f8605662bac5983e3bd91d64ef4672742425ff52b9e5600011de18a",
         "item": {
@@ -198,16 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12509",
           "category": "グッズ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12510": {
-        "hash": "25df8be08de50b11cd0b2d52515984a5898d95fbe1493961af27bfa5d0ec9442",
-        "item": {
-          "title": "【掲載情報】光文社「FLASH」※瀧脇笙古",
-          "date": "2026-12-01",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12510",
-          "category": "メディア"
         }
       }
     },
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12528:e9eb8cb5cf58",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-10T20:46:28.394Z",
+      "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12528",
+      "date": "2026-12-11",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12530:6d5d58761f86",
       "type": "news",
@@ -1701,18 +1713,6 @@
       "title": "フジテレビ系「めざましテレビ」※髙松...",
       "url": "https://equal-love.jp/schedule/detail/12383",
       "date": "2026-11-19",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10747:0e9cb89a13a9",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-13T20:45:26.249Z",
-      "title": "Artistspoken「イマフレラ...",
-      "url": "https://equal-love.jp/schedule/detail/10747",
-      "date": "2026-11-20",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""

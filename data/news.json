@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-10T14:46:09.666Z",
-    "updatedAt": "2026-12-09T14:45:34.100Z"
+    "checkedAt": "2026-12-10T20:46:28.254Z",
+    "updatedAt": "2026-12-10T20:46:28.254Z"
   },
   "news": [
+    {
+      "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
+      "date": "2026-12-11",
+      "url": "https://sp.equal-love.jp/news/detail/12528",
+      "category": "メディア"
+    },
     {
       "title": "【出演情報】テレビ朝日系「くりぃむクイズ ミラクル9」※音嶋莉沙、瀧脇笙古",
       "date": "2026-12-09",
@@ -57,12 +63,6 @@
       "date": "2026-12-02",
       "url": "https://sp.equal-love.jp/news/detail/12509",
       "category": "グッズ"
-    },
-    {
-      "title": "【掲載情報】光文社「FLASH」※瀧脇笙古",
-      "date": "2026-12-01",
-      "url": "https://sp.equal-love.jp/news/detail/12510",
-      "category": "メディア"
     }
   ]
 }
