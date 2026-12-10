@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-10T14:46:09.802Z",
+    "checkedAt": "2026-12-10T20:44:28.626Z",
     "updatedAt": "2026-12-09T14:45:34.256Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -8,13 +8,13 @@
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/10506": {
-        "hash": "c61a0fee7faffb5e131d411cc0d8b15ca22384dfdde87cda6ec039cc7be670a9",
+      "https://equal-love.jp/schedule/detail/10750": {
+        "hash": "39b5fc662d4eadb435951cf6b6175b0842e8333f27c6832938c943b129e7e8d5",
         "item": {
-          "title": "SHOWROOM『＝LOVE 山本杏...",
-          "date": "2026-12-10",
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2026-12-11",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10506",
+          "url": "https://equal-love.jp/schedule/detail/10750",
           "category": "メディア"
         }
       },
@@ -28,16 +28,6 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/10750": {
-        "hash": "39b5fc662d4eadb435951cf6b6175b0842e8333f27c6832938c943b129e7e8d5",
-        "item": {
-          "title": "Artistspoken「イマフレラ...",
-          "date": "2026-12-11",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10750",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12505": {
         "hash": "4d1cf689ea3e4deefd829c49098cb5bb249de858e2a086e8e037071a9b8a12b0",
         "item": {
@@ -45,16 +35,6 @@
           "date": "2026-12-12",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12505",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12469": {
-        "hash": "a2b229786b31257d216ff06a9cdde6e3fdda7ffaaaaa762d8ebb786f3e106442",
-        "item": {
-          "title": "TELASAオリジナル「アイ=ラブ！...",
-          "date": "2026-12-12",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12469",
           "category": "メディア"
         }
       },
@@ -78,13 +58,13 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12507": {
-        "hash": "9a1801d3dd710ca309bc78c891e14ffba320d54ef374796db04e1b435f8e5f0e",
+      "https://equal-love.jp/schedule/detail/12469": {
+        "hash": "a2b229786b31257d216ff06a9cdde6e3fdda7ffaaaaa762d8ebb786f3e106442",
         "item": {
-          "title": "TBS系「CDTVライブ！ライブ！ク...",
-          "date": "2026-12-14",
+          "title": "TELASAオリジナル「アイ=ラブ！...",
+          "date": "2026-12-12",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12507",
+          "url": "https://equal-love.jp/schedule/detail/12469",
           "category": "メディア"
         }
       },
@@ -98,6 +78,16 @@
           "category": "メディア"
         }
       },
+      "https://equal-love.jp/schedule/detail/12507": {
+        "hash": "9a1801d3dd710ca309bc78c891e14ffba320d54ef374796db04e1b435f8e5f0e",
+        "item": {
+          "title": "TBS系「CDTVライブ！ライブ！ク...",
+          "date": "2026-12-14",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12507",
+          "category": "メディア"
+        }
+      },
       "https://equal-love.jp/schedule/detail/10751": {
         "hash": "b7159fc9aa1f29c1c317980092f31c30542f7638d8c891e8f6350f886710cedf",
         "item": {
@@ -105,6 +95,16 @@
           "date": "2026-12-18",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10751",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12398": {
+        "hash": "b31ef7251a49533bde720debf34afd471c2b2f31dc6af97648a7174854454d8d",
+        "item": {
+          "title": "AT-X「マヂラブ・野口衣織のマヂで...",
+          "date": "2026-12-19",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12398",
           "category": "メディア"
         }
       }

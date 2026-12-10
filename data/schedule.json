@@ -1,13 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-10T14:44:03.694Z",
-    "updatedAt": "2026-12-08T20:46:39.437Z"
+    "checkedAt": "2026-12-10T20:44:28.482Z",
+    "updatedAt": "2026-12-10T20:44:28.482Z"
   },
   "schedule": [
     {
-      "title": "SHOWROOM『＝LOVE 山本杏...",
-      "date": "2026-12-10",
-      "url": "https://equal-love.jp/schedule/detail/10506",
+      "title": "Artistspoken「イマフレラ...",
+      "date": "2026-12-11",
+      "url": "https://equal-love.jp/schedule/detail/10750",
       "category": "メディア",
       "time": ""
     },
@@ -19,23 +19,9 @@
       "time": ""
     },
     {
-      "title": "Artistspoken「イマフレラ...",
-      "date": "2026-12-11",
-      "url": "https://equal-love.jp/schedule/detail/10750",
-      "category": "メディア",
-      "time": ""
-    },
-    {
       "title": "テレビ東京「出没！アド街ック天国」※...",
       "date": "2026-12-12",
       "url": "https://equal-love.jp/schedule/detail/12505",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "TELASAオリジナル「アイ=ラブ！...",
-      "date": "2026-12-12",
-      "url": "https://equal-love.jp/schedule/detail/12469",
       "category": "メディア",
       "time": ""
     },
@@ -54,9 +40,9 @@
       "time": ""
     },
     {
-      "title": "TBS系「CDTVライブ！ライブ！ク...",
-      "date": "2026-12-14",
-      "url": "https://equal-love.jp/schedule/detail/12507",
+      "title": "TELASAオリジナル「アイ=ラブ！...",
+      "date": "2026-12-12",
+      "url": "https://equal-love.jp/schedule/detail/12469",
       "category": "メディア",
       "time": ""
     },
@@ -68,9 +54,23 @@
       "time": ""
     },
     {
+      "title": "TBS系「CDTVライブ！ライブ！ク...",
+      "date": "2026-12-14",
+      "url": "https://equal-love.jp/schedule/detail/12507",
+      "category": "メディア",
+      "time": ""
+    },
+    {
       "title": "Artistspoken「イマフレラ...",
       "date": "2026-12-18",
       "url": "https://equal-love.jp/schedule/detail/10751",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "AT-X「マヂラブ・野口衣織のマヂで...",
+      "date": "2026-12-19",
+      "url": "https://equal-love.jp/schedule/detail/12398",
       "category": "メディア",
       "time": ""
     }
