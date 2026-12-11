@@ -1,43 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-11T14:46:11.748Z",
-    "updatedAt": "2026-12-11T14:46:11.748Z",
+    "checkedAt": "2026-12-11T20:44:37.492Z",
+    "updatedAt": "2026-12-11T20:44:37.492Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/10750": {
-        "hash": "39b5fc662d4eadb435951cf6b6175b0842e8333f27c6832938c943b129e7e8d5",
-        "item": {
-          "title": "Artistspoken「イマフレラ...",
-          "date": "2026-12-11",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10750",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12501": {
-        "hash": "ffcdfc985f8acac13da9bad632e246573027d04b1be3b6527b8e805d57714e5d",
-        "item": {
-          "title": "YouTube「マヂラブ・野口衣織の...",
-          "date": "2026-12-11",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12501",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12547": {
-        "hash": "be7e48680ce311ded33b659db8dd96ab84cd0d0a1a0824e515edb030906fbb53",
-        "item": {
-          "title": "宝島社「sweet 1月号」※髙松瞳",
-          "date": "2026-12-11",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12547",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12521": {
         "hash": "b725c803efe8062d03e4490b628aebd980c5ccd8230235db9bf9a1941c57f73d",
         "item": {
@@ -105,6 +75,36 @@
           "date": "2026-12-18",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10751",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12398": {
+        "hash": "b31ef7251a49533bde720debf34afd471c2b2f31dc6af97648a7174854454d8d",
+        "item": {
+          "title": "AT-X「マヂラブ・野口衣織のマヂで...",
+          "date": "2026-12-19",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12398",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12536": {
+        "hash": "a53df91f76296a13f0ab3cab9fe36e6361ecac222bc3873176413e330a6e6d29",
+        "item": {
+          "title": "フジテレビ「PITARI」※野口衣織",
+          "date": "2026-12-19",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12536",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10456": {
+        "hash": "6ccc6662dde37a5d88ca97e0fd8773b1ad2b759351eda7d9d4c3f1b1078337b8",
+        "item": {
+          "title": "ニッポン放送「＝LOVEのイコラフ」",
+          "date": "2026-12-21",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10456",
           "category": "メディア"
         }
       }
@@ -507,6 +507,30 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12536:a53df91f7629",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-11T20:44:37.492Z",
+      "title": "フジテレビ「PITARI」※野口衣織",
+      "url": "https://equal-love.jp/schedule/detail/12536",
+      "date": "2026-12-19",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/10456:6ccc6662dde3",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-11T20:44:37.492Z",
+      "title": "ニッポン放送「＝LOVEのイコラフ」",
+      "url": "https://equal-love.jp/schedule/detail/10456",
+      "date": "2026-12-21",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12539:582e44523839",
       "type": "news",
@@ -1688,30 +1712,6 @@
       "url": "https://equal-love.jp/schedule/detail/11189",
       "date": "2026-11-15",
       "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12289:5ff3a4a877c2",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-14T19:07:47.211Z",
-      "title": "握手会 ＝LOVE映像商品 『＝LOVE S...",
-      "url": "https://equal-love.jp/schedule/detail/12289",
-      "date": "2026-11-21",
-      "category": "",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/11594:614eaed97945",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-14T19:07:47.211Z",
-      "title": "握手会 ＝LOVE 21stシングル発売記念...",
-      "url": "https://equal-love.jp/schedule/detail/11594",
-      "date": "2026-11-22",
-      "category": "",
       "memberNames": [],
       "sourceName": ""
     }
