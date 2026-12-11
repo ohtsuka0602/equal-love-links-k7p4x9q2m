@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-11T08:45:43.766Z",
+    "checkedAt": "2026-12-11T14:44:36.001Z",
     "updatedAt": "2026-12-11T07:18:16.508Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -8,13 +8,13 @@
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12547": {
-        "hash": "be7e48680ce311ded33b659db8dd96ab84cd0d0a1a0824e515edb030906fbb53",
+      "https://equal-love.jp/schedule/detail/10750": {
+        "hash": "39b5fc662d4eadb435951cf6b6175b0842e8333f27c6832938c943b129e7e8d5",
         "item": {
-          "title": "宝島社「sweet 1月号」※髙松瞳",
+          "title": "Artistspoken「イマフレラ...",
           "date": "2026-12-11",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12547",
+          "url": "https://equal-love.jp/schedule/detail/10750",
           "category": "メディア"
         }
       },
@@ -28,43 +28,13 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/10750": {
-        "hash": "39b5fc662d4eadb435951cf6b6175b0842e8333f27c6832938c943b129e7e8d5",
+      "https://equal-love.jp/schedule/detail/12547": {
+        "hash": "be7e48680ce311ded33b659db8dd96ab84cd0d0a1a0824e515edb030906fbb53",
         "item": {
-          "title": "Artistspoken「イマフレラ...",
+          "title": "宝島社「sweet 1月号」※髙松瞳",
           "date": "2026-12-11",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10750",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12505": {
-        "hash": "4d1cf689ea3e4deefd829c49098cb5bb249de858e2a086e8e037071a9b8a12b0",
-        "item": {
-          "title": "テレビ東京「出没！アド街ック天国」※...",
-          "date": "2026-12-12",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12505",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12523": {
-        "hash": "003439a23d75f27fd13605a3bc4ff2659442af480a9c6337b67af00f80b8748a",
-        "item": {
-          "title": "NHK総合「Venue101」※＝L...",
-          "date": "2026-12-12",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12523",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12469": {
-        "hash": "a2b229786b31257d216ff06a9cdde6e3fdda7ffaaaaa762d8ebb786f3e106442",
-        "item": {
-          "title": "TELASAオリジナル「アイ=ラブ！...",
-          "date": "2026-12-12",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12469",
+          "url": "https://equal-love.jp/schedule/detail/12547",
           "category": "メディア"
         }
       },
@@ -78,13 +48,33 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/10455": {
-        "hash": "163514ee0ed551f0e095e0ef69d85c7fcaa4db52fc7b3504e56952095acb9465",
+      "https://equal-love.jp/schedule/detail/12505": {
+        "hash": "4d1cf689ea3e4deefd829c49098cb5bb249de858e2a086e8e037071a9b8a12b0",
         "item": {
-          "title": "ニッポン放送「＝LOVEのイコラフ」",
-          "date": "2026-12-14",
+          "title": "テレビ東京「出没！アド街ック天国」※...",
+          "date": "2026-12-12",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10455",
+          "url": "https://equal-love.jp/schedule/detail/12505",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12469": {
+        "hash": "a2b229786b31257d216ff06a9cdde6e3fdda7ffaaaaa762d8ebb786f3e106442",
+        "item": {
+          "title": "TELASAオリジナル「アイ=ラブ！...",
+          "date": "2026-12-12",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12469",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12523": {
+        "hash": "003439a23d75f27fd13605a3bc4ff2659442af480a9c6337b67af00f80b8748a",
+        "item": {
+          "title": "NHK総合「Venue101」※＝L...",
+          "date": "2026-12-12",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12523",
           "category": "メディア"
         }
       },
@@ -95,6 +85,16 @@
           "date": "2026-12-14",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12507",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10455": {
+        "hash": "163514ee0ed551f0e095e0ef69d85c7fcaa4db52fc7b3504e56952095acb9465",
+        "item": {
+          "title": "ニッポン放送「＝LOVEのイコラフ」",
+          "date": "2026-12-14",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10455",
           "category": "メディア"
         }
       },

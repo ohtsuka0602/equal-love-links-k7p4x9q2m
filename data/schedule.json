@@ -1,13 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-11T07:06:43.566Z",
-    "updatedAt": "2026-12-11T07:06:43.566Z"
+    "checkedAt": "2026-12-11T14:44:35.842Z",
+    "updatedAt": "2026-12-11T14:44:35.842Z"
   },
   "schedule": [
     {
-      "title": "宝島社「sweet 1月号」※髙松瞳",
+      "title": "Artistspoken「イマフレラ...",
       "date": "2026-12-11",
-      "url": "https://equal-love.jp/schedule/detail/12547",
+      "url": "https://equal-love.jp/schedule/detail/10750",
       "category": "メディア",
       "time": ""
     },
@@ -19,30 +19,9 @@
       "time": ""
     },
     {
-      "title": "Artistspoken「イマフレラ...",
+      "title": "宝島社「sweet 1月号」※髙松瞳",
       "date": "2026-12-11",
-      "url": "https://equal-love.jp/schedule/detail/10750",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "テレビ東京「出没！アド街ック天国」※...",
-      "date": "2026-12-12",
-      "url": "https://equal-love.jp/schedule/detail/12505",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "NHK総合「Venue101」※＝L...",
-      "date": "2026-12-12",
-      "url": "https://equal-love.jp/schedule/detail/12523",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "TELASAオリジナル「アイ=ラブ！...",
-      "date": "2026-12-12",
-      "url": "https://equal-love.jp/schedule/detail/12469",
+      "url": "https://equal-love.jp/schedule/detail/12547",
       "category": "メディア",
       "time": ""
     },
@@ -54,9 +33,23 @@
       "time": ""
     },
     {
-      "title": "ニッポン放送「＝LOVEのイコラフ」",
-      "date": "2026-12-14",
-      "url": "https://equal-love.jp/schedule/detail/10455",
+      "title": "テレビ東京「出没！アド街ック天国」※...",
+      "date": "2026-12-12",
+      "url": "https://equal-love.jp/schedule/detail/12505",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "TELASAオリジナル「アイ=ラブ！...",
+      "date": "2026-12-12",
+      "url": "https://equal-love.jp/schedule/detail/12469",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "NHK総合「Venue101」※＝L...",
+      "date": "2026-12-12",
+      "url": "https://equal-love.jp/schedule/detail/12523",
       "category": "メディア",
       "time": ""
     },
@@ -64,6 +57,13 @@
       "title": "TBS系「CDTVライブ！ライブ！ク...",
       "date": "2026-12-14",
       "url": "https://equal-love.jp/schedule/detail/12507",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "ニッポン放送「＝LOVEのイコラフ」",
+      "date": "2026-12-14",
+      "url": "https://equal-love.jp/schedule/detail/10455",
       "category": "メディア",
       "time": ""
     },
