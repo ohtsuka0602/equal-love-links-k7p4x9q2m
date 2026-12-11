@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-11T14:46:11.573Z",
-    "updatedAt": "2026-12-11T14:46:11.573Z"
+    "checkedAt": "2026-12-11T20:46:19.272Z",
+    "updatedAt": "2026-12-11T20:46:19.272Z"
   },
   "news": [
+    {
+      "title": "【出演情報】フジテレビ「PITARI」※野口衣織",
+      "date": "2026-12-12",
+      "url": "https://sp.equal-love.jp/news/detail/12535",
+      "category": "メディア"
+    },
     {
       "title": "【出演情報】TBS系「第68回 輝く！日本レコード大賞」※＝LOVE",
       "date": "2026-12-11",
@@ -56,12 +62,6 @@
       "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
       "date": "2026-12-05",
       "url": "https://sp.equal-love.jp/news/detail/12522",
-      "category": "メディア"
-    },
-    {
-      "title": "【出演情報】日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅",
-      "date": "2026-12-05",
-      "url": "https://sp.equal-love.jp/news/detail/12520",
       "category": "メディア"
     }
   ]

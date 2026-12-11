@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-11T20:44:37.492Z",
-    "updatedAt": "2026-12-11T20:44:37.492Z",
+    "checkedAt": "2026-12-11T20:46:19.490Z",
+    "updatedAt": "2026-12-11T20:46:19.490Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12535": {
+        "hash": "1a28aebe99ba1dce73897af2116064d5f357dff613a10d1cd9d86c9acb7479d0",
+        "item": {
+          "title": "【出演情報】フジテレビ「PITARI」※野口衣織",
+          "date": "2026-12-12",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12535",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12539": {
         "hash": "582e44523839066e0a538821d521c6a501d4879b1ce33cc9d3c725671c834b79",
         "item": {
@@ -197,16 +207,6 @@
           "date": "2026-12-05",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12522",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12520": {
-        "hash": "1ed627fd9afa840fc17e8e9f8a1f17d22da27c30ae3e12a0de7dfd5215bfa5dc",
-        "item": {
-          "title": "【出演情報】日本テレビ系「1億人の大質問!?笑ってコラえて！」※齋藤樹愛羅",
-          "date": "2026-12-05",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12520",
           "category": "メディア"
         }
       }
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12535:1a28aebe99ba",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-11T20:46:19.490Z",
+      "title": "【出演情報】フジテレビ「PITARI」※野口衣織",
+      "url": "https://sp.equal-love.jp/news/detail/12535",
+      "date": "2026-12-12",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12536:a53df91f7629",
       "type": "schedule",
@@ -1698,18 +1710,6 @@
       "occurredAt": "2026-11-15T02:44:11.686Z",
       "title": "FM NACK5『＝LOVE大場花菜...",
       "url": "https://equal-love.jp/schedule/detail/12307",
-      "date": "2026-11-15",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/11189:ed7edaec8139",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-15T02:44:11.686Z",
-      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
-      "url": "https://equal-love.jp/schedule/detail/11189",
       "date": "2026-11-15",
       "category": "メディア",
       "memberNames": [],
