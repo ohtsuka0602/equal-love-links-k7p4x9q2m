@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-11T07:06:43.715Z",
-    "updatedAt": "2026-12-11T07:06:43.715Z",
+    "checkedAt": "2026-12-11T07:18:16.508Z",
+    "updatedAt": "2026-12-11T07:18:16.508Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,26 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12527": {
+        "hash": "db6ecfe45cf6f77e758344c1d7b8ccb4f026a80b1559a15dfcdd0238e78c9119",
+        "item": {
+          "title": "【出演情報】「evelyn 2027 New season collection モデル」※音嶋莉沙",
+          "date": "2026-12-11",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12527",
+          "category": "メディア"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12546": {
+        "hash": "ccbdce49cb67c5a7ac7960527eb1ba03b064b69a86e0a92d9bbb340be9a34e6d",
+        "item": {
+          "title": "【掲載情報】宝島社「sweet 1月号」※髙松瞳",
+          "date": "2026-12-11",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12546",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12528": {
         "hash": "e9eb8cb5cf58c7899be9db80b949084315b4e9c1cc02a9effac63cc260d28d18",
         "item": {
@@ -188,26 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12515",
           "category": "ライブ/イベント"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12514": {
-        "hash": "cf7d7b944717d35d8f15ca2cce969b6e3cdda9e164e80e09311496ce020d6a47",
-        "item": {
-          "title": "『生誕祭イベント~supported by IKONOIJOY Puzzle~』（1月）FC限定チケット受付開始のお知らせ",
-          "date": "2026-12-03",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12514",
-          "category": "ライブ/イベント"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12509": {
-        "hash": "ec97b82a11482b04955801535c8babfe9b9591b78412450cd45223747c284905",
-        "item": {
-          "title": "生写真セット(21stcw「夏名残サマーチューン」)発売！",
-          "date": "2026-12-02",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12509",
-          "category": "グッズ"
         }
       }
     },
@@ -507,6 +507,30 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12527:db6ecfe45cf6",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-11T07:18:16.508Z",
+      "title": "【出演情報】「evelyn 2027 New season collection モデル」※音嶋莉沙",
+      "url": "https://sp.equal-love.jp/news/detail/12527",
+      "date": "2026-12-11",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12546:ccbdce49cb67",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-11T07:18:16.508Z",
+      "title": "【掲載情報】宝島社「sweet 1月号」※髙松瞳",
+      "url": "https://sp.equal-love.jp/news/detail/12546",
+      "date": "2026-12-11",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12547:be7e48680ce3",
       "type": "schedule",
@@ -1690,32 +1714,6 @@
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12405:c66a7b83b726",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-14T14:44:44.133Z",
-      "title": "＝LOVE 諸橋沙夏 2nd Solo concert ～ Serenade For You ～グッズ通販サイトでの販売のお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12405",
-      "date": "2026-11-14",
-      "category": "グッズ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "youtube:added:1riE18NmNgw:4b6743e8547a",
-      "type": "youtube",
-      "action": "added",
-      "occurredAt": "2026-11-14T08:45:39.671Z",
-      "title": "みりにゃ、初めての日高屋",
-      "url": "https://www.youtube.com/watch?v=1riE18NmNgw",
-      "date": "2026-11-14T04:00:21Z",
-      "category": "",
-      "memberNames": [
-        "大谷 映美里"
-      ],
-      "sourceName": "大谷 映美里"
     }
   ]
 }
