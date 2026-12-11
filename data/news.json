@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-11T08:45:43.625Z",
-    "updatedAt": "2026-12-11T07:18:16.313Z"
+    "checkedAt": "2026-12-11T14:46:11.573Z",
+    "updatedAt": "2026-12-11T14:46:11.573Z"
   },
   "news": [
+    {
+      "title": "【出演情報】TBS系「第68回 輝く！日本レコード大賞」※＝LOVE",
+      "date": "2026-12-11",
+      "url": "https://sp.equal-love.jp/news/detail/12539",
+      "category": "メディア"
+    },
     {
       "title": "【出演情報】「evelyn 2027 New season collection モデル」※音嶋莉沙",
       "date": "2026-12-11",
@@ -57,12 +63,6 @@
       "date": "2026-12-05",
       "url": "https://sp.equal-love.jp/news/detail/12520",
       "category": "メディア"
-    },
-    {
-      "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」FC先行チケット受付開始のお知らせ",
-      "date": "2026-12-05",
-      "url": "https://sp.equal-love.jp/news/detail/12515",
-      "category": "ライブ/イベント"
     }
   ]
 }

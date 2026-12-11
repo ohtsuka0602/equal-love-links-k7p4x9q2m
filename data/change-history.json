@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-11T14:44:36.001Z",
-    "updatedAt": "2026-12-11T07:18:16.508Z",
+    "checkedAt": "2026-12-11T14:46:11.748Z",
+    "updatedAt": "2026-12-11T14:46:11.748Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12539": {
+        "hash": "582e44523839066e0a538821d521c6a501d4879b1ce33cc9d3c725671c834b79",
+        "item": {
+          "title": "【出演情報】TBS系「第68回 輝く！日本レコード大賞」※＝LOVE",
+          "date": "2026-12-11",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12539",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12527": {
         "hash": "db6ecfe45cf6f77e758344c1d7b8ccb4f026a80b1559a15dfcdd0238e78c9119",
         "item": {
@@ -198,16 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12520",
           "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12515": {
-        "hash": "959eb85cc9c00a5796cbf0c57a9978f97c48883cb0e52a537ec050815b364a77",
-        "item": {
-          "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」FC先行チケット受付開始のお知らせ",
-          "date": "2026-12-05",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12515",
-          "category": "ライブ/イベント"
         }
       }
     },
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12539:582e44523839",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-11T14:46:11.748Z",
+      "title": "【出演情報】TBS系「第68回 輝く！日本レコード大賞」※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12539",
+      "date": "2026-12-11",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12527:db6ecfe45cf6",
       "type": "news",
@@ -1700,18 +1712,6 @@
       "url": "https://equal-love.jp/schedule/detail/11594",
       "date": "2026-11-22",
       "category": "",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10452:25173be3b548",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-14T19:07:47.211Z",
-      "title": "ニッポン放送「＝LOVEのイコラフ」",
-      "url": "https://equal-love.jp/schedule/detail/10452",
-      "date": "2026-11-23",
-      "category": "メディア",
       "memberNames": [],
       "sourceName": ""
     }
