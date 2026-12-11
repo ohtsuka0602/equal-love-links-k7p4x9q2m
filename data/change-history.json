@@ -1,20 +1,20 @@
 {
   "meta": {
-    "checkedAt": "2026-12-11T02:46:05.474Z",
-    "updatedAt": "2026-12-10T20:46:28.394Z",
+    "checkedAt": "2026-12-11T07:06:43.715Z",
+    "updatedAt": "2026-12-11T07:06:43.715Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/10750": {
-        "hash": "39b5fc662d4eadb435951cf6b6175b0842e8333f27c6832938c943b129e7e8d5",
+      "https://equal-love.jp/schedule/detail/12547": {
+        "hash": "be7e48680ce311ded33b659db8dd96ab84cd0d0a1a0824e515edb030906fbb53",
         "item": {
-          "title": "Artistspoken「イマフレラ...",
+          "title": "宝島社「sweet 1月号」※髙松瞳",
           "date": "2026-12-11",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10750",
+          "url": "https://equal-love.jp/schedule/detail/12547",
           "category": "メディア"
         }
       },
@@ -28,6 +28,16 @@
           "category": "メディア"
         }
       },
+      "https://equal-love.jp/schedule/detail/10750": {
+        "hash": "39b5fc662d4eadb435951cf6b6175b0842e8333f27c6832938c943b129e7e8d5",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2026-12-11",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10750",
+          "category": "メディア"
+        }
+      },
       "https://equal-love.jp/schedule/detail/12505": {
         "hash": "4d1cf689ea3e4deefd829c49098cb5bb249de858e2a086e8e037071a9b8a12b0",
         "item": {
@@ -35,16 +45,6 @@
           "date": "2026-12-12",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12505",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12521": {
-        "hash": "b725c803efe8062d03e4490b628aebd980c5ccd8230235db9bf9a1941c57f73d",
-        "item": {
-          "title": "日本テレビ系「1億人の大質問!?笑っ...",
-          "date": "2026-12-12",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12521",
           "category": "メディア"
         }
       },
@@ -65,6 +65,16 @@
           "date": "2026-12-12",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12469",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12521": {
+        "hash": "b725c803efe8062d03e4490b628aebd980c5ccd8230235db9bf9a1941c57f73d",
+        "item": {
+          "title": "日本テレビ系「1億人の大質問!?笑っ...",
+          "date": "2026-12-12",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12521",
           "category": "メディア"
         }
       },
@@ -95,16 +105,6 @@
           "date": "2026-12-18",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10751",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12398": {
-        "hash": "b31ef7251a49533bde720debf34afd471c2b2f31dc6af97648a7174854454d8d",
-        "item": {
-          "title": "AT-X「マヂラブ・野口衣織のマヂで...",
-          "date": "2026-12-19",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12398",
           "category": "メディア"
         }
       }
@@ -507,6 +507,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12547:be7e48680ce3",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-11T07:06:43.715Z",
+      "title": "宝島社「sweet 1月号」※髙松瞳",
+      "url": "https://equal-love.jp/schedule/detail/12547",
+      "date": "2026-12-11",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12528:e9eb8cb5cf58",
       "type": "news",
@@ -1704,18 +1716,6 @@
         "大谷 映美里"
       ],
       "sourceName": "大谷 映美里"
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12383:d4cb532f70e7",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-13T20:45:26.249Z",
-      "title": "フジテレビ系「めざましテレビ」※髙松...",
-      "url": "https://equal-love.jp/schedule/detail/12383",
-      "date": "2026-11-19",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
     }
   ]
 }
