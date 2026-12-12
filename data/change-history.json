@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-12T08:46:56.025Z",
-    "updatedAt": "2026-12-11T20:46:19.490Z",
+    "checkedAt": "2026-12-12T14:45:26.830Z",
+    "updatedAt": "2026-12-12T14:45:26.830Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,26 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12541": {
+        "hash": "b721dbb398a2cc10d2ceeaf95c4ae33d4d84599a35377443e407c235dfb306ac",
+        "item": {
+          "title": "【お知らせ】メンバーへのファンレター・プレゼントについて",
+          "date": "2026-12-12",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12541",
+          "category": "お知らせ"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12532": {
+        "hash": "fe62b0e939e5670901bdfd32b51b7434b99b496cec62de7abb7d838ea5d3cfe7",
+        "item": {
+          "title": "生写真セット(ぬいぐるみマスコット②)発売！",
+          "date": "2026-12-12",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12532",
+          "category": "グッズ"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12535": {
         "hash": "1a28aebe99ba1dce73897af2116064d5f357dff613a10d1cd9d86c9acb7479d0",
         "item": {
@@ -189,29 +209,23 @@
           "url": "https://sp.equal-love.jp/news/detail/12517",
           "category": "ライブ/イベント"
         }
-      },
-      "https://sp.equal-love.jp/news/detail/12516": {
-        "hash": "9a5ca0408faee9b2d8d5a63980da8bd97acef5e7864697ff106f61176c8848ce",
-        "item": {
-          "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」番組観覧ご招待のお知らせ",
-          "date": "2026-12-07",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12516",
-          "category": "ライブ/イベント"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12522": {
-        "hash": "d6b1b04da2f9b122b28cc670f58154d9958fed179293dc1396d81f8ce3c2b85a",
-        "item": {
-          "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
-          "date": "2026-12-05",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12522",
-          "category": "メディア"
-        }
       }
     },
     "youtube": {
+      "-Ek030kiS4w": {
+        "hash": "6b3e4510c9228449aac3cf08c51d6b165c47931b8c33f5ed1ef677687b78776b",
+        "item": {
+          "videoId": "-Ek030kiS4w",
+          "title": "【祝】「第77回NHK紅白歌合戦」初出場決定 / ＝LOVE（イコールラブ）",
+          "url": "https://www.youtube.com/watch?v=-Ek030kiS4w",
+          "thumbnail": "https://i.ytimg.com/vi/-Ek030kiS4w/maxresdefault.jpg",
+          "publishedAt": "2026-12-12T10:30:26Z",
+          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+          "sourceName": "=LOVE オフィシャル",
+          "memberNames": []
+        }
+      },
       "FefRNzUE97I": {
         "hash": "2434ef9425e2a7374b5b9f025ccaa415c8137399d2f9b915e5aa7689a0ff4e92",
         "item": {
@@ -273,22 +287,6 @@
           "sourceName": "音嶋 莉沙",
           "memberNames": [
             "音嶋 莉沙"
-          ]
-        }
-      },
-      "1riE18NmNgw": {
-        "hash": "4b6743e8547ac5a2024c8405718dc8c9fadeaea5f075cf726a82b2f591c3f459",
-        "item": {
-          "videoId": "1riE18NmNgw",
-          "title": "みりにゃ、初めての日高屋",
-          "url": "https://www.youtube.com/watch?v=1riE18NmNgw",
-          "thumbnail": "https://i.ytimg.com/vi/1riE18NmNgw/maxresdefault.jpg",
-          "publishedAt": "2026-11-14T04:00:21Z",
-          "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
-          "channelName": "みりにゃと申します。",
-          "sourceName": "大谷 映美里",
-          "memberNames": [
-            "大谷 映美里"
           ]
         }
       }
@@ -507,6 +505,42 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12541:b721dbb398a2",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-12T14:45:26.830Z",
+      "title": "【お知らせ】メンバーへのファンレター・プレゼントについて",
+      "url": "https://sp.equal-love.jp/news/detail/12541",
+      "date": "2026-12-12",
+      "category": "お知らせ",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12532:fe62b0e939e5",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-12T14:45:26.830Z",
+      "title": "生写真セット(ぬいぐるみマスコット②)発売！",
+      "url": "https://sp.equal-love.jp/news/detail/12532",
+      "date": "2026-12-12",
+      "category": "グッズ",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "youtube:added:-Ek030kiS4w:6b3e4510c922",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-12T14:45:26.830Z",
+      "title": "【祝】「第77回NHK紅白歌合戦」初出場決定 / ＝LOVE（イコールラブ）",
+      "url": "https://www.youtube.com/watch?v=-Ek030kiS4w",
+      "date": "2026-12-12T10:30:26Z",
+      "category": "",
+      "memberNames": [],
+      "sourceName": "=LOVE オフィシャル"
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12535:1a28aebe99ba",
       "type": "news",
@@ -1676,42 +1710,6 @@
       "url": "https://equal-love.jp/schedule/detail/12290",
       "date": "2026-11-24",
       "category": "",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12384:51f92d859d73",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-15T19:45:26.336Z",
-      "title": "フジテレビ系「めざましテレビ」※髙松...",
-      "url": "https://equal-love.jp/schedule/detail/12384",
-      "date": "2026-11-24",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12411:0bb83c563f43",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-15T09:54:31.619Z",
-      "title": "生写真セット(「恋、はじめました。」MV衣装②)発売！",
-      "url": "https://sp.equal-love.jp/news/detail/12411",
-      "date": "2026-11-15",
-      "category": "グッズ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12307:4f4ec1a12d69",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-15T02:44:11.686Z",
-      "title": "FM NACK5『＝LOVE大場花菜...",
-      "url": "https://equal-love.jp/schedule/detail/12307",
-      "date": "2026-11-15",
-      "category": "メディア",
       "memberNames": [],
       "sourceName": ""
     }

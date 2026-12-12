@@ -1,9 +1,20 @@
 {
   "meta": {
-    "checkedAt": "2026-12-12T08:46:50.070Z",
-    "updatedAt": "2026-11-29T14:44:42.438Z"
+    "checkedAt": "2026-12-12T14:45:20.846Z",
+    "updatedAt": "2026-12-12T14:45:20.846Z"
   },
   "videos": [
+    {
+      "videoId": "-Ek030kiS4w",
+      "title": "【祝】「第77回NHK紅白歌合戦」初出場決定 / ＝LOVE（イコールラブ）",
+      "url": "https://www.youtube.com/watch?v=-Ek030kiS4w",
+      "thumbnail": "https://i.ytimg.com/vi/-Ek030kiS4w/maxresdefault.jpg",
+      "publishedAt": "2026-12-12T10:30:26Z",
+      "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+      "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+      "sourceName": "=LOVE オフィシャル",
+      "memberNames": []
+    },
     {
       "videoId": "FefRNzUE97I",
       "title": "【蟹旅行】富山に初上陸！🦀地元グルメを食べ飲み歩きで大優勝！！！🍺【珍道中】",
@@ -54,19 +65,6 @@
       "sourceName": "音嶋 莉沙",
       "memberNames": [
         "音嶋 莉沙"
-      ]
-    },
-    {
-      "videoId": "1riE18NmNgw",
-      "title": "みりにゃ、初めての日高屋",
-      "url": "https://www.youtube.com/watch?v=1riE18NmNgw",
-      "thumbnail": "https://i.ytimg.com/vi/1riE18NmNgw/maxresdefault.jpg",
-      "publishedAt": "2026-11-14T04:00:21Z",
-      "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
-      "channelName": "みりにゃと申します。",
-      "sourceName": "大谷 映美里",
-      "memberNames": [
-        "大谷 映美里"
       ]
     }
   ]
