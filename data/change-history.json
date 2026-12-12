@@ -1,53 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-12T20:45:28.465Z",
-    "updatedAt": "2026-12-12T14:45:26.830Z",
+    "checkedAt": "2026-12-12T20:46:08.642Z",
+    "updatedAt": "2026-12-12T20:46:08.642Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12521": {
-        "hash": "b725c803efe8062d03e4490b628aebd980c5ccd8230235db9bf9a1941c57f73d",
-        "item": {
-          "title": "日本テレビ系「1億人の大質問!?笑っ...",
-          "date": "2026-12-12",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12521",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12505": {
-        "hash": "4d1cf689ea3e4deefd829c49098cb5bb249de858e2a086e8e037071a9b8a12b0",
-        "item": {
-          "title": "テレビ東京「出没！アド街ック天国」※...",
-          "date": "2026-12-12",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12505",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12469": {
-        "hash": "a2b229786b31257d216ff06a9cdde6e3fdda7ffaaaaa762d8ebb786f3e106442",
-        "item": {
-          "title": "TELASAオリジナル「アイ=ラブ！...",
-          "date": "2026-12-12",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12469",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12523": {
-        "hash": "003439a23d75f27fd13605a3bc4ff2659442af480a9c6337b67af00f80b8748a",
-        "item": {
-          "title": "NHK総合「Venue101」※＝L...",
-          "date": "2026-12-12",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12523",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12507": {
         "hash": "9a1801d3dd710ca309bc78c891e14ffba320d54ef374796db04e1b435f8e5f0e",
         "item": {
@@ -105,6 +65,46 @@
           "date": "2026-12-21",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10456",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12393": {
+        "hash": "00d3b414fe9a612e76e31442d4a14305d0b24c3d03287587b2819e7f946fdf47",
+        "item": {
+          "title": "小学館「美的 2027年2月号」※＝...",
+          "date": "2026-12-22",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12393",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12531": {
+        "hash": "6c166261734ea953e05c3c83adc16aa3bc28b653e7d27737811dd4ac175cb073",
+        "item": {
+          "title": "テレビ朝日系「くりぃむクイズ ミラク...",
+          "date": "2026-12-23",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12531",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12282": {
+        "hash": "fafbf586e3e952c0d21dc246cf401fb8f11fe2663bb9f757898d7007c212a683",
+        "item": {
+          "title": "【発売日】＝LOVE STADIUM...",
+          "date": "2026-12-23",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12282",
+          "category": "リリース"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12503": {
+        "hash": "b35fc1baba0e2904b5b4e39fb407e819e5c32cc50d6ec6f743596c5906166233",
+        "item": {
+          "title": "テレビ朝日系「MUSIC STATI...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12503",
           "category": "メディア"
         }
       }
@@ -505,6 +505,54 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12393:00d3b414fe9a",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-12T20:46:08.642Z",
+      "title": "小学館「美的 2027年2月号」※＝...",
+      "url": "https://equal-love.jp/schedule/detail/12393",
+      "date": "2026-12-22",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12531:6c166261734e",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-12T20:46:08.642Z",
+      "title": "テレビ朝日系「くりぃむクイズ ミラク...",
+      "url": "https://equal-love.jp/schedule/detail/12531",
+      "date": "2026-12-23",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12282:fafbf586e3e9",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-12T20:46:08.642Z",
+      "title": "【発売日】＝LOVE STADIUM...",
+      "url": "https://equal-love.jp/schedule/detail/12282",
+      "date": "2026-12-23",
+      "category": "リリース",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12503:b35fc1baba0e",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-12T20:46:08.642Z",
+      "title": "テレビ朝日系「MUSIC STATI...",
+      "url": "https://equal-love.jp/schedule/detail/12503",
+      "date": "2026-12-25",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12541:b721dbb398a2",
       "type": "news",
@@ -1662,54 +1710,6 @@
       "url": "https://sp.equal-love.jp/news/detail/12406",
       "date": "2026-11-17",
       "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12407:7f125da030f1",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-17T02:44:04.961Z",
-      "title": "サンケイスポーツ「BAY☆スタ」第4...",
-      "url": "https://equal-love.jp/schedule/detail/12407",
-      "date": "2026-11-18",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/11852:8a75528d1241",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-16T20:44:53.229Z",
-      "title": "「GIFT 〜Girls Idol ...",
-      "url": "https://equal-love.jp/schedule/detail/11852",
-      "date": "2026-11-27",
-      "category": "ライブ/イベント",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12256:f94e96b80a08",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-16T02:46:13.267Z",
-      "title": "双葉社「EX大衆12月号」※大場花菜",
-      "url": "https://equal-love.jp/schedule/detail/12256",
-      "date": "2026-11-16",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12290:c66aa7d8ed79",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-15T19:45:26.336Z",
-      "title": "握手会 ＝LOVE映像商品 『＝LOVE S...",
-      "url": "https://equal-love.jp/schedule/detail/12290",
-      "date": "2026-11-24",
-      "category": "",
       "memberNames": [],
       "sourceName": ""
     }

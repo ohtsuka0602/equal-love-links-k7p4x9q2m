@@ -1,37 +1,9 @@
 {
   "meta": {
-    "checkedAt": "2026-12-12T14:46:25.924Z",
-    "updatedAt": "2026-12-11T20:44:37.329Z"
+    "checkedAt": "2026-12-12T20:46:08.476Z",
+    "updatedAt": "2026-12-12T20:46:08.476Z"
   },
   "schedule": [
-    {
-      "title": "日本テレビ系「1億人の大質問!?笑っ...",
-      "date": "2026-12-12",
-      "url": "https://equal-love.jp/schedule/detail/12521",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "テレビ東京「出没！アド街ック天国」※...",
-      "date": "2026-12-12",
-      "url": "https://equal-love.jp/schedule/detail/12505",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "TELASAオリジナル「アイ=ラブ！...",
-      "date": "2026-12-12",
-      "url": "https://equal-love.jp/schedule/detail/12469",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "NHK総合「Venue101」※＝L...",
-      "date": "2026-12-12",
-      "url": "https://equal-love.jp/schedule/detail/12523",
-      "category": "メディア",
-      "time": ""
-    },
     {
       "title": "TBS系「CDTVライブ！ライブ！ク...",
       "date": "2026-12-14",
@@ -71,6 +43,34 @@
       "title": "ニッポン放送「＝LOVEのイコラフ」",
       "date": "2026-12-21",
       "url": "https://equal-love.jp/schedule/detail/10456",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "小学館「美的 2027年2月号」※＝...",
+      "date": "2026-12-22",
+      "url": "https://equal-love.jp/schedule/detail/12393",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "テレビ朝日系「くりぃむクイズ ミラク...",
+      "date": "2026-12-23",
+      "url": "https://equal-love.jp/schedule/detail/12531",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "【発売日】＝LOVE STADIUM...",
+      "date": "2026-12-23",
+      "url": "https://equal-love.jp/schedule/detail/12282",
+      "category": "リリース",
+      "time": ""
+    },
+    {
+      "title": "テレビ朝日系「MUSIC STATI...",
+      "date": "2026-12-25",
+      "url": "https://equal-love.jp/schedule/detail/12503",
       "category": "メディア",
       "time": ""
     }
