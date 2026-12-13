@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-13T14:45:35.573Z",
+    "checkedAt": "2026-12-13T20:44:28.911Z",
     "updatedAt": "2026-12-13T02:44:56.610Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -8,26 +8,6 @@
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12311": {
-        "hash": "2dc0abef7f0b2875964a1105ab308f1b7d6b6ada922d5be32bb0a472b87a386a",
-        "item": {
-          "title": "FM NACK5『＝LOVE大場花菜...",
-          "date": "2026-12-13",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12311",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/11193": {
-        "hash": "df00a4929b0646f552d1f91b22cc3612229a0771cdb2ef03adc1de59c63f0c22",
-        "item": {
-          "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
-          "date": "2026-12-13",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/11193",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12507": {
         "hash": "9a1801d3dd710ca309bc78c891e14ffba320d54ef374796db04e1b435f8e5f0e",
         "item": {
@@ -105,6 +85,26 @@
           "date": "2026-12-23",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12531",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12282": {
+        "hash": "fafbf586e3e952c0d21dc246cf401fb8f11fe2663bb9f757898d7007c212a683",
+        "item": {
+          "title": "【発売日】＝LOVE STADIUM...",
+          "date": "2026-12-23",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12282",
+          "category": "リリース"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12503": {
+        "hash": "b35fc1baba0e2904b5b4e39fb407e819e5c32cc50d6ec6f743596c5906166233",
+        "item": {
+          "title": "テレビ朝日系「MUSIC STATI...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12503",
           "category": "メディア"
         }
       }
