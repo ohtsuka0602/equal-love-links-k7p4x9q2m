@@ -1,33 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-14T14:45:43.170Z",
-    "updatedAt": "2026-12-14T14:45:43.170Z",
+    "checkedAt": "2026-12-14T20:43:51.745Z",
+    "updatedAt": "2026-12-14T20:43:51.745Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12507": {
-        "hash": "9a1801d3dd710ca309bc78c891e14ffba320d54ef374796db04e1b435f8e5f0e",
-        "item": {
-          "title": "TBS系「CDTVライブ！ライブ！ク...",
-          "date": "2026-12-14",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12507",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/10455": {
-        "hash": "163514ee0ed551f0e095e0ef69d85c7fcaa4db52fc7b3504e56952095acb9465",
-        "item": {
-          "title": "ニッポン放送「＝LOVEのイコラフ」",
-          "date": "2026-12-14",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10455",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/10751": {
         "hash": "b7159fc9aa1f29c1c317980092f31c30542f7638d8c891e8f6350f886710cedf",
         "item": {
@@ -106,6 +86,26 @@
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12282",
           "category": "リリース"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12503": {
+        "hash": "b35fc1baba0e2904b5b4e39fb407e819e5c32cc50d6ec6f743596c5906166233",
+        "item": {
+          "title": "テレビ朝日系「MUSIC STATI...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12503",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10752": {
+        "hash": "556bd53a82926db3f20656ca1d16d215869f4e29807a41732c44eb14b851d021",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10752",
+          "category": "メディア"
         }
       }
     },
@@ -505,6 +505,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/10752:556bd53a8292",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-14T20:43:51.745Z",
+      "title": "Artistspoken「イマフレラ...",
+      "url": "https://equal-love.jp/schedule/detail/10752",
+      "date": "2026-12-25",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12555:2d85260cd2bd",
       "type": "schedule",
@@ -1696,18 +1708,6 @@
       "occurredAt": "2026-11-20T10:28:44.959Z",
       "title": "日本テレビ系「ベストアーティスト 2026」番組観覧ご招待のお知らせ",
       "url": "https://sp.equal-love.jp/news/detail/12475",
-      "date": "2026-11-20",
-      "category": "ライブ/イベント",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12473:9af9fb960076",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-20T10:28:44.959Z",
-      "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」FC最速先行(会員＋会員)チケット受付開始のお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12473",
       "date": "2026-11-20",
       "category": "ライブ/イベント",
       "memberNames": [],
