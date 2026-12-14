@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-13T20:46:19.636Z",
-    "updatedAt": "2026-12-13T02:44:56.610Z",
+    "checkedAt": "2026-12-14T02:44:52.032Z",
+    "updatedAt": "2026-12-14T02:44:52.032Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12548": {
+        "hash": "d5f85f9e535074ee945bdb4c499386c726ec01828585b1a7abf14bfa27925428",
+        "item": {
+          "title": "【出演情報】Netflixシリーズ「フジヤマBOY」小雪役として大谷映美里の出演が決定！",
+          "date": "2026-12-14",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12548",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12541": {
         "hash": "b721dbb398a2cc10d2ceeaf95c4ae33d4d84599a35377443e407c235dfb306ac",
         "item": {
@@ -198,16 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12524",
           "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12517": {
-        "hash": "09eaeb1f927d7b4e759db95c7991288e5bdeac3b57f7d7daa836673aa1e566b7",
-        "item": {
-          "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」特殊席＆注釈付き一般席＆ステージ見切れ席＆ステージバック席販売決定・FC販売受付開始のお知らせ",
-          "date": "2026-12-07",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12517",
-          "category": "ライブ/イベント"
         }
       }
     },
@@ -505,6 +505,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12548:d5f85f9e5350",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-14T02:44:52.032Z",
+      "title": "【出演情報】Netflixシリーズ「フジヤマBOY」小雪役として大谷映美里の出演が決定！",
+      "url": "https://sp.equal-love.jp/news/detail/12548",
+      "date": "2026-12-14",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12311:2dc0abef7f0b",
       "type": "schedule",
@@ -1697,18 +1709,6 @@
       "title": "【出演情報】日本テレビ系「千鳥かまいたちゴールデンアワー」※大谷映美里、齋藤樹愛羅、髙松瞳、諸橋沙夏",
       "url": "https://sp.equal-love.jp/news/detail/12412",
       "date": "2026-11-18",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12468:c88f1a53bf9a",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-18T08:44:41.291Z",
-      "title": "TELASAオリジナル「アイ=ラブ！...",
-      "url": "https://equal-love.jp/schedule/detail/12468",
-      "date": "2026-11-21",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
