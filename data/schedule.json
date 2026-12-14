@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-14T08:46:17.866Z",
-    "updatedAt": "2026-12-13T20:44:28.719Z"
+    "checkedAt": "2026-12-14T14:45:43.007Z",
+    "updatedAt": "2026-12-14T14:45:43.007Z"
   },
   "schedule": [
     {
@@ -26,13 +26,6 @@
       "time": ""
     },
     {
-      "title": "フジテレビ「PITARI」※野口衣織",
-      "date": "2026-12-19",
-      "url": "https://equal-love.jp/schedule/detail/12536",
-      "category": "メディア",
-      "time": ""
-    },
-    {
       "title": "AT-X「マヂラブ・野口衣織のマヂで...",
       "date": "2026-12-19",
       "url": "https://equal-love.jp/schedule/detail/12398",
@@ -40,9 +33,23 @@
       "time": ""
     },
     {
+      "title": "フジテレビ「PITARI」※野口衣織",
+      "date": "2026-12-19",
+      "url": "https://equal-love.jp/schedule/detail/12536",
+      "category": "メディア",
+      "time": ""
+    },
+    {
       "title": "ニッポン放送「＝LOVEのイコラフ」",
       "date": "2026-12-21",
       "url": "https://equal-love.jp/schedule/detail/10456",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "TBS系「CDTVライブ！ライブ！ク...",
+      "date": "2026-12-21",
+      "url": "https://equal-love.jp/schedule/detail/12555",
       "category": "メディア",
       "time": ""
     },
@@ -65,13 +72,6 @@
       "date": "2026-12-23",
       "url": "https://equal-love.jp/schedule/detail/12282",
       "category": "リリース",
-      "time": ""
-    },
-    {
-      "title": "テレビ朝日系「MUSIC STATI...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/12503",
-      "category": "メディア",
       "time": ""
     }
   ]

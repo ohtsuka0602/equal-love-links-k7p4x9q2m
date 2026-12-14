@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-14T14:44:56.739Z",
-    "updatedAt": "2026-12-14T14:44:56.739Z",
+    "checkedAt": "2026-12-14T14:45:43.170Z",
+    "updatedAt": "2026-12-14T14:45:43.170Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -38,16 +38,6 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12536": {
-        "hash": "a53df91f76296a13f0ab3cab9fe36e6361ecac222bc3873176413e330a6e6d29",
-        "item": {
-          "title": "フジテレビ「PITARI」※野口衣織",
-          "date": "2026-12-19",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12536",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12398": {
         "hash": "b31ef7251a49533bde720debf34afd471c2b2f31dc6af97648a7174854454d8d",
         "item": {
@@ -58,6 +48,16 @@
           "category": "メディア"
         }
       },
+      "https://equal-love.jp/schedule/detail/12536": {
+        "hash": "a53df91f76296a13f0ab3cab9fe36e6361ecac222bc3873176413e330a6e6d29",
+        "item": {
+          "title": "フジテレビ「PITARI」※野口衣織",
+          "date": "2026-12-19",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12536",
+          "category": "メディア"
+        }
+      },
       "https://equal-love.jp/schedule/detail/10456": {
         "hash": "6ccc6662dde37a5d88ca97e0fd8773b1ad2b759351eda7d9d4c3f1b1078337b8",
         "item": {
@@ -65,6 +65,16 @@
           "date": "2026-12-21",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10456",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12555": {
+        "hash": "2d85260cd2bda208f8cae2b518654813c00e12d6bb8f530c3a620f39b0aa4d78",
+        "item": {
+          "title": "TBS系「CDTVライブ！ライブ！ク...",
+          "date": "2026-12-21",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12555",
           "category": "メディア"
         }
       },
@@ -96,16 +106,6 @@
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12282",
           "category": "リリース"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12503": {
-        "hash": "b35fc1baba0e2904b5b4e39fb407e819e5c32cc50d6ec6f743596c5906166233",
-        "item": {
-          "title": "テレビ朝日系「MUSIC STATI...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12503",
-          "category": "メディア"
         }
       }
     },
@@ -505,6 +505,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12555:2d85260cd2bd",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-14T14:45:43.170Z",
+      "title": "TBS系「CDTVライブ！ライブ！ク...",
+      "url": "https://equal-love.jp/schedule/detail/12555",
+      "date": "2026-12-21",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12554:dcb16a6a201d",
       "type": "news",
@@ -1698,18 +1710,6 @@
       "url": "https://sp.equal-love.jp/news/detail/12473",
       "date": "2026-11-20",
       "category": "ライブ/イベント",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12392:8c1ee187414c",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-20T02:45:13.934Z",
-      "title": "【掲載情報】小学館「美的 2027年2月号」※＝LOVE",
-      "url": "https://sp.equal-love.jp/news/detail/12392",
-      "date": "2026-11-20",
-      "category": "メディア",
       "memberNames": [],
       "sourceName": ""
     }
