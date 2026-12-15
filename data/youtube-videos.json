@@ -1,9 +1,22 @@
 {
   "meta": {
-    "checkedAt": "2026-12-15T08:44:35.631Z",
-    "updatedAt": "2026-12-12T14:45:20.846Z"
+    "checkedAt": "2026-12-15T14:46:01.098Z",
+    "updatedAt": "2026-12-15T14:46:01.098Z"
   },
   "videos": [
+    {
+      "videoId": "knjfNCFqTbI",
+      "title": "ほぼ初めてカルディ、みりにゃは何を買う？【予算1万円】",
+      "url": "https://www.youtube.com/watch?v=knjfNCFqTbI",
+      "thumbnail": "https://i.ytimg.com/vi/knjfNCFqTbI/maxresdefault.jpg",
+      "publishedAt": "2026-12-15T11:00:01Z",
+      "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
+      "channelName": "みりにゃと申します。",
+      "sourceName": "大谷 映美里",
+      "memberNames": [
+        "大谷 映美里"
+      ]
+    },
     {
       "videoId": "-Ek030kiS4w",
       "title": "【祝】「第77回NHK紅白歌合戦」初出場決定 / ＝LOVE（イコールラブ）",
@@ -52,19 +65,6 @@
       "sourceName": "大谷 映美里",
       "memberNames": [
         "大谷 映美里"
-      ]
-    },
-    {
-      "videoId": "brcLoedahv8",
-      "title": "たぶん様子がおかしくないお仕事の1日",
-      "url": "https://www.youtube.com/watch?v=brcLoedahv8",
-      "thumbnail": "https://i.ytimg.com/vi/brcLoedahv8/maxresdefault.jpg",
-      "publishedAt": "2026-11-20T11:00:38Z",
-      "channelId": "UCcsyyry5bsjTeqqJ_Yz9TiA",
-      "channelName": "音嶋莉沙の様子がおかしいチャンネル",
-      "sourceName": "音嶋 莉沙",
-      "memberNames": [
-        "音嶋 莉沙"
       ]
     }
   ]

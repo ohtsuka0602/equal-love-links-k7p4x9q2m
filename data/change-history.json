@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-15T14:44:22.961Z",
-    "updatedAt": "2026-12-15T02:44:14.710Z",
+    "checkedAt": "2026-12-15T14:46:07.418Z",
+    "updatedAt": "2026-12-15T14:46:07.418Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -212,6 +212,22 @@
       }
     },
     "youtube": {
+      "knjfNCFqTbI": {
+        "hash": "6836c24b1a256ee1b3581e2762c36c7539b0bb0f322ca9ae0e1e30f636aa62b5",
+        "item": {
+          "videoId": "knjfNCFqTbI",
+          "title": "ほぼ初めてカルディ、みりにゃは何を買う？【予算1万円】",
+          "url": "https://www.youtube.com/watch?v=knjfNCFqTbI",
+          "thumbnail": "https://i.ytimg.com/vi/knjfNCFqTbI/maxresdefault.jpg",
+          "publishedAt": "2026-12-15T11:00:01Z",
+          "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
+          "channelName": "みりにゃと申します。",
+          "sourceName": "大谷 映美里",
+          "memberNames": [
+            "大谷 映美里"
+          ]
+        }
+      },
       "-Ek030kiS4w": {
         "hash": "6b3e4510c9228449aac3cf08c51d6b165c47931b8c33f5ed1ef677687b78776b",
         "item": {
@@ -271,22 +287,6 @@
           "sourceName": "大谷 映美里",
           "memberNames": [
             "大谷 映美里"
-          ]
-        }
-      },
-      "brcLoedahv8": {
-        "hash": "fa50e4cd3cc59d3aed68ecd862aa3bb9058b28fe7c5de0e3d5bd516ab2a796aa",
-        "item": {
-          "videoId": "brcLoedahv8",
-          "title": "たぶん様子がおかしくないお仕事の1日",
-          "url": "https://www.youtube.com/watch?v=brcLoedahv8",
-          "thumbnail": "https://i.ytimg.com/vi/brcLoedahv8/maxresdefault.jpg",
-          "publishedAt": "2026-11-20T11:00:38Z",
-          "channelId": "UCcsyyry5bsjTeqqJ_Yz9TiA",
-          "channelName": "音嶋莉沙の様子がおかしいチャンネル",
-          "sourceName": "音嶋 莉沙",
-          "memberNames": [
-            "音嶋 莉沙"
           ]
         }
       }
@@ -505,6 +505,20 @@
     }
   },
   "history": [
+    {
+      "id": "youtube:added:knjfNCFqTbI:6836c24b1a25",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-15T14:46:07.418Z",
+      "title": "ほぼ初めてカルディ、みりにゃは何を買う？【予算1万円】",
+      "url": "https://www.youtube.com/watch?v=knjfNCFqTbI",
+      "date": "2026-12-15T11:00:01Z",
+      "category": "",
+      "memberNames": [
+        "大谷 映美里"
+      ],
+      "sourceName": "大谷 映美里"
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12526:42135d860baf",
       "type": "schedule",
@@ -1696,18 +1710,6 @@
       "occurredAt": "2026-11-20T10:28:44.959Z",
       "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」グッズ事前配送のお知らせ",
       "url": "https://sp.equal-love.jp/news/detail/12480",
-      "date": "2026-11-20",
-      "category": "グッズ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12479:9cc7611fe4db",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-20T10:28:44.959Z",
-      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」事前販売グッズのお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12479",
       "date": "2026-11-20",
       "category": "グッズ",
       "memberNames": [],
