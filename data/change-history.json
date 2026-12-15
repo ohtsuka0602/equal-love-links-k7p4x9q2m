@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-15T14:46:07.418Z",
+    "checkedAt": "2026-12-15T20:43:56.044Z",
     "updatedAt": "2026-12-15T14:46:07.418Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -8,16 +8,6 @@
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12526": {
-        "hash": "42135d860bafb4c50394d8b8ff51374d591dd1fae08514daf65c6d582b649fd5",
-        "item": {
-          "title": "双葉社「EX大衆1・2月合併号」※大...",
-          "date": "2026-12-15",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12526",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/10751": {
         "hash": "b7159fc9aa1f29c1c317980092f31c30542f7638d8c891e8f6350f886710cedf",
         "item": {
@@ -105,6 +95,16 @@
           "date": "2026-12-25",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12503",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10752": {
+        "hash": "556bd53a82926db3f20656ca1d16d215869f4e29807a41732c44eb14b851d021",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10752",
           "category": "メディア"
         }
       }
