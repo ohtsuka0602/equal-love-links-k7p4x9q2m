@@ -1,9 +1,16 @@
 {
   "meta": {
-    "checkedAt": "2026-12-14T20:43:51.601Z",
-    "updatedAt": "2026-12-14T20:43:51.601Z"
+    "checkedAt": "2026-12-15T02:44:14.575Z",
+    "updatedAt": "2026-12-15T02:44:14.575Z"
   },
   "schedule": [
+    {
+      "title": "双葉社「EX大衆1・2月合併号」※大...",
+      "date": "2026-12-15",
+      "url": "https://equal-love.jp/schedule/detail/12526",
+      "category": "メディア",
+      "time": ""
+    },
     {
       "title": "Artistspoken「イマフレラ...",
       "date": "2026-12-18",
@@ -64,13 +71,6 @@
       "title": "テレビ朝日系「MUSIC STATI...",
       "date": "2026-12-25",
       "url": "https://equal-love.jp/schedule/detail/12503",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "Artistspoken「イマフレラ...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/10752",
       "category": "メディア",
       "time": ""
     }
