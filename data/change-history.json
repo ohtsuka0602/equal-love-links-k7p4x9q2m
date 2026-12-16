@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-16T06:57:49.401Z",
-    "updatedAt": "2026-12-15T14:46:07.418Z",
+    "checkedAt": "2026-12-16T08:44:41.920Z",
+    "updatedAt": "2026-12-16T08:44:41.920Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,26 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12550": {
+        "hash": "d908c1a5d23ca7703517079ee7f5841bb9bb9d258eebd45463cd077dade2421a",
+        "item": {
+          "title": "12月23日(水)発売 『＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」』リリース記念 CDショップでのイコラブ応援キャンペーン決定！",
+          "date": "2026-12-16",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12550",
+          "category": "お知らせ"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12551": {
+        "hash": "e48c53259519feb5e15900048a0a968ff11e56a892176cd3f33638f62de11478",
+        "item": {
+          "title": "12月23日(水)発売 『＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」』 店舗購入者特典決定！",
+          "date": "2026-12-16",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12551",
+          "category": "お知らせ"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12554": {
         "hash": "dcb16a6a201d6811c401f2d246234aeda043346d9b724ec47695dcc91365232e",
         "item": {
@@ -187,26 +207,6 @@
           "date": "2026-12-11",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12527",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12546": {
-        "hash": "ccbdce49cb67c5a7ac7960527eb1ba03b064b69a86e0a92d9bbb340be9a34e6d",
-        "item": {
-          "title": "【掲載情報】宝島社「sweet 1月号」※髙松瞳",
-          "date": "2026-12-11",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12546",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12528": {
-        "hash": "e9eb8cb5cf58c7899be9db80b949084315b4e9c1cc02a9effac63cc260d28d18",
-        "item": {
-          "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
-          "date": "2026-12-11",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12528",
           "category": "メディア"
         }
       }
@@ -505,6 +505,30 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12550:d908c1a5d23c",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-16T08:44:41.920Z",
+      "title": "12月23日(水)発売 『＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」』リリース記念 CDショップでのイコラブ応援キャンペーン決定！",
+      "url": "https://sp.equal-love.jp/news/detail/12550",
+      "date": "2026-12-16",
+      "category": "お知らせ",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12551:e48c53259519",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-16T08:44:41.920Z",
+      "title": "12月23日(水)発売 『＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」』 店舗購入者特典決定！",
+      "url": "https://sp.equal-love.jp/news/detail/12551",
+      "date": "2026-12-16",
+      "category": "お知らせ",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "youtube:added:knjfNCFqTbI:6836c24b1a25",
       "type": "youtube",
@@ -1688,32 +1712,6 @@
         "大谷 映美里"
       ],
       "sourceName": "大谷 映美里"
-    },
-    {
-      "id": "youtube:added:brcLoedahv8:fa50e4cd3cc5",
-      "type": "youtube",
-      "action": "added",
-      "occurredAt": "2026-11-20T14:45:02.430Z",
-      "title": "たぶん様子がおかしくないお仕事の1日",
-      "url": "https://www.youtube.com/watch?v=brcLoedahv8",
-      "date": "2026-11-20T11:00:38Z",
-      "category": "",
-      "memberNames": [
-        "音嶋 莉沙"
-      ],
-      "sourceName": "音嶋 莉沙"
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12480:ad6114b7e4ec",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-20T10:28:44.959Z",
-      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」グッズ事前配送のお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12480",
-      "date": "2026-11-20",
-      "category": "グッズ",
-      "memberNames": [],
-      "sourceName": ""
     }
   ]
 }
