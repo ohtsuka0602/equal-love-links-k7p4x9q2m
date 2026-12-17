@@ -1,9 +1,16 @@
 {
   "meta": {
-    "checkedAt": "2026-12-17T02:44:20.684Z",
-    "updatedAt": "2026-12-15T20:43:55.855Z"
+    "checkedAt": "2026-12-17T08:43:51.321Z",
+    "updatedAt": "2026-12-17T08:43:51.321Z"
   },
   "schedule": [
+    {
+      "title": "「S Cawaii! 2027年2月...",
+      "date": "2026-12-17",
+      "url": "https://equal-love.jp/schedule/detail/10700",
+      "category": "メディア",
+      "time": ""
+    },
     {
       "title": "Artistspoken「イマフレラ...",
       "date": "2026-12-18",
@@ -64,13 +71,6 @@
       "title": "テレビ朝日系「MUSIC STATI...",
       "date": "2026-12-25",
       "url": "https://equal-love.jp/schedule/detail/12503",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "Artistspoken「イマフレラ...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/10752",
       "category": "メディア",
       "time": ""
     }
