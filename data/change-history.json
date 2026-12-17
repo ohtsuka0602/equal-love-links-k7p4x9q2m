@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-17T19:19:16.802Z",
-    "updatedAt": "2026-12-17T14:46:20.088Z",
+    "checkedAt": "2026-12-17T20:44:47.009Z",
+    "updatedAt": "2026-12-17T20:44:47.009Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12533": {
+        "hash": "ddf2af32e36dd28cf3be38989a7a598d1bf710b08b584d8e795f19bf78ecc517",
+        "item": {
+          "title": "【出演情報】ABCテレビ・テレビ朝日系「芸能人格付けチェック！2027お正月スペシャル」※大谷映美里、齋藤樹愛羅、佐々木舞香、髙松瞳、野口衣織、山本杏奈",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12533",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12561": {
         "hash": "c7ca93db5bd8a0d64a59be62bd5ffde3897ed9db51d2d106e67fdd442aba6361",
         "item": {
@@ -198,16 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12541",
           "category": "お知らせ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12532": {
-        "hash": "fe62b0e939e5670901bdfd32b51b7434b99b496cec62de7abb7d838ea5d3cfe7",
-        "item": {
-          "title": "生写真セット(ぬいぐるみマスコット②)発売！",
-          "date": "2026-12-12",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12532",
-          "category": "グッズ"
         }
       }
     },
@@ -503,6 +503,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12533:ddf2af32e36d",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-17T20:44:47.009Z",
+      "title": "【出演情報】ABCテレビ・テレビ朝日系「芸能人格付けチェック！2027お正月スペシャル」※大谷映美里、齋藤樹愛羅、佐々木舞香、髙松瞳、野口衣織、山本杏奈",
+      "url": "https://sp.equal-love.jp/news/detail/12533",
+      "date": "2026-12-18",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12562:5e37aa6a6fbf",
       "type": "schedule",
@@ -1694,18 +1706,6 @@
       "url": "https://equal-love.jp/schedule/detail/12395",
       "date": "2026-11-28",
       "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12474:5d3d3a2462d7",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-21T14:46:37.946Z",
-      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」一般先行チケット受付開始のお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12474",
-      "date": "2026-11-21",
-      "category": "ライブ/イベント",
       "memberNames": [],
       "sourceName": ""
     }
