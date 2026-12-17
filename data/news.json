@@ -1,9 +1,27 @@
 {
   "meta": {
-    "checkedAt": "2026-12-17T08:52:18.307Z",
-    "updatedAt": "2026-12-16T08:44:41.782Z"
+    "checkedAt": "2026-12-17T14:45:08.790Z",
+    "updatedAt": "2026-12-17T14:45:08.790Z"
   },
   "news": [
+    {
+      "title": "【出演情報】日本テレビ系「ぐるぐるナインティナイン年末SP」※＝LOVE",
+      "date": "2026-12-17",
+      "url": "https://sp.equal-love.jp/news/detail/12561",
+      "category": "メディア"
+    },
+    {
+      "title": "＝LOVE『恋、はじめました。』コンサート音源配信決定！",
+      "date": "2026-12-17",
+      "url": "https://sp.equal-love.jp/news/detail/12566",
+      "category": "お知らせ"
+    },
+    {
+      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」グッズ事前販売 追加受付のお知らせ",
+      "date": "2026-12-17",
+      "url": "https://sp.equal-love.jp/news/detail/12567",
+      "category": "グッズ"
+    },
     {
       "title": "12月23日(水)発売 『＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」』リリース記念 CDショップでのイコラブ応援キャンペーン決定！",
       "date": "2026-12-16",
@@ -45,24 +63,6 @@
       "date": "2026-12-12",
       "url": "https://sp.equal-love.jp/news/detail/12532",
       "category": "グッズ"
-    },
-    {
-      "title": "【出演情報】フジテレビ「PITARI」※野口衣織",
-      "date": "2026-12-12",
-      "url": "https://sp.equal-love.jp/news/detail/12535",
-      "category": "メディア"
-    },
-    {
-      "title": "【出演情報】TBS系「第68回 輝く！日本レコード大賞」※＝LOVE",
-      "date": "2026-12-11",
-      "url": "https://sp.equal-love.jp/news/detail/12539",
-      "category": "メディア"
-    },
-    {
-      "title": "【出演情報】「evelyn 2027 New season collection モデル」※音嶋莉沙",
-      "date": "2026-12-11",
-      "url": "https://sp.equal-love.jp/news/detail/12527",
-      "category": "メディア"
     }
   ]
 }

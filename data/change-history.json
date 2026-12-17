@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-17T08:52:18.449Z",
-    "updatedAt": "2026-12-17T08:43:51.469Z",
+    "checkedAt": "2026-12-17T14:45:08.953Z",
+    "updatedAt": "2026-12-17T14:45:08.953Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,36 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12561": {
+        "hash": "c7ca93db5bd8a0d64a59be62bd5ffde3897ed9db51d2d106e67fdd442aba6361",
+        "item": {
+          "title": "【出演情報】日本テレビ系「ぐるぐるナインティナイン年末SP」※＝LOVE",
+          "date": "2026-12-17",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12561",
+          "category": "メディア"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12566": {
+        "hash": "659e8bab0534a9b7f1d8f3984a8eff8dc2410e389fde9cbb8333239c51c2b745",
+        "item": {
+          "title": "＝LOVE『恋、はじめました。』コンサート音源配信決定！",
+          "date": "2026-12-17",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12566",
+          "category": "お知らせ"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12567": {
+        "hash": "87f453a4dfac027377c56338fd1ac4de22d17e651312bf189bf6c90136f493af",
+        "item": {
+          "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」グッズ事前販売 追加受付のお知らせ",
+          "date": "2026-12-17",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12567",
+          "category": "グッズ"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12550": {
         "hash": "d908c1a5d23ca7703517079ee7f5841bb9bb9d258eebd45463cd077dade2421a",
         "item": {
@@ -179,39 +209,23 @@
           "url": "https://sp.equal-love.jp/news/detail/12532",
           "category": "グッズ"
         }
-      },
-      "https://sp.equal-love.jp/news/detail/12535": {
-        "hash": "1a28aebe99ba1dce73897af2116064d5f357dff613a10d1cd9d86c9acb7479d0",
-        "item": {
-          "title": "【出演情報】フジテレビ「PITARI」※野口衣織",
-          "date": "2026-12-12",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12535",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12539": {
-        "hash": "582e44523839066e0a538821d521c6a501d4879b1ce33cc9d3c725671c834b79",
-        "item": {
-          "title": "【出演情報】TBS系「第68回 輝く！日本レコード大賞」※＝LOVE",
-          "date": "2026-12-11",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12539",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12527": {
-        "hash": "db6ecfe45cf6f77e758344c1d7b8ccb4f026a80b1559a15dfcdd0238e78c9119",
-        "item": {
-          "title": "【出演情報】「evelyn 2027 New season collection モデル」※音嶋莉沙",
-          "date": "2026-12-11",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12527",
-          "category": "メディア"
-        }
       }
     },
     "youtube": {
+      "WJsW1LmLNNY": {
+        "hash": "e929f733614aa5678030d7a37f0c88805d0bf79436c2283541006b467999494f",
+        "item": {
+          "videoId": "WJsW1LmLNNY",
+          "title": "＝LOVE（イコールラブ）/ 恋、はじめました。 -from 9th ANNIVERSARY PREMIUM CONCERT- 【LIVE full】",
+          "url": "https://www.youtube.com/watch?v=WJsW1LmLNNY",
+          "thumbnail": "https://i.ytimg.com/vi/WJsW1LmLNNY/maxresdefault.jpg",
+          "publishedAt": "2026-12-17T11:00:33Z",
+          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+          "sourceName": "=LOVE オフィシャル",
+          "memberNames": []
+        }
+      },
       "knjfNCFqTbI": {
         "hash": "6836c24b1a256ee1b3581e2762c36c7539b0bb0f322ca9ae0e1e30f636aa62b5",
         "item": {
@@ -266,22 +280,6 @@
           "url": "https://www.youtube.com/watch?v=TqBbNKi_-f8",
           "thumbnail": "https://i.ytimg.com/vi/TqBbNKi_-f8/maxresdefault.jpg",
           "publishedAt": "2026-11-29T10:00:03Z",
-          "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
-          "channelName": "みりにゃと申します。",
-          "sourceName": "大谷 映美里",
-          "memberNames": [
-            "大谷 映美里"
-          ]
-        }
-      },
-      "yme2aPIPDDU": {
-        "hash": "070912905b3a9e900353d5f707427e6957bd1986fc82361a60b9e35da63776cf",
-        "item": {
-          "videoId": "yme2aPIPDDU",
-          "title": "加藤浩次さんの「ツケでいいよ」を信じて本当に食べに行ってみた",
-          "url": "https://www.youtube.com/watch?v=yme2aPIPDDU",
-          "thumbnail": "https://i.ytimg.com/vi/yme2aPIPDDU/maxresdefault.jpg",
-          "publishedAt": "2026-11-20T12:00:21Z",
           "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
           "channelName": "みりにゃと申します。",
           "sourceName": "大谷 映美里",
@@ -505,6 +503,54 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12561:c7ca93db5bd8",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-17T14:45:08.953Z",
+      "title": "【出演情報】日本テレビ系「ぐるぐるナインティナイン年末SP」※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12561",
+      "date": "2026-12-17",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12566:659e8bab0534",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-17T14:45:08.953Z",
+      "title": "＝LOVE『恋、はじめました。』コンサート音源配信決定！",
+      "url": "https://sp.equal-love.jp/news/detail/12566",
+      "date": "2026-12-17",
+      "category": "お知らせ",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12567:87f453a4dfac",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-17T14:45:08.953Z",
+      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」グッズ事前販売 追加受付のお知らせ",
+      "url": "https://sp.equal-love.jp/news/detail/12567",
+      "date": "2026-12-17",
+      "category": "グッズ",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "youtube:added:WJsW1LmLNNY:e929f733614a",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-17T14:45:08.953Z",
+      "title": "＝LOVE（イコールラブ）/ 恋、はじめました。 -from 9th ANNIVERSARY PREMIUM CONCERT- 【LIVE full】",
+      "url": "https://www.youtube.com/watch?v=WJsW1LmLNNY",
+      "date": "2026-12-17T11:00:33Z",
+      "category": "",
+      "memberNames": [],
+      "sourceName": "=LOVE オフィシャル"
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/10700:88df094377b7",
       "type": "schedule",
@@ -1659,54 +1705,6 @@
       "title": "テレビ朝日「ラブ!!Jリーグ」※大場...",
       "url": "https://equal-love.jp/schedule/detail/12471",
       "date": "2026-11-27",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12470:acec890fdcd6",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-21T08:45:34.403Z",
-      "title": "【出演情報】テレビ朝日「ラブ!!Jリーグ」※大場花菜、山本杏奈",
-      "url": "https://sp.equal-love.jp/news/detail/12470",
-      "date": "2026-11-21",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12481:869f4a870cd8",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-21T02:45:41.098Z",
-      "title": "＝LOVE Official Fan Light 発売決定‼",
-      "url": "https://sp.equal-love.jp/news/detail/12481",
-      "date": "2026-11-21",
-      "category": "グッズ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12477:3949c8b6e617",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-20T20:46:52.308Z",
-      "title": "テレビ朝日系「ミュージックステーショ...",
-      "url": "https://equal-love.jp/schedule/detail/12477",
-      "date": "2026-11-27",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12476:9b7a9cc7da36",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-20T14:45:02.430Z",
-      "title": "【出演情報】テレビ朝日系「ミュージックステーション」※＝LOVE",
-      "url": "https://sp.equal-love.jp/news/detail/12476",
-      "date": "2026-11-20",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
