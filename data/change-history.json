@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-18T02:45:19.964Z",
+    "checkedAt": "2026-12-18T08:44:26.760Z",
     "updatedAt": "2026-12-17T20:44:47.009Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -18,16 +18,6 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12398": {
-        "hash": "b31ef7251a49533bde720debf34afd471c2b2f31dc6af97648a7174854454d8d",
-        "item": {
-          "title": "AT-X「マヂラブ・野口衣織のマヂで...",
-          "date": "2026-12-19",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12398",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12536": {
         "hash": "a53df91f76296a13f0ab3cab9fe36e6361ecac222bc3873176413e330a6e6d29",
         "item": {
@@ -38,13 +28,13 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/10456": {
-        "hash": "6ccc6662dde37a5d88ca97e0fd8773b1ad2b759351eda7d9d4c3f1b1078337b8",
+      "https://equal-love.jp/schedule/detail/12398": {
+        "hash": "b31ef7251a49533bde720debf34afd471c2b2f31dc6af97648a7174854454d8d",
         "item": {
-          "title": "ニッポン放送「＝LOVEのイコラフ」",
-          "date": "2026-12-21",
+          "title": "AT-X「マヂラブ・野口衣織のマヂで...",
+          "date": "2026-12-19",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10456",
+          "url": "https://equal-love.jp/schedule/detail/12398",
           "category": "メディア"
         }
       },
@@ -55,6 +45,16 @@
           "date": "2026-12-21",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12555",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10456": {
+        "hash": "6ccc6662dde37a5d88ca97e0fd8773b1ad2b759351eda7d9d4c3f1b1078337b8",
+        "item": {
+          "title": "ニッポン放送「＝LOVEのイコラフ」",
+          "date": "2026-12-21",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10456",
           "category": "メディア"
         }
       },
