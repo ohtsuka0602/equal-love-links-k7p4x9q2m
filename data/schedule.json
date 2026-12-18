@@ -1,16 +1,9 @@
 {
   "meta": {
-    "checkedAt": "2026-12-18T14:44:23.904Z",
-    "updatedAt": "2026-12-18T14:44:23.904Z"
+    "checkedAt": "2026-12-18T18:52:01.544Z",
+    "updatedAt": "2026-12-18T18:52:01.544Z"
   },
   "schedule": [
-    {
-      "title": "Artistspoken「イマフレラ...",
-      "date": "2026-12-18",
-      "url": "https://equal-love.jp/schedule/detail/10751",
-      "category": "メディア",
-      "time": ""
-    },
     {
       "title": "AT-X「マヂラブ・野口衣織のマヂで...",
       "date": "2026-12-19",
@@ -71,6 +64,13 @@
       "title": "Artistspoken「イマフレラ...",
       "date": "2026-12-25",
       "url": "https://equal-love.jp/schedule/detail/10752",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "テレビ朝日系「MUSIC STATI...",
+      "date": "2026-12-25",
+      "url": "https://equal-love.jp/schedule/detail/12559",
       "category": "メディア",
       "time": ""
     }

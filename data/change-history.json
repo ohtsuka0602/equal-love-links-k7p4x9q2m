@@ -1,23 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-18T14:46:17.964Z",
-    "updatedAt": "2026-12-18T14:46:17.964Z",
+    "checkedAt": "2026-12-18T18:52:01.681Z",
+    "updatedAt": "2026-12-18T18:52:01.681Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/10751": {
-        "hash": "b7159fc9aa1f29c1c317980092f31c30542f7638d8c891e8f6350f886710cedf",
-        "item": {
-          "title": "Artistspoken「イマフレラ...",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10751",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12398": {
         "hash": "b31ef7251a49533bde720debf34afd471c2b2f31dc6af97648a7174854454d8d",
         "item": {
@@ -105,6 +95,16 @@
           "date": "2026-12-25",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10752",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12559": {
+        "hash": "37d97b0d92096904bf1f4f24247a21261af1d27527871b99077ef16d980c2c8d",
+        "item": {
+          "title": "テレビ朝日系「MUSIC STATI...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12559",
           "category": "メディア"
         }
       }
@@ -503,6 +503,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12559:37d97b0d9209",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-18T18:52:01.681Z",
+      "title": "テレビ朝日系「MUSIC STATI...",
+      "url": "https://equal-love.jp/schedule/detail/12559",
+      "date": "2026-12-25",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12570:cf194522dc11",
       "type": "news",
@@ -1693,18 +1705,6 @@
       "title": "【出演情報】フジテレビ系「めざましテレビ」※髙松瞳、諸橋沙夏",
       "url": "https://sp.equal-love.jp/news/detail/12484",
       "date": "2026-11-23",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12485:832028b785a9",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-23T14:44:12.026Z",
-      "title": "フジテレビ系「めざましテレビ」※髙松...",
-      "url": "https://equal-love.jp/schedule/detail/12485",
-      "date": "2026-11-24",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
