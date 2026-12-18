@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-18T08:44:26.760Z",
-    "updatedAt": "2026-12-17T20:44:47.009Z",
+    "checkedAt": "2026-12-18T08:45:59.418Z",
+    "updatedAt": "2026-12-18T08:45:59.418Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,36 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12572": {
+        "hash": "7de07af4fd58f92847998bcef3ce17c60ce81fee6046347d0506d68f0916fd8c",
+        "item": {
+          "title": "【出演情報】NHK「第77回NHK紅白歌合戦」に＝LOVEが初出場決定！！",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12572",
+          "category": "メディア"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12574": {
+        "hash": "e6b5791b35a6a3dfcc14fd35cff79fe45d62ced9f150b92577f978223e435c93",
+        "item": {
+          "title": "【出演情報】テレビ朝日(関東地区のみ)「とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト」※＝LOVE",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12574",
+          "category": "メディア"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12569": {
+        "hash": "ffec616a7179c508cd8a871e77d03f652fec288579e84ce23f5f1a336a7e8c91",
+        "item": {
+          "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」開催記念 三井アウトレットパーク・ららぽーとコラボレーション詳細のお知らせ",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12569",
+          "category": "お知らせ"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12533": {
         "hash": "ddf2af32e36dd28cf3be38989a7a598d1bf710b08b584d8e795f19bf78ecc517",
         "item": {
@@ -178,36 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12554",
           "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12552": {
-        "hash": "39019cc57c0e4c738c5677477b4804bdb884fbc16c4e18f4178e7fb6a94620d9",
-        "item": {
-          "title": "【出演情報】「CDTVライブ！ライブ！春の大感謝祭2027」に＝LOVEの出演が決定！",
-          "date": "2026-12-14",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12552",
-          "category": "ライブ/イベント"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12548": {
-        "hash": "d5f85f9e535074ee945bdb4c499386c726ec01828585b1a7abf14bfa27925428",
-        "item": {
-          "title": "【出演情報】Netflixシリーズ「フジヤマBOY」小雪役として大谷映美里の出演が決定！",
-          "date": "2026-12-14",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12548",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12541": {
-        "hash": "b721dbb398a2cc10d2ceeaf95c4ae33d4d84599a35377443e407c235dfb306ac",
-        "item": {
-          "title": "【お知らせ】メンバーへのファンレター・プレゼントについて",
-          "date": "2026-12-12",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12541",
-          "category": "お知らせ"
         }
       }
     },
@@ -503,6 +503,42 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12572:7de07af4fd58",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-18T08:45:59.418Z",
+      "title": "【出演情報】NHK「第77回NHK紅白歌合戦」に＝LOVEが初出場決定！！",
+      "url": "https://sp.equal-love.jp/news/detail/12572",
+      "date": "2026-12-18",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12574:e6b5791b35a6",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-18T08:45:59.418Z",
+      "title": "【出演情報】テレビ朝日(関東地区のみ)「とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト」※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12574",
+      "date": "2026-12-18",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12569:ffec616a7179",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-18T08:45:59.418Z",
+      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」開催記念 三井アウトレットパーク・ららぽーとコラボレーション詳細のお知らせ",
+      "url": "https://sp.equal-love.jp/news/detail/12569",
+      "date": "2026-12-18",
+      "category": "お知らせ",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12533:ddf2af32e36d",
       "type": "news",
@@ -1669,42 +1705,6 @@
       "title": "いわき民報連載※諸橋沙夏",
       "url": "https://equal-love.jp/schedule/detail/10696",
       "date": "2026-11-22",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12308:ca029c25d17b",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-22T02:46:24.162Z",
-      "title": "FM NACK5『＝LOVE大場花菜...",
-      "url": "https://equal-love.jp/schedule/detail/12308",
-      "date": "2026-11-22",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/11190:5c1039ca7f7d",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-22T02:46:24.162Z",
-      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
-      "url": "https://equal-love.jp/schedule/detail/11190",
-      "date": "2026-11-22",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12395:f665e1d0ce5c",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-21T20:30:23.329Z",
-      "title": "日本テレビ系「ベストアーティスト 2...",
-      "url": "https://equal-love.jp/schedule/detail/12395",
-      "date": "2026-11-28",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
