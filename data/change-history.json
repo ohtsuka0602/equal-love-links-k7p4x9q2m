@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-18T08:45:59.418Z",
+    "checkedAt": "2026-12-18T14:44:24.037Z",
     "updatedAt": "2026-12-18T08:45:59.418Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -18,16 +18,6 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12536": {
-        "hash": "a53df91f76296a13f0ab3cab9fe36e6361ecac222bc3873176413e330a6e6d29",
-        "item": {
-          "title": "フジテレビ「PITARI」※野口衣織",
-          "date": "2026-12-19",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12536",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12398": {
         "hash": "b31ef7251a49533bde720debf34afd471c2b2f31dc6af97648a7174854454d8d",
         "item": {
@@ -35,6 +25,16 @@
           "date": "2026-12-19",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12398",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12536": {
+        "hash": "a53df91f76296a13f0ab3cab9fe36e6361ecac222bc3873176413e330a6e6d29",
+        "item": {
+          "title": "フジテレビ「PITARI」※野口衣織",
+          "date": "2026-12-19",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12536",
           "category": "メディア"
         }
       },
