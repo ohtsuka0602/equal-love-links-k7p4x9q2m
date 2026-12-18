@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-18T14:44:24.037Z",
-    "updatedAt": "2026-12-18T08:45:59.418Z",
+    "checkedAt": "2026-12-18T14:46:17.964Z",
+    "updatedAt": "2026-12-18T14:46:17.964Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,56 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12570": {
+        "hash": "cf194522dc11a4ddd2a9b32870cf66f9f8c32526881db04daecc5c24625d65b7",
+        "item": {
+          "title": "【出演情報】NHK総合「おはよう日本」※＝LOVE",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12570",
+          "category": "メディア"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12576": {
+        "hash": "b0985823f3acfae0ade2fbd89f4a4693a900bacb2c47e9236e0a392018feab88",
+        "item": {
+          "title": "＝LOVE『恋、はじめました。』コンサート音源 LINE MUSICキャンペーン実施決定！",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12576",
+          "category": "お知らせ"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12560": {
+        "hash": "3c682924fec4b0dda0e0fb481e41a0d4c3aac15cf3ef410e42c4e743fd3252db",
+        "item": {
+          "title": "【＝LOVE Official Fan Club】齋藤樹愛羅・山本杏奈バースデーコンテンツ更新！",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12560",
+          "category": "お知らせ"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12568": {
+        "hash": "7bbaa150137f4cd4d866a206e394990dd83924d94c3911931d8190d2c343425e",
+        "item": {
+          "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」一般先行チケット受付開始のお知らせ",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12568",
+          "category": "ライブ/イベント"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12558": {
+        "hash": "7a1b50b0b4e8203c3db500b1e99c8c5fc1f66e4dbd30347299e3d16cacac0806",
+        "item": {
+          "title": "【出演情報】テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
+          "date": "2026-12-18",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12558",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12572": {
         "hash": "7de07af4fd58f92847998bcef3ce17c60ce81fee6046347d0506d68f0916fd8c",
         "item": {
@@ -157,56 +207,6 @@
           "date": "2026-12-17",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12561",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12566": {
-        "hash": "659e8bab0534a9b7f1d8f3984a8eff8dc2410e389fde9cbb8333239c51c2b745",
-        "item": {
-          "title": "＝LOVE『恋、はじめました。』コンサート音源配信決定！",
-          "date": "2026-12-17",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12566",
-          "category": "お知らせ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12567": {
-        "hash": "87f453a4dfac027377c56338fd1ac4de22d17e651312bf189bf6c90136f493af",
-        "item": {
-          "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」グッズ事前販売 追加受付のお知らせ",
-          "date": "2026-12-17",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12567",
-          "category": "グッズ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12550": {
-        "hash": "d908c1a5d23ca7703517079ee7f5841bb9bb9d258eebd45463cd077dade2421a",
-        "item": {
-          "title": "12月23日(水)発売 『＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」』リリース記念 CDショップでのイコラブ応援キャンペーン決定！",
-          "date": "2026-12-16",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12550",
-          "category": "お知らせ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12551": {
-        "hash": "e48c53259519feb5e15900048a0a968ff11e56a892176cd3f33638f62de11478",
-        "item": {
-          "title": "12月23日(水)発売 『＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」』 店舗購入者特典決定！",
-          "date": "2026-12-16",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12551",
-          "category": "お知らせ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12554": {
-        "hash": "dcb16a6a201d6811c401f2d246234aeda043346d9b724ec47695dcc91365232e",
-        "item": {
-          "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス年間ランキングFes.」 ※＝LOVE",
-          "date": "2026-12-14",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12554",
           "category": "メディア"
         }
       }
@@ -503,6 +503,66 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12570:cf194522dc11",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-18T14:46:17.964Z",
+      "title": "【出演情報】NHK総合「おはよう日本」※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12570",
+      "date": "2026-12-18",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12576:b0985823f3ac",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-18T14:46:17.964Z",
+      "title": "＝LOVE『恋、はじめました。』コンサート音源 LINE MUSICキャンペーン実施決定！",
+      "url": "https://sp.equal-love.jp/news/detail/12576",
+      "date": "2026-12-18",
+      "category": "お知らせ",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12560:3c682924fec4",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-18T14:46:17.964Z",
+      "title": "【＝LOVE Official Fan Club】齋藤樹愛羅・山本杏奈バースデーコンテンツ更新！",
+      "url": "https://sp.equal-love.jp/news/detail/12560",
+      "date": "2026-12-18",
+      "category": "お知らせ",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12568:7bbaa150137f",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-18T14:46:17.964Z",
+      "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」一般先行チケット受付開始のお知らせ",
+      "url": "https://sp.equal-love.jp/news/detail/12568",
+      "date": "2026-12-18",
+      "category": "ライブ/イベント",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12558:7a1b50b0b4e8",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-18T14:46:17.964Z",
+      "title": "【出演情報】テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12558",
+      "date": "2026-12-18",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12572:7de07af4fd58",
       "type": "news",
@@ -1645,66 +1705,6 @@
       "title": "フジテレビ系「めざましテレビ」※髙松...",
       "url": "https://equal-love.jp/schedule/detail/12485",
       "date": "2026-11-24",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12483:647d22f8c59b",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-23T11:16:52.739Z",
-      "title": "＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」 映像商品アートワーク・収録内容公開！",
-      "url": "https://sp.equal-love.jp/news/detail/12483",
-      "date": "2026-11-23",
-      "category": "リリース",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12404:ecfa2d6afe6e",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-23T08:46:44.496Z",
-      "title": "TBS系「この歌詞が刺さった！グッと...",
-      "url": "https://equal-love.jp/schedule/detail/12404",
-      "date": "2026-11-26",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12403:09258943fe3d",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-23T08:45:09.534Z",
-      "title": "【出演情報】TBS系「この歌詞が刺さった！グッとフレーズ」※大谷",
-      "url": "https://sp.equal-love.jp/news/detail/12403",
-      "date": "2026-11-23",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12267:dae57f480f4f",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-22T20:43:32.816Z",
-      "title": "AT-X「マヂラブ・野口衣織のマヂで...",
-      "url": "https://equal-love.jp/schedule/detail/12267",
-      "date": "2026-11-29",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10696:29fda9f67b63",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-22T08:46:32.771Z",
-      "title": "いわき民報連載※諸橋沙夏",
-      "url": "https://equal-love.jp/schedule/detail/10696",
-      "date": "2026-11-22",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
