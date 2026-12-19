@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-18T23:54:03.850Z",
-    "updatedAt": "2026-12-18T18:52:01.681Z",
+    "checkedAt": "2026-12-19T02:43:57.109Z",
+    "updatedAt": "2026-12-19T02:43:57.109Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -15,6 +15,16 @@
           "date": "2026-12-19",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12398",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10689": {
+        "hash": "c091d7e0532a23eb133bd3dc968eb158b9792b47adf3690712f21227be1252e0",
+        "item": {
+          "title": "テレビ朝日「アイ=ラブ！げーみんぐ ...",
+          "date": "2026-12-19",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10689",
           "category": "メディア"
         }
       },
@@ -58,13 +68,13 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12531": {
-        "hash": "6c166261734ea953e05c3c83adc16aa3bc28b653e7d27737811dd4ac175cb073",
+      "https://equal-love.jp/schedule/detail/12513": {
+        "hash": "554fd8c57aa2771a3a96721c6962f32d00b3a8a862f300bf58302000e1778594",
         "item": {
-          "title": "テレビ朝日系「くりぃむクイズ ミラク...",
-          "date": "2026-12-23",
+          "title": "光文社「FLASH」※瀧脇笙古",
+          "date": "2026-12-22",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12531",
+          "url": "https://equal-love.jp/schedule/detail/12513",
           "category": "メディア"
         }
       },
@@ -78,6 +88,16 @@
           "category": "リリース"
         }
       },
+      "https://equal-love.jp/schedule/detail/12531": {
+        "hash": "6c166261734ea953e05c3c83adc16aa3bc28b653e7d27737811dd4ac175cb073",
+        "item": {
+          "title": "テレビ朝日系「くりぃむクイズ ミラク...",
+          "date": "2026-12-23",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12531",
+          "category": "メディア"
+        }
+      },
       "https://equal-love.jp/schedule/detail/12562": {
         "hash": "5e37aa6a6fbfcd30df100787b02b50ebe38df8e0e03de6194e4c537b1959a310",
         "item": {
@@ -85,26 +105,6 @@
           "date": "2026-12-24",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12562",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/10752": {
-        "hash": "556bd53a82926db3f20656ca1d16d215869f4e29807a41732c44eb14b851d021",
-        "item": {
-          "title": "Artistspoken「イマフレラ...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10752",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12559": {
-        "hash": "37d97b0d92096904bf1f4f24247a21261af1d27527871b99077ef16d980c2c8d",
-        "item": {
-          "title": "テレビ朝日系「MUSIC STATI...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12559",
           "category": "メディア"
         }
       }
@@ -503,6 +503,30 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/10689:c091d7e0532a",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-19T02:43:57.109Z",
+      "title": "テレビ朝日「アイ=ラブ！げーみんぐ ...",
+      "url": "https://equal-love.jp/schedule/detail/10689",
+      "date": "2026-12-19",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12513:554fd8c57aa2",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-19T02:43:57.109Z",
+      "title": "光文社「FLASH」※瀧脇笙古",
+      "url": "https://equal-love.jp/schedule/detail/12513",
+      "date": "2026-12-22",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12559:37d97b0d9209",
       "type": "schedule",
@@ -1681,30 +1705,6 @@
       "title": "日本テレビ「ヒルナンデス！」※齋藤樹...",
       "url": "https://equal-love.jp/schedule/detail/12493",
       "date": "2026-11-25",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/11688:431430b8ea3d",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-24T01:38:42.209Z",
-      "title": "フジテレビ・FODプレミアム「キミは...",
-      "url": "https://equal-love.jp/schedule/detail/11688",
-      "date": "2026-11-24",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12484:4ea4cea62d14",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-23T14:46:00.595Z",
-      "title": "【出演情報】フジテレビ系「めざましテレビ」※髙松瞳、諸橋沙夏",
-      "url": "https://sp.equal-love.jp/news/detail/12484",
-      "date": "2026-11-23",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""

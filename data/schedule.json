@@ -1,13 +1,20 @@
 {
   "meta": {
-    "checkedAt": "2026-12-18T20:46:02.193Z",
-    "updatedAt": "2026-12-18T18:52:01.544Z"
+    "checkedAt": "2026-12-19T02:43:56.949Z",
+    "updatedAt": "2026-12-19T02:43:56.949Z"
   },
   "schedule": [
     {
       "title": "AT-X「マヂラブ・野口衣織のマヂで...",
       "date": "2026-12-19",
       "url": "https://equal-love.jp/schedule/detail/12398",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "テレビ朝日「アイ=ラブ！げーみんぐ ...",
+      "date": "2026-12-19",
+      "url": "https://equal-love.jp/schedule/detail/10689",
       "category": "メディア",
       "time": ""
     },
@@ -40,9 +47,9 @@
       "time": ""
     },
     {
-      "title": "テレビ朝日系「くりぃむクイズ ミラク...",
-      "date": "2026-12-23",
-      "url": "https://equal-love.jp/schedule/detail/12531",
+      "title": "光文社「FLASH」※瀧脇笙古",
+      "date": "2026-12-22",
+      "url": "https://equal-love.jp/schedule/detail/12513",
       "category": "メディア",
       "time": ""
     },
@@ -54,23 +61,16 @@
       "time": ""
     },
     {
+      "title": "テレビ朝日系「くりぃむクイズ ミラク...",
+      "date": "2026-12-23",
+      "url": "https://equal-love.jp/schedule/detail/12531",
+      "category": "メディア",
+      "time": ""
+    },
+    {
       "title": "日本テレビ系「ぐるぐるナインティナイ...",
       "date": "2026-12-24",
       "url": "https://equal-love.jp/schedule/detail/12562",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "Artistspoken「イマフレラ...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/10752",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "テレビ朝日系「MUSIC STATI...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/12559",
       "category": "メディア",
       "time": ""
     }
