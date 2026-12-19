@@ -1,43 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-19T14:45:25.805Z",
-    "updatedAt": "2026-12-19T08:33:49.009Z",
+    "checkedAt": "2026-12-19T18:21:47.419Z",
+    "updatedAt": "2026-12-19T18:21:47.419Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12398": {
-        "hash": "b31ef7251a49533bde720debf34afd471c2b2f31dc6af97648a7174854454d8d",
-        "item": {
-          "title": "AT-X「マヂラブ・野口衣織のマヂで...",
-          "date": "2026-12-19",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12398",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/10689": {
-        "hash": "c091d7e0532a23eb133bd3dc968eb158b9792b47adf3690712f21227be1252e0",
-        "item": {
-          "title": "テレビ朝日「アイ=ラブ！げーみんぐ ...",
-          "date": "2026-12-19",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10689",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12536": {
-        "hash": "a53df91f76296a13f0ab3cab9fe36e6361ecac222bc3873176413e330a6e6d29",
-        "item": {
-          "title": "フジテレビ「PITARI」※野口衣織",
-          "date": "2026-12-19",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12536",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12555": {
         "hash": "2d85260cd2bda208f8cae2b518654813c00e12d6bb8f530c3a620f39b0aa4d78",
         "item": {
@@ -105,6 +75,36 @@
           "date": "2026-12-24",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12562",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12559": {
+        "hash": "37d97b0d92096904bf1f4f24247a21261af1d27527871b99077ef16d980c2c8d",
+        "item": {
+          "title": "テレビ朝日系「MUSIC STATI...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12559",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12571": {
+        "hash": "dbb0cff3f7cefee86656986f0d42d4ac63caf7092c0e1af39163c4de9d59678e",
+        "item": {
+          "title": "NHK総合「おはよう日本」※＝LOV...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12571",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12575": {
+        "hash": "d8e7a06ff7fc6252229f26dcf5a6bb363d4b6104abdf0e88fa424a514c2cfb02",
+        "item": {
+          "title": "テレビ朝日(関東地区のみ)「とってお...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12575",
           "category": "メディア"
         }
       }
@@ -503,6 +503,30 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12571:dbb0cff3f7ce",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-19T18:21:47.419Z",
+      "title": "NHK総合「おはよう日本」※＝LOV...",
+      "url": "https://equal-love.jp/schedule/detail/12571",
+      "date": "2026-12-25",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12575:d8e7a06ff7fc",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-19T18:21:47.419Z",
+      "title": "テレビ朝日(関東地区のみ)「とってお...",
+      "url": "https://equal-love.jp/schedule/detail/12575",
+      "date": "2026-12-25",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12563:471333bd456d",
       "type": "news",
@@ -1681,30 +1705,6 @@
       "title": "【出演情報】日本テレビ「DayDay.」※齋藤樹愛羅、諸橋沙夏",
       "url": "https://sp.equal-love.jp/news/detail/12490",
       "date": "2026-11-24",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12488:614a0b9759e0",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-24T08:45:24.918Z",
-      "title": "【出演情報】日本テレビ「ZIP!」※齋藤樹愛羅、諸橋沙夏",
-      "url": "https://sp.equal-love.jp/news/detail/12488",
-      "date": "2026-11-24",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12489:12421482271f",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-24T08:43:54.513Z",
-      "title": "日本テレビ「ZIP!」※齋藤樹愛羅、...",
-      "url": "https://equal-love.jp/schedule/detail/12489",
-      "date": "2026-11-25",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
