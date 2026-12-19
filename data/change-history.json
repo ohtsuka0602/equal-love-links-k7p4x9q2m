@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-19T02:43:57.109Z",
-    "updatedAt": "2026-12-19T02:43:57.109Z",
+    "checkedAt": "2026-12-19T02:45:23.875Z",
+    "updatedAt": "2026-12-19T02:45:23.875Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12512": {
+        "hash": "2f0477c895c80a76004638727506d1a1b3d5c5ef6f0d53dfe0b73e93d2702077",
+        "item": {
+          "title": "【掲載情報】光文社「FLASH」※瀧脇笙古",
+          "date": "2026-12-19",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12512",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12570": {
         "hash": "cf194522dc11a4ddd2a9b32870cf66f9f8c32526881db04daecc5c24625d65b7",
         "item": {
@@ -197,16 +207,6 @@
           "date": "2026-12-18",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12533",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12561": {
-        "hash": "c7ca93db5bd8a0d64a59be62bd5ffde3897ed9db51d2d106e67fdd442aba6361",
-        "item": {
-          "title": "【出演情報】日本テレビ系「ぐるぐるナインティナイン年末SP」※＝LOVE",
-          "date": "2026-12-17",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12561",
           "category": "メディア"
         }
       }
@@ -503,6 +503,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12512:2f0477c895c8",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-19T02:45:23.875Z",
+      "title": "【掲載情報】光文社「FLASH」※瀧脇笙古",
+      "url": "https://sp.equal-love.jp/news/detail/12512",
+      "date": "2026-12-19",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/10689:c091d7e0532a",
       "type": "schedule",
@@ -1692,18 +1704,6 @@
       "occurredAt": "2026-11-24T08:43:54.513Z",
       "title": "日本テレビ「DayDay.」※齋藤樹...",
       "url": "https://equal-love.jp/schedule/detail/12491",
-      "date": "2026-11-25",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12493:46aeea89b710",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-24T08:43:54.513Z",
-      "title": "日本テレビ「ヒルナンデス！」※齋藤樹...",
-      "url": "https://equal-love.jp/schedule/detail/12493",
       "date": "2026-11-25",
       "category": "メディア",
       "memberNames": [],
