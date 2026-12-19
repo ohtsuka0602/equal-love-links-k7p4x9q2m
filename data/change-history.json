@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-19T02:45:23.875Z",
-    "updatedAt": "2026-12-19T02:45:23.875Z",
+    "checkedAt": "2026-12-19T08:33:49.009Z",
+    "updatedAt": "2026-12-19T08:33:49.009Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12563": {
+        "hash": "471333bd456d909a8f508b35bbd61341e207004d86aaa52d483fe1d7df77c652",
+        "item": {
+          "title": "【出演情報】カンテレ・フジテレビ系「さんまのまんま 43年目突入！大新年会SP」※＝LOVE",
+          "date": "2026-12-19",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12563",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12512": {
         "hash": "2f0477c895c80a76004638727506d1a1b3d5c5ef6f0d53dfe0b73e93d2702077",
         "item": {
@@ -198,16 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12569",
           "category": "お知らせ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12533": {
-        "hash": "ddf2af32e36dd28cf3be38989a7a598d1bf710b08b584d8e795f19bf78ecc517",
-        "item": {
-          "title": "【出演情報】ABCテレビ・テレビ朝日系「芸能人格付けチェック！2027お正月スペシャル」※大谷映美里、齋藤樹愛羅、佐々木舞香、髙松瞳、野口衣織、山本杏奈",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12533",
-          "category": "メディア"
         }
       }
     },
@@ -503,6 +503,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12563:471333bd456d",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-19T08:33:49.009Z",
+      "title": "【出演情報】カンテレ・フジテレビ系「さんまのまんま 43年目突入！大新年会SP」※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12563",
+      "date": "2026-12-19",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12512:2f0477c895c8",
       "type": "news",
@@ -1692,18 +1704,6 @@
       "occurredAt": "2026-11-24T08:43:54.513Z",
       "title": "日本テレビ「ZIP!」※齋藤樹愛羅、...",
       "url": "https://equal-love.jp/schedule/detail/12489",
-      "date": "2026-11-25",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12491:6b958448f609",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-24T08:43:54.513Z",
-      "title": "日本テレビ「DayDay.」※齋藤樹...",
-      "url": "https://equal-love.jp/schedule/detail/12491",
       "date": "2026-11-25",
       "category": "メディア",
       "memberNames": [],

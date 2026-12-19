@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-19T02:45:23.716Z",
-    "updatedAt": "2026-12-19T02:45:23.716Z"
+    "checkedAt": "2026-12-19T08:33:48.881Z",
+    "updatedAt": "2026-12-19T08:33:48.881Z"
   },
   "news": [
+    {
+      "title": "【出演情報】カンテレ・フジテレビ系「さんまのまんま 43年目突入！大新年会SP」※＝LOVE",
+      "date": "2026-12-19",
+      "url": "https://sp.equal-love.jp/news/detail/12563",
+      "category": "メディア"
+    },
     {
       "title": "【掲載情報】光文社「FLASH」※瀧脇笙古",
       "date": "2026-12-19",
@@ -57,12 +63,6 @@
       "date": "2026-12-18",
       "url": "https://sp.equal-love.jp/news/detail/12569",
       "category": "お知らせ"
-    },
-    {
-      "title": "【出演情報】ABCテレビ・テレビ朝日系「芸能人格付けチェック！2027お正月スペシャル」※大谷映美里、齋藤樹愛羅、佐々木舞香、髙松瞳、野口衣織、山本杏奈",
-      "date": "2026-12-18",
-      "url": "https://sp.equal-love.jp/news/detail/12533",
-      "category": "メディア"
     }
   ]
 }
