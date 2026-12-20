@@ -1,23 +1,9 @@
 {
   "meta": {
-    "checkedAt": "2026-12-20T14:44:18.518Z",
-    "updatedAt": "2026-12-20T08:43:57.507Z"
+    "checkedAt": "2026-12-20T18:20:00.119Z",
+    "updatedAt": "2026-12-20T18:20:00.119Z"
   },
   "schedule": [
-    {
-      "title": "FM NACK5『＝LOVE大場花菜...",
-      "date": "2026-12-20",
-      "url": "https://equal-love.jp/schedule/detail/12312",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
-      "date": "2026-12-20",
-      "url": "https://equal-love.jp/schedule/detail/11194",
-      "category": "メディア",
-      "time": ""
-    },
     {
       "title": "TBS系「CDTVライブ！ライブ！ク...",
       "date": "2026-12-21",
@@ -71,6 +57,20 @@
       "title": "「PECHE012」※音嶋莉沙、齋藤...",
       "date": "2026-12-25",
       "url": "https://equal-love.jp/schedule/detail/12543",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "Artistspoken「イマフレラ...",
+      "date": "2026-12-25",
+      "url": "https://equal-love.jp/schedule/detail/10752",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "テレビ朝日系「MUSIC STATI...",
+      "date": "2026-12-25",
+      "url": "https://equal-love.jp/schedule/detail/12559",
       "category": "メディア",
       "time": ""
     }
