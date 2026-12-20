@@ -1,9 +1,22 @@
 {
   "meta": {
-    "checkedAt": "2026-12-20T08:45:15.771Z",
-    "updatedAt": "2026-12-17T14:45:02.063Z"
+    "checkedAt": "2026-12-20T14:45:46.279Z",
+    "updatedAt": "2026-12-20T14:45:46.279Z"
   },
   "videos": [
+    {
+      "videoId": "nf00xvqZxPM",
+      "title": "おすすめの麻辣湯の食し方のご紹介",
+      "url": "https://www.youtube.com/watch?v=nf00xvqZxPM",
+      "thumbnail": "https://i.ytimg.com/vi/nf00xvqZxPM/maxresdefault.jpg",
+      "publishedAt": "2026-12-20T11:00:37Z",
+      "channelId": "UCcsyyry5bsjTeqqJ_Yz9TiA",
+      "channelName": "音嶋莉沙の様子がおかしいチャンネル",
+      "sourceName": "音嶋 莉沙",
+      "memberNames": [
+        "音嶋 莉沙"
+      ]
+    },
     {
       "videoId": "WJsW1LmLNNY",
       "title": "＝LOVE（イコールラブ）/ 恋、はじめました。 -from 9th ANNIVERSARY PREMIUM CONCERT- 【LIVE full】",
@@ -50,19 +63,6 @@
       "sourceName": "諸橋 沙夏",
       "memberNames": [
         "諸橋 沙夏"
-      ]
-    },
-    {
-      "videoId": "TqBbNKi_-f8",
-      "title": "【㊗️紅白】ロイホで贅沢に食べまくる",
-      "url": "https://www.youtube.com/watch?v=TqBbNKi_-f8",
-      "thumbnail": "https://i.ytimg.com/vi/TqBbNKi_-f8/maxresdefault.jpg",
-      "publishedAt": "2026-11-29T10:00:03Z",
-      "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
-      "channelName": "みりにゃと申します。",
-      "sourceName": "大谷 映美里",
-      "memberNames": [
-        "大谷 映美里"
       ]
     }
   ]

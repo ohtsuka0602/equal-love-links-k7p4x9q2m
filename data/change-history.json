@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-20T14:44:18.651Z",
-    "updatedAt": "2026-12-20T08:45:21.499Z",
+    "checkedAt": "2026-12-20T14:45:52.548Z",
+    "updatedAt": "2026-12-20T14:45:52.548Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12414": {
+        "hash": "b639359145688e46ba42edf1859a3c1a8602960f8465d3a32b6adac4d4b755e8",
+        "item": {
+          "title": "【出演情報】TBS系「坂上&指原のつぶれない店」※大谷映美里",
+          "date": "2026-12-20",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12414",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12542": {
         "hash": "9dcd7101785b3f0e7b1f222c8088cf3b3d776945c97bd802b13c6dada0a9fa44",
         "item": {
@@ -199,19 +209,25 @@
           "url": "https://sp.equal-love.jp/news/detail/12572",
           "category": "メディア"
         }
-      },
-      "https://sp.equal-love.jp/news/detail/12574": {
-        "hash": "e6b5791b35a6a3dfcc14fd35cff79fe45d62ced9f150b92577f978223e435c93",
-        "item": {
-          "title": "【出演情報】テレビ朝日(関東地区のみ)「とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト」※＝LOVE",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12574",
-          "category": "メディア"
-        }
       }
     },
     "youtube": {
+      "nf00xvqZxPM": {
+        "hash": "cacbad97a14cd288c2b8f59020bd61ae9e35dd7042de4697d1512e8e7bd9bca6",
+        "item": {
+          "videoId": "nf00xvqZxPM",
+          "title": "おすすめの麻辣湯の食し方のご紹介",
+          "url": "https://www.youtube.com/watch?v=nf00xvqZxPM",
+          "thumbnail": "https://i.ytimg.com/vi/nf00xvqZxPM/maxresdefault.jpg",
+          "publishedAt": "2026-12-20T11:00:37Z",
+          "channelId": "UCcsyyry5bsjTeqqJ_Yz9TiA",
+          "channelName": "音嶋莉沙の様子がおかしいチャンネル",
+          "sourceName": "音嶋 莉沙",
+          "memberNames": [
+            "音嶋 莉沙"
+          ]
+        }
+      },
       "WJsW1LmLNNY": {
         "hash": "e929f733614aa5678030d7a37f0c88805d0bf79436c2283541006b467999494f",
         "item": {
@@ -269,22 +285,6 @@
           "sourceName": "諸橋 沙夏",
           "memberNames": [
             "諸橋 沙夏"
-          ]
-        }
-      },
-      "TqBbNKi_-f8": {
-        "hash": "c99a9c4ae2e154366510b8f669f39a214e05114f85ebf8b85781ed8d40397c93",
-        "item": {
-          "videoId": "TqBbNKi_-f8",
-          "title": "【㊗️紅白】ロイホで贅沢に食べまくる",
-          "url": "https://www.youtube.com/watch?v=TqBbNKi_-f8",
-          "thumbnail": "https://i.ytimg.com/vi/TqBbNKi_-f8/maxresdefault.jpg",
-          "publishedAt": "2026-11-29T10:00:03Z",
-          "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
-          "channelName": "みりにゃと申します。",
-          "sourceName": "大谷 映美里",
-          "memberNames": [
-            "大谷 映美里"
           ]
         }
       }
@@ -503,6 +503,32 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12414:b63935914568",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-20T14:45:52.548Z",
+      "title": "【出演情報】TBS系「坂上&指原のつぶれない店」※大谷映美里",
+      "url": "https://sp.equal-love.jp/news/detail/12414",
+      "date": "2026-12-20",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "youtube:added:nf00xvqZxPM:cacbad97a14c",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-20T14:45:52.548Z",
+      "title": "おすすめの麻辣湯の食し方のご紹介",
+      "url": "https://www.youtube.com/watch?v=nf00xvqZxPM",
+      "date": "2026-12-20T11:00:37Z",
+      "category": "",
+      "memberNames": [
+        "音嶋 莉沙"
+      ],
+      "sourceName": "音嶋 莉沙"
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12542:9dcd7101785b",
       "type": "news",
@@ -1682,30 +1708,6 @@
       "url": "https://sp.equal-love.jp/news/detail/12482",
       "date": "2026-11-25",
       "category": "お知らせ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/11719:03ef104e7527",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-25T08:45:16.875Z",
-      "title": "【＝LOVE Official Fan Club】齋藤樹愛羅へのバースデーメッセージを募集♪",
-      "url": "https://sp.equal-love.jp/news/detail/11719",
-      "date": "2026-11-25",
-      "category": "お知らせ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12499:5c77f693c30e",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-24T08:45:24.918Z",
-      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」グッズ事前配送ラインナップのお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12499",
-      "date": "2026-11-24",
-      "category": "グッズ",
       "memberNames": [],
       "sourceName": ""
     }
