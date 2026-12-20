@@ -1,13 +1,33 @@
 {
   "meta": {
-    "checkedAt": "2026-12-20T02:44:43.509Z",
-    "updatedAt": "2026-12-19T18:21:47.419Z",
+    "checkedAt": "2026-12-20T02:45:37.010Z",
+    "updatedAt": "2026-12-20T02:45:37.010Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
+      "https://equal-love.jp/schedule/detail/12312": {
+        "hash": "b6e564b601ff48bec826dbab4df45849f90cc22492949779413a49dd9a04783c",
+        "item": {
+          "title": "FM NACK5『＝LOVE大場花菜...",
+          "date": "2026-12-20",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12312",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/11194": {
+        "hash": "4aa0faf2b1e33c9c131cac11e36191d6a575c10bd0feee78ad63f69c96aefe4e",
+        "item": {
+          "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
+          "date": "2026-12-20",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/11194",
+          "category": "メディア"
+        }
+      },
       "https://equal-love.jp/schedule/detail/12555": {
         "hash": "2d85260cd2bda208f8cae2b518654813c00e12d6bb8f530c3a620f39b0aa4d78",
         "item": {
@@ -85,26 +105,6 @@
           "date": "2026-12-25",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12559",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12571": {
-        "hash": "dbb0cff3f7cefee86656986f0d42d4ac63caf7092c0e1af39163c4de9d59678e",
-        "item": {
-          "title": "NHK総合「おはよう日本」※＝LOV...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12571",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12575": {
-        "hash": "d8e7a06ff7fc6252229f26dcf5a6bb363d4b6104abdf0e88fa424a514c2cfb02",
-        "item": {
-          "title": "テレビ朝日(関東地区のみ)「とってお...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12575",
           "category": "メディア"
         }
       }
@@ -503,6 +503,30 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12312:b6e564b601ff",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-20T02:45:37.010Z",
+      "title": "FM NACK5『＝LOVE大場花菜...",
+      "url": "https://equal-love.jp/schedule/detail/12312",
+      "date": "2026-12-20",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/11194:4aa0faf2b1e3",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-20T02:45:37.010Z",
+      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
+      "url": "https://equal-love.jp/schedule/detail/11194",
+      "date": "2026-12-20",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12571:dbb0cff3f7ce",
       "type": "schedule",
@@ -1682,30 +1706,6 @@
       "url": "https://sp.equal-love.jp/news/detail/12497",
       "date": "2026-11-24",
       "category": "グッズ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12492:b1ecee78a36e",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-24T08:45:24.918Z",
-      "title": "【出演情報】日本テレビ「ヒルナンデス！」※齋藤樹愛羅、諸橋沙夏",
-      "url": "https://sp.equal-love.jp/news/detail/12492",
-      "date": "2026-11-24",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12490:cba5e38d6f71",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-24T08:45:24.918Z",
-      "title": "【出演情報】日本テレビ「DayDay.」※齋藤樹愛羅、諸橋沙夏",
-      "url": "https://sp.equal-love.jp/news/detail/12490",
-      "date": "2026-11-24",
-      "category": "メディア",
       "memberNames": [],
       "sourceName": ""
     }

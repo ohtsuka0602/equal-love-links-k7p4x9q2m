@@ -1,9 +1,23 @@
 {
   "meta": {
-    "checkedAt": "2026-12-19T20:45:19.498Z",
-    "updatedAt": "2026-12-19T18:21:47.280Z"
+    "checkedAt": "2026-12-20T02:45:36.879Z",
+    "updatedAt": "2026-12-20T02:45:36.879Z"
   },
   "schedule": [
+    {
+      "title": "FM NACK5『＝LOVE大場花菜...",
+      "date": "2026-12-20",
+      "url": "https://equal-love.jp/schedule/detail/12312",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
+      "date": "2026-12-20",
+      "url": "https://equal-love.jp/schedule/detail/11194",
+      "category": "メディア",
+      "time": ""
+    },
     {
       "title": "TBS系「CDTVライブ！ライブ！ク...",
       "date": "2026-12-21",
@@ -57,20 +71,6 @@
       "title": "テレビ朝日系「MUSIC STATI...",
       "date": "2026-12-25",
       "url": "https://equal-love.jp/schedule/detail/12559",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "NHK総合「おはよう日本」※＝LOV...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/12571",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "テレビ朝日(関東地区のみ)「とってお...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/12575",
       "category": "メディア",
       "time": ""
     }
