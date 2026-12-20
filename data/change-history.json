@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-20T02:45:37.010Z",
-    "updatedAt": "2026-12-20T02:45:37.010Z",
+    "checkedAt": "2026-12-20T08:43:57.717Z",
+    "updatedAt": "2026-12-20T08:43:57.717Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -98,13 +98,13 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12559": {
-        "hash": "37d97b0d92096904bf1f4f24247a21261af1d27527871b99077ef16d980c2c8d",
+      "https://equal-love.jp/schedule/detail/12543": {
+        "hash": "39ecd44891a86045869ff36cf34a653b04e9559883b5baa0cd02fd88c972d91c",
         "item": {
-          "title": "テレビ朝日系「MUSIC STATI...",
+          "title": "「PECHE012」※音嶋莉沙、齋藤...",
           "date": "2026-12-25",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12559",
+          "url": "https://equal-love.jp/schedule/detail/12543",
           "category": "メディア"
         }
       }
@@ -503,6 +503,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12543:39ecd44891a8",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-20T08:43:57.717Z",
+      "title": "「PECHE012」※音嶋莉沙、齋藤...",
+      "url": "https://equal-love.jp/schedule/detail/12543",
+      "date": "2026-12-25",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12312:b6e564b601ff",
       "type": "schedule",
@@ -1692,18 +1704,6 @@
       "occurredAt": "2026-11-24T08:45:24.918Z",
       "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」事前販売グッズラインナップのお知らせ",
       "url": "https://sp.equal-love.jp/news/detail/12498",
-      "date": "2026-11-24",
-      "category": "グッズ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12497:2402483ea0d8",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-24T08:45:24.918Z",
-      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」プレミアムチケットグッズのお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12497",
       "date": "2026-11-24",
       "category": "グッズ",
       "memberNames": [],
