@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-20T02:44:43.351Z",
-    "updatedAt": "2026-12-19T08:33:48.881Z"
+    "checkedAt": "2026-12-20T08:45:21.349Z",
+    "updatedAt": "2026-12-20T08:45:21.349Z"
   },
   "news": [
+    {
+      "title": "【掲載情報】「PECHE012」※音嶋莉沙、齋藤樹愛羅、諸橋沙夏",
+      "date": "2026-12-20",
+      "url": "https://sp.equal-love.jp/news/detail/12542",
+      "category": "メディア"
+    },
     {
       "title": "【出演情報】カンテレ・フジテレビ系「さんまのまんま 43年目突入！大新年会SP」※＝LOVE",
       "date": "2026-12-19",
@@ -57,12 +63,6 @@
       "date": "2026-12-18",
       "url": "https://sp.equal-love.jp/news/detail/12574",
       "category": "メディア"
-    },
-    {
-      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」開催記念 三井アウトレットパーク・ららぽーとコラボレーション詳細のお知らせ",
-      "date": "2026-12-18",
-      "url": "https://sp.equal-love.jp/news/detail/12569",
-      "category": "お知らせ"
     }
   ]
 }

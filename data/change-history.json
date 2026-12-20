@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-20T08:43:57.717Z",
-    "updatedAt": "2026-12-20T08:43:57.717Z",
+    "checkedAt": "2026-12-20T08:45:21.499Z",
+    "updatedAt": "2026-12-20T08:45:21.499Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12542": {
+        "hash": "9dcd7101785b3f0e7b1f222c8088cf3b3d776945c97bd802b13c6dada0a9fa44",
+        "item": {
+          "title": "【掲載情報】「PECHE012」※音嶋莉沙、齋藤樹愛羅、諸橋沙夏",
+          "date": "2026-12-20",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12542",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12563": {
         "hash": "471333bd456d909a8f508b35bbd61341e207004d86aaa52d483fe1d7df77c652",
         "item": {
@@ -198,16 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12574",
           "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12569": {
-        "hash": "ffec616a7179c508cd8a871e77d03f652fec288579e84ce23f5f1a336a7e8c91",
-        "item": {
-          "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」開催記念 三井アウトレットパーク・ららぽーとコラボレーション詳細のお知らせ",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12569",
-          "category": "お知らせ"
         }
       }
     },
@@ -503,6 +503,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12542:9dcd7101785b",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-20T08:45:21.499Z",
+      "title": "【掲載情報】「PECHE012」※音嶋莉沙、齋藤樹愛羅、諸橋沙夏",
+      "url": "https://sp.equal-love.jp/news/detail/12542",
+      "date": "2026-12-20",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12543:39ecd44891a8",
       "type": "schedule",
@@ -1692,18 +1704,6 @@
       "occurredAt": "2026-11-24T08:45:24.918Z",
       "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」グッズ事前配送ラインナップのお知らせ",
       "url": "https://sp.equal-love.jp/news/detail/12499",
-      "date": "2026-11-24",
-      "category": "グッズ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12498:d010f2d764be",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-24T08:45:24.918Z",
-      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」事前販売グッズラインナップのお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12498",
       "date": "2026-11-24",
       "category": "グッズ",
       "memberNames": [],
