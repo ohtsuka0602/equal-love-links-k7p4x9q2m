@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-21T09:39:18.192Z",
-    "updatedAt": "2026-12-20T14:45:52.548Z",
+    "checkedAt": "2026-12-21T14:45:28.177Z",
+    "updatedAt": "2026-12-21T14:45:28.177Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12577": {
+        "hash": "ece473e352b2a0bcf5389eb6415b35c78eb032083a0bdf2eae1a214a308fbbd9",
+        "item": {
+          "title": "【出演情報】TBS系「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」※＝LOVE",
+          "date": "2026-12-21",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12577",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12414": {
         "hash": "b639359145688e46ba42edf1859a3c1a8602960f8465d3a32b6adac4d4b755e8",
         "item": {
@@ -197,16 +207,6 @@
           "date": "2026-12-18",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12558",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12572": {
-        "hash": "7de07af4fd58f92847998bcef3ce17c60ce81fee6046347d0506d68f0916fd8c",
-        "item": {
-          "title": "【出演情報】NHK「第77回NHK紅白歌合戦」に＝LOVEが初出場決定！！",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12572",
           "category": "メディア"
         }
       }
@@ -503,6 +503,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12577:ece473e352b2",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-21T14:45:28.177Z",
+      "title": "【出演情報】TBS系「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12577",
+      "date": "2026-12-21",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12414:b63935914568",
       "type": "news",
@@ -1696,18 +1708,6 @@
       "url": "https://equal-love.jp/schedule/detail/12487",
       "date": "2026-11-28",
       "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12482:a1570f0555e9",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-25T08:45:16.875Z",
-      "title": "【＝LOVE Official Fan Club】 9周年記念「＝LOVE オリジナルラバーコードクリップ」プレゼント決定！",
-      "url": "https://sp.equal-love.jp/news/detail/12482",
-      "date": "2026-11-25",
-      "category": "お知らせ",
       "memberNames": [],
       "sourceName": ""
     }
