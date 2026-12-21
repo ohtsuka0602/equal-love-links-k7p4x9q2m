@@ -1,9 +1,31 @@
 {
   "meta": {
-    "checkedAt": "2026-12-21T14:45:22.120Z",
-    "updatedAt": "2026-12-20T14:45:46.279Z"
+    "checkedAt": "2026-12-21T20:46:31.937Z",
+    "updatedAt": "2026-12-21T20:46:31.937Z"
   },
   "videos": [
+    {
+      "videoId": "9NvttCwINa0",
+      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #02 大谷映美里×大場花菜 ＜後篇＞『恋、はじめました。』",
+      "url": "https://www.youtube.com/watch?v=9NvttCwINa0",
+      "thumbnail": "https://i.ytimg.com/vi/9NvttCwINa0/maxresdefault.jpg",
+      "publishedAt": "2026-12-21T15:01:01Z",
+      "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+      "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+      "sourceName": "=LOVE オフィシャル",
+      "memberNames": []
+    },
+    {
+      "videoId": "AhfOAk6iHoM",
+      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #01 大場花菜×大谷映美里 ＜前篇＞『とくべチュ、して』",
+      "url": "https://www.youtube.com/watch?v=AhfOAk6iHoM",
+      "thumbnail": "https://i.ytimg.com/vi/AhfOAk6iHoM/maxresdefault.jpg",
+      "publishedAt": "2026-12-21T15:00:39Z",
+      "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+      "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+      "sourceName": "=LOVE オフィシャル",
+      "memberNames": []
+    },
     {
       "videoId": "nf00xvqZxPM",
       "title": "おすすめの麻辣湯の食し方のご紹介",
@@ -39,30 +61,6 @@
       "sourceName": "大谷 映美里",
       "memberNames": [
         "大谷 映美里"
-      ]
-    },
-    {
-      "videoId": "-Ek030kiS4w",
-      "title": "【祝】「第77回NHK紅白歌合戦」初出場決定 / ＝LOVE（イコールラブ）",
-      "url": "https://www.youtube.com/watch?v=-Ek030kiS4w",
-      "thumbnail": "https://i.ytimg.com/vi/-Ek030kiS4w/maxresdefault.jpg",
-      "publishedAt": "2026-12-12T10:30:26Z",
-      "channelId": "UCv7VutirxDn3RWIJXI68n_A",
-      "channelName": "＝LOVE（イコールラブ）公式チャンネル",
-      "sourceName": "=LOVE オフィシャル",
-      "memberNames": []
-    },
-    {
-      "videoId": "FefRNzUE97I",
-      "title": "【蟹旅行】富山に初上陸！🦀地元グルメを食べ飲み歩きで大優勝！！！🍺【珍道中】",
-      "url": "https://www.youtube.com/watch?v=FefRNzUE97I",
-      "thumbnail": "https://i.ytimg.com/vi/FefRNzUE97I/maxresdefault.jpg",
-      "publishedAt": "2026-11-29T11:30:13Z",
-      "channelId": "UC0r-2f003yXdV5En7qHlrGw",
-      "channelName": "つんはしご",
-      "sourceName": "諸橋 沙夏",
-      "memberNames": [
-        "諸橋 沙夏"
       ]
     }
   ]

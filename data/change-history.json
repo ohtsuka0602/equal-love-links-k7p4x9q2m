@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-21T20:44:58.898Z",
-    "updatedAt": "2026-12-21T14:45:28.177Z",
+    "checkedAt": "2026-12-21T20:46:38.302Z",
+    "updatedAt": "2026-12-21T20:46:38.302Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -212,6 +212,34 @@
       }
     },
     "youtube": {
+      "9NvttCwINa0": {
+        "hash": "8b38c0b3392951aaf770a2739b3fd4641716d017f30f92ab43e862f01a0400fc",
+        "item": {
+          "videoId": "9NvttCwINa0",
+          "title": "＝LOVE（イコールラブ）/ それでは聴いてください #02 大谷映美里×大場花菜 ＜後篇＞『恋、はじめました。』",
+          "url": "https://www.youtube.com/watch?v=9NvttCwINa0",
+          "thumbnail": "https://i.ytimg.com/vi/9NvttCwINa0/maxresdefault.jpg",
+          "publishedAt": "2026-12-21T15:01:01Z",
+          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+          "sourceName": "=LOVE オフィシャル",
+          "memberNames": []
+        }
+      },
+      "AhfOAk6iHoM": {
+        "hash": "bbfc9f1278e5fa03fac75282c44af333dc436dc323613b99969d62c9b3eb9767",
+        "item": {
+          "videoId": "AhfOAk6iHoM",
+          "title": "＝LOVE（イコールラブ）/ それでは聴いてください #01 大場花菜×大谷映美里 ＜前篇＞『とくべチュ、して』",
+          "url": "https://www.youtube.com/watch?v=AhfOAk6iHoM",
+          "thumbnail": "https://i.ytimg.com/vi/AhfOAk6iHoM/maxresdefault.jpg",
+          "publishedAt": "2026-12-21T15:00:39Z",
+          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+          "sourceName": "=LOVE オフィシャル",
+          "memberNames": []
+        }
+      },
       "nf00xvqZxPM": {
         "hash": "cacbad97a14cd288c2b8f59020bd61ae9e35dd7042de4697d1512e8e7bd9bca6",
         "item": {
@@ -255,36 +283,6 @@
           "sourceName": "大谷 映美里",
           "memberNames": [
             "大谷 映美里"
-          ]
-        }
-      },
-      "-Ek030kiS4w": {
-        "hash": "6b3e4510c9228449aac3cf08c51d6b165c47931b8c33f5ed1ef677687b78776b",
-        "item": {
-          "videoId": "-Ek030kiS4w",
-          "title": "【祝】「第77回NHK紅白歌合戦」初出場決定 / ＝LOVE（イコールラブ）",
-          "url": "https://www.youtube.com/watch?v=-Ek030kiS4w",
-          "thumbnail": "https://i.ytimg.com/vi/-Ek030kiS4w/maxresdefault.jpg",
-          "publishedAt": "2026-12-12T10:30:26Z",
-          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
-          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
-          "sourceName": "=LOVE オフィシャル",
-          "memberNames": []
-        }
-      },
-      "FefRNzUE97I": {
-        "hash": "2434ef9425e2a7374b5b9f025ccaa415c8137399d2f9b915e5aa7689a0ff4e92",
-        "item": {
-          "videoId": "FefRNzUE97I",
-          "title": "【蟹旅行】富山に初上陸！🦀地元グルメを食べ飲み歩きで大優勝！！！🍺【珍道中】",
-          "url": "https://www.youtube.com/watch?v=FefRNzUE97I",
-          "thumbnail": "https://i.ytimg.com/vi/FefRNzUE97I/maxresdefault.jpg",
-          "publishedAt": "2026-11-29T11:30:13Z",
-          "channelId": "UC0r-2f003yXdV5En7qHlrGw",
-          "channelName": "つんはしご",
-          "sourceName": "諸橋 沙夏",
-          "memberNames": [
-            "諸橋 沙夏"
           ]
         }
       }
@@ -503,6 +501,30 @@
     }
   },
   "history": [
+    {
+      "id": "youtube:added:9NvttCwINa0:8b38c0b33929",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-21T20:46:38.302Z",
+      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #02 大谷映美里×大場花菜 ＜後篇＞『恋、はじめました。』",
+      "url": "https://www.youtube.com/watch?v=9NvttCwINa0",
+      "date": "2026-12-21T15:01:01Z",
+      "category": "",
+      "memberNames": [],
+      "sourceName": "=LOVE オフィシャル"
+    },
+    {
+      "id": "youtube:added:AhfOAk6iHoM:bbfc9f1278e5",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-21T20:46:38.302Z",
+      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #01 大場花菜×大谷映美里 ＜前篇＞『とくべチュ、して』",
+      "url": "https://www.youtube.com/watch?v=AhfOAk6iHoM",
+      "date": "2026-12-21T15:00:39Z",
+      "category": "",
+      "memberNames": [],
+      "sourceName": "=LOVE オフィシャル"
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12577:ece473e352b2",
       "type": "news",
@@ -1683,30 +1705,6 @@
       "title": "ニッポン放送「＝LOVEのイコラフ」",
       "url": "https://equal-love.jp/schedule/detail/10453",
       "date": "2026-11-30",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12486:c5ec80fff09c",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-25T14:46:02.963Z",
-      "title": "【出演情報】日本テレビ系「ベストアーティスト 2026」※＝LOVE",
-      "url": "https://sp.equal-love.jp/news/detail/12486",
-      "date": "2026-11-25",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12487:0becc46c2437",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-25T14:44:29.024Z",
-      "title": "日本テレビ系「ベストアーティスト 2...",
-      "url": "https://equal-love.jp/schedule/detail/12487",
-      "date": "2026-11-28",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
