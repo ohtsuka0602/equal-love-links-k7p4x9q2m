@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-22T09:32:29.419Z",
-    "updatedAt": "2026-12-22T02:46:23.638Z",
+    "checkedAt": "2026-12-22T14:45:36.308Z",
+    "updatedAt": "2026-12-22T14:45:36.308Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12544": {
+        "hash": "4abb57ae5f77a0a3d0b09efca6df2b30905027ce772d4cf621790926e77347ad",
+        "item": {
+          "title": "【出演情報】YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#5※野口衣織",
+          "date": "2026-12-22",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12544",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12577": {
         "hash": "ece473e352b2a0bcf5389eb6415b35c78eb032083a0bdf2eae1a214a308fbbd9",
         "item": {
@@ -199,19 +209,25 @@
           "url": "https://sp.equal-love.jp/news/detail/12568",
           "category": "ライブ/イベント"
         }
-      },
-      "https://sp.equal-love.jp/news/detail/12558": {
-        "hash": "7a1b50b0b4e8203c3db500b1e99c8c5fc1f66e4dbd30347299e3d16cacac0806",
-        "item": {
-          "title": "【出演情報】テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12558",
-          "category": "メディア"
-        }
       }
     },
     "youtube": {
+      "XuKtlVN8LiU": {
+        "hash": "504f3627b36c3ea8f3c8ff6e3cff391a12d81fcf6def75cac71aebd8d89bd9e2",
+        "item": {
+          "videoId": "XuKtlVN8LiU",
+          "title": "銀の盾開封緊急生配信",
+          "url": "https://www.youtube.com/watch?v=XuKtlVN8LiU",
+          "thumbnail": "https://i.ytimg.com/vi/XuKtlVN8LiU/maxresdefault.jpg?v=6b2a821d",
+          "publishedAt": "2026-12-22T13:58:51Z",
+          "channelId": "UCcsyyry5bsjTeqqJ_Yz9TiA",
+          "channelName": "音嶋莉沙の様子がおかしいチャンネル",
+          "sourceName": "音嶋 莉沙",
+          "memberNames": [
+            "音嶋 莉沙"
+          ]
+        }
+      },
       "9NvttCwINa0": {
         "hash": "8b38c0b3392951aaf770a2739b3fd4641716d017f30f92ab43e862f01a0400fc",
         "item": {
@@ -268,22 +284,6 @@
           "channelName": "＝LOVE（イコールラブ）公式チャンネル",
           "sourceName": "=LOVE オフィシャル",
           "memberNames": []
-        }
-      },
-      "knjfNCFqTbI": {
-        "hash": "6836c24b1a256ee1b3581e2762c36c7539b0bb0f322ca9ae0e1e30f636aa62b5",
-        "item": {
-          "videoId": "knjfNCFqTbI",
-          "title": "ほぼ初めてカルディ、みりにゃは何を買う？【予算1万円】",
-          "url": "https://www.youtube.com/watch?v=knjfNCFqTbI",
-          "thumbnail": "https://i.ytimg.com/vi/knjfNCFqTbI/maxresdefault.jpg",
-          "publishedAt": "2026-12-15T11:00:01Z",
-          "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
-          "channelName": "みりにゃと申します。",
-          "sourceName": "大谷 映美里",
-          "memberNames": [
-            "大谷 映美里"
-          ]
         }
       }
     },
@@ -501,6 +501,32 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12544:4abb57ae5f77",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-22T14:45:36.308Z",
+      "title": "【出演情報】YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#5※野口衣織",
+      "url": "https://sp.equal-love.jp/news/detail/12544",
+      "date": "2026-12-22",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "youtube:added:XuKtlVN8LiU:504f3627b36c",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-22T14:45:36.308Z",
+      "title": "銀の盾開封緊急生配信",
+      "url": "https://www.youtube.com/watch?v=XuKtlVN8LiU",
+      "date": "2026-12-22T13:58:51Z",
+      "category": "",
+      "memberNames": [
+        "音嶋 莉沙"
+      ],
+      "sourceName": "音嶋 莉沙"
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/11690:715be938ccec",
       "type": "schedule",
@@ -1681,30 +1707,6 @@
       "title": "テレビ朝日「アイ=ラブ！げーみんぐ ...",
       "url": "https://equal-love.jp/schedule/detail/10685",
       "date": "2026-11-28",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12502:86083b8a3e62",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-27T14:45:55.611Z",
-      "title": "【出演情報】テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
-      "url": "https://sp.equal-love.jp/news/detail/12502",
-      "date": "2026-11-27",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12504:958c77a85c7d",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-27T08:46:04.044Z",
-      "title": "【出演情報】テレビ東京「出没！アド街ック天国」※瀧脇笙古",
-      "url": "https://sp.equal-love.jp/news/detail/12504",
-      "date": "2026-11-27",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""

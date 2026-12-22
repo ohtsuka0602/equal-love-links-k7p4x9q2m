@@ -1,9 +1,22 @@
 {
   "meta": {
-    "checkedAt": "2026-12-22T09:32:22.727Z",
-    "updatedAt": "2026-12-21T20:46:31.937Z"
+    "checkedAt": "2026-12-22T14:45:28.372Z",
+    "updatedAt": "2026-12-22T14:45:28.372Z"
   },
   "videos": [
+    {
+      "videoId": "XuKtlVN8LiU",
+      "title": "銀の盾開封緊急生配信",
+      "url": "https://www.youtube.com/watch?v=XuKtlVN8LiU",
+      "thumbnail": "https://i.ytimg.com/vi/XuKtlVN8LiU/maxresdefault.jpg?v=6b2a821d",
+      "publishedAt": "2026-12-22T13:58:51Z",
+      "channelId": "UCcsyyry5bsjTeqqJ_Yz9TiA",
+      "channelName": "音嶋莉沙の様子がおかしいチャンネル",
+      "sourceName": "音嶋 莉沙",
+      "memberNames": [
+        "音嶋 莉沙"
+      ]
+    },
     {
       "videoId": "9NvttCwINa0",
       "title": "＝LOVE（イコールラブ）/ それでは聴いてください #02 大谷映美里×大場花菜 ＜後篇＞『恋、はじめました。』",
@@ -49,19 +62,6 @@
       "channelName": "＝LOVE（イコールラブ）公式チャンネル",
       "sourceName": "=LOVE オフィシャル",
       "memberNames": []
-    },
-    {
-      "videoId": "knjfNCFqTbI",
-      "title": "ほぼ初めてカルディ、みりにゃは何を買う？【予算1万円】",
-      "url": "https://www.youtube.com/watch?v=knjfNCFqTbI",
-      "thumbnail": "https://i.ytimg.com/vi/knjfNCFqTbI/maxresdefault.jpg",
-      "publishedAt": "2026-12-15T11:00:01Z",
-      "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
-      "channelName": "みりにゃと申します。",
-      "sourceName": "大谷 映美里",
-      "memberNames": [
-        "大谷 映美里"
-      ]
     }
   ]
 }
