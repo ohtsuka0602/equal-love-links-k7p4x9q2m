@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-22T20:24:40.359Z",
-    "updatedAt": "2026-12-22T20:24:40.359Z",
+    "checkedAt": "2026-12-22T20:32:36.255Z",
+    "updatedAt": "2026-12-22T20:32:36.255Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -213,19 +213,47 @@
     },
     "youtube": {
       "XuKtlVN8LiU": {
-        "hash": "504f3627b36c3ea8f3c8ff6e3cff391a12d81fcf6def75cac71aebd8d89bd9e2",
+        "hash": "b48da55f7a051ea1133b501d6bd39e5bd9d14d36e316c095a44a74ae18caae16",
         "item": {
           "videoId": "XuKtlVN8LiU",
           "title": "銀の盾開封緊急生配信",
           "url": "https://www.youtube.com/watch?v=XuKtlVN8LiU",
-          "thumbnail": "https://i.ytimg.com/vi/XuKtlVN8LiU/maxresdefault.jpg?v=6b2a821d",
-          "publishedAt": "2026-12-22T13:58:51Z",
+          "thumbnail": "https://i.ytimg.com/vi/XuKtlVN8LiU/maxresdefault.jpg",
+          "publishedAt": "2026-12-22T15:03:29Z",
           "channelId": "UCcsyyry5bsjTeqqJ_Yz9TiA",
           "channelName": "音嶋莉沙の様子がおかしいチャンネル",
           "sourceName": "音嶋 莉沙",
           "memberNames": [
             "音嶋 莉沙"
           ]
+        }
+      },
+      "Nnq2PlX9xIg": {
+        "hash": "9666e6ef5e704a4b5cceccee9ccd2a3ff14d8c807e9ff43e712a7a2a6e7021b8",
+        "item": {
+          "videoId": "Nnq2PlX9xIg",
+          "title": "＝LOVE（イコールラブ）/ それでは聴いてください #04 山本杏奈×諸橋沙夏 ＜後篇＞『とくべチュ、して』",
+          "url": "https://www.youtube.com/watch?v=Nnq2PlX9xIg",
+          "thumbnail": "https://i.ytimg.com/vi/Nnq2PlX9xIg/maxresdefault.jpg",
+          "publishedAt": "2026-12-22T15:01:28Z",
+          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+          "sourceName": "=LOVE オフィシャル",
+          "memberNames": []
+        }
+      },
+      "UlYk63I4KNk": {
+        "hash": "25a2fe51ddab582582cfd5d8147b88faa6dc6f0031dfa83e71f5a36fe393cf9a",
+        "item": {
+          "videoId": "UlYk63I4KNk",
+          "title": "＝LOVE（イコールラブ）/ それでは聴いてください #03 諸橋沙夏×山本杏奈 ＜前篇＞『恋、はじめました。』",
+          "url": "https://www.youtube.com/watch?v=UlYk63I4KNk",
+          "thumbnail": "https://i.ytimg.com/vi/UlYk63I4KNk/maxresdefault.jpg",
+          "publishedAt": "2026-12-22T15:00:35Z",
+          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+          "sourceName": "=LOVE オフィシャル",
+          "memberNames": []
         }
       },
       "9NvttCwINa0": {
@@ -250,36 +278,6 @@
           "url": "https://www.youtube.com/watch?v=AhfOAk6iHoM",
           "thumbnail": "https://i.ytimg.com/vi/AhfOAk6iHoM/maxresdefault.jpg",
           "publishedAt": "2026-12-21T15:00:39Z",
-          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
-          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
-          "sourceName": "=LOVE オフィシャル",
-          "memberNames": []
-        }
-      },
-      "nf00xvqZxPM": {
-        "hash": "cacbad97a14cd288c2b8f59020bd61ae9e35dd7042de4697d1512e8e7bd9bca6",
-        "item": {
-          "videoId": "nf00xvqZxPM",
-          "title": "おすすめの麻辣湯の食し方のご紹介",
-          "url": "https://www.youtube.com/watch?v=nf00xvqZxPM",
-          "thumbnail": "https://i.ytimg.com/vi/nf00xvqZxPM/maxresdefault.jpg",
-          "publishedAt": "2026-12-20T11:00:37Z",
-          "channelId": "UCcsyyry5bsjTeqqJ_Yz9TiA",
-          "channelName": "音嶋莉沙の様子がおかしいチャンネル",
-          "sourceName": "音嶋 莉沙",
-          "memberNames": [
-            "音嶋 莉沙"
-          ]
-        }
-      },
-      "WJsW1LmLNNY": {
-        "hash": "e929f733614aa5678030d7a37f0c88805d0bf79436c2283541006b467999494f",
-        "item": {
-          "videoId": "WJsW1LmLNNY",
-          "title": "＝LOVE（イコールラブ）/ 恋、はじめました。 -from 9th ANNIVERSARY PREMIUM CONCERT- 【LIVE full】",
-          "url": "https://www.youtube.com/watch?v=WJsW1LmLNNY",
-          "thumbnail": "https://i.ytimg.com/vi/WJsW1LmLNNY/maxresdefault.jpg",
-          "publishedAt": "2026-12-17T11:00:33Z",
           "channelId": "UCv7VutirxDn3RWIJXI68n_A",
           "channelName": "＝LOVE（イコールラブ）公式チャンネル",
           "sourceName": "=LOVE オフィシャル",
@@ -501,6 +499,44 @@
     }
   },
   "history": [
+    {
+      "id": "youtube:changed:XuKtlVN8LiU:b48da55f7a05",
+      "type": "youtube",
+      "action": "changed",
+      "occurredAt": "2026-12-22T20:32:36.255Z",
+      "title": "銀の盾開封緊急生配信",
+      "url": "https://www.youtube.com/watch?v=XuKtlVN8LiU",
+      "date": "2026-12-22T15:03:29Z",
+      "category": "",
+      "memberNames": [
+        "音嶋 莉沙"
+      ],
+      "sourceName": "音嶋 莉沙"
+    },
+    {
+      "id": "youtube:added:Nnq2PlX9xIg:9666e6ef5e70",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-22T20:32:36.255Z",
+      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #04 山本杏奈×諸橋沙夏 ＜後篇＞『とくべチュ、して』",
+      "url": "https://www.youtube.com/watch?v=Nnq2PlX9xIg",
+      "date": "2026-12-22T15:01:28Z",
+      "category": "",
+      "memberNames": [],
+      "sourceName": "=LOVE オフィシャル"
+    },
+    {
+      "id": "youtube:added:UlYk63I4KNk:25a2fe51ddab",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-22T20:32:36.255Z",
+      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #03 諸橋沙夏×山本杏奈 ＜前篇＞『恋、はじめました。』",
+      "url": "https://www.youtube.com/watch?v=UlYk63I4KNk",
+      "date": "2026-12-22T15:00:35Z",
+      "category": "",
+      "memberNames": [],
+      "sourceName": "=LOVE オフィシャル"
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12556:7e4db415ebae",
       "type": "schedule",
@@ -1672,44 +1708,6 @@
         "諸橋 沙夏"
       ],
       "sourceName": "諸橋 沙夏"
-    },
-    {
-      "id": "youtube:added:TqBbNKi_-f8:c99a9c4ae2e1",
-      "type": "youtube",
-      "action": "added",
-      "occurredAt": "2026-11-29T10:58:43.147Z",
-      "title": "【㊗️紅白】ロイホで贅沢に食べまくる",
-      "url": "https://www.youtube.com/watch?v=TqBbNKi_-f8",
-      "date": "2026-11-29T10:00:03Z",
-      "category": "",
-      "memberNames": [
-        "大谷 映美里"
-      ],
-      "sourceName": "大谷 映美里"
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/11720:ba1dd15e140d",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-29T08:45:08.830Z",
-      "title": "【＝LOVE Official Fan Club】山本杏奈へのバースデーメッセージを募集♪",
-      "url": "https://sp.equal-love.jp/news/detail/11720",
-      "date": "2026-11-29",
-      "category": "お知らせ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12309:383738355f10",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-29T02:44:11.627Z",
-      "title": "FM NACK5『＝LOVE大場花菜...",
-      "url": "https://equal-love.jp/schedule/detail/12309",
-      "date": "2026-11-29",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
     }
   ]
 }
