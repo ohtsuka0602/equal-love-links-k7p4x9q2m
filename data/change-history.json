@@ -1,43 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-22T14:46:14.825Z",
-    "updatedAt": "2026-12-22T14:45:36.308Z",
+    "checkedAt": "2026-12-22T20:24:40.359Z",
+    "updatedAt": "2026-12-22T20:24:40.359Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12393": {
-        "hash": "00d3b414fe9a612e76e31442d4a14305d0b24c3d03287587b2819e7f946fdf47",
-        "item": {
-          "title": "小学館「美的 2027年2月号」※＝...",
-          "date": "2026-12-22",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12393",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/11690": {
-        "hash": "715be938ccecf3c083fe2884208daf20a3035b6232a7c78f98694f0b2d61fb1f",
-        "item": {
-          "title": "フジテレビ・FODプレミアム「キミは...",
-          "date": "2026-12-22",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/11690",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12513": {
-        "hash": "554fd8c57aa2771a3a96721c6962f32d00b3a8a862f300bf58302000e1778594",
-        "item": {
-          "title": "光文社「FLASH」※瀧脇笙古",
-          "date": "2026-12-22",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12513",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12282": {
         "hash": "fafbf586e3e952c0d21dc246cf401fb8f11fe2663bb9f757898d7007c212a683",
         "item": {
@@ -105,6 +75,36 @@
           "date": "2026-12-25",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12571",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12575": {
+        "hash": "d8e7a06ff7fc6252229f26dcf5a6bb363d4b6104abdf0e88fa424a514c2cfb02",
+        "item": {
+          "title": "テレビ朝日(関東地区のみ)「とってお...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12575",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12556": {
+        "hash": "7e4db415ebae72ad7a5066abdef6f81b7ebacd396da8ee7e0f1e07a67baed9d5",
+        "item": {
+          "title": "TELASAオリジナル「アイ=ラブ！...",
+          "date": "2026-12-26",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12556",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12415": {
+        "hash": "4fe8a3ef027574a86501ba73b221c9bb70573a4e3bae1d95ee1a28d9cc0820fd",
+        "item": {
+          "title": "TBS系「坂上&指原のつぶれない店」...",
+          "date": "2026-12-27",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12415",
           "category": "メディア"
         }
       }
@@ -501,6 +501,30 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12556:7e4db415ebae",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-22T20:24:40.359Z",
+      "title": "TELASAオリジナル「アイ=ラブ！...",
+      "url": "https://equal-love.jp/schedule/detail/12556",
+      "date": "2026-12-26",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12415:4fe8a3ef0275",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-22T20:24:40.359Z",
+      "title": "TBS系「坂上&指原のつぶれない店」...",
+      "url": "https://equal-love.jp/schedule/detail/12415",
+      "date": "2026-12-27",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12544:4abb57ae5f77",
       "type": "news",
@@ -1683,30 +1707,6 @@
       "title": "FM NACK5『＝LOVE大場花菜...",
       "url": "https://equal-love.jp/schedule/detail/12309",
       "date": "2026-11-29",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/11191:233e5952aa5a",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-29T02:44:11.627Z",
-      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
-      "url": "https://equal-love.jp/schedule/detail/11191",
-      "date": "2026-11-29",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10685:480bef099493",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-11-28T02:44:05.878Z",
-      "title": "テレビ朝日「アイ=ラブ！げーみんぐ ...",
-      "url": "https://equal-love.jp/schedule/detail/10685",
-      "date": "2026-11-28",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""

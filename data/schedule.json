@@ -1,30 +1,9 @@
 {
   "meta": {
-    "checkedAt": "2026-12-22T14:46:14.689Z",
-    "updatedAt": "2026-12-22T02:46:23.504Z"
+    "checkedAt": "2026-12-22T20:24:40.186Z",
+    "updatedAt": "2026-12-22T20:24:40.186Z"
   },
   "schedule": [
-    {
-      "title": "小学館「美的 2027年2月号」※＝...",
-      "date": "2026-12-22",
-      "url": "https://equal-love.jp/schedule/detail/12393",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "フジテレビ・FODプレミアム「キミは...",
-      "date": "2026-12-22",
-      "url": "https://equal-love.jp/schedule/detail/11690",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "光文社「FLASH」※瀧脇笙古",
-      "date": "2026-12-22",
-      "url": "https://equal-love.jp/schedule/detail/12513",
-      "category": "メディア",
-      "time": ""
-    },
     {
       "title": "【発売日】＝LOVE STADIUM...",
       "date": "2026-12-23",
@@ -71,6 +50,27 @@
       "title": "NHK総合「おはよう日本」※＝LOV...",
       "date": "2026-12-25",
       "url": "https://equal-love.jp/schedule/detail/12571",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "テレビ朝日(関東地区のみ)「とってお...",
+      "date": "2026-12-25",
+      "url": "https://equal-love.jp/schedule/detail/12575",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "TELASAオリジナル「アイ=ラブ！...",
+      "date": "2026-12-26",
+      "url": "https://equal-love.jp/schedule/detail/12556",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "TBS系「坂上&指原のつぶれない店」...",
+      "date": "2026-12-27",
+      "url": "https://equal-love.jp/schedule/detail/12415",
       "category": "メディア",
       "time": ""
     }
