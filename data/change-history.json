@@ -1,43 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-23T14:47:21.378Z",
-    "updatedAt": "2026-12-23T08:46:03.189Z",
+    "checkedAt": "2026-12-23T19:56:18.968Z",
+    "updatedAt": "2026-12-23T19:56:18.968Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12282": {
-        "hash": "fafbf586e3e952c0d21dc246cf401fb8f11fe2663bb9f757898d7007c212a683",
-        "item": {
-          "title": "【発売日】＝LOVE STADIUM...",
-          "date": "2026-12-23",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12282",
-          "category": "リリース"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12582": {
-        "hash": "8c9aa5e0d39c73782bf243a1fdf0d74811a5eb8d222b294c2bca006fa38b0d92",
-        "item": {
-          "title": "「オリコンニュース」※佐々木舞香、山...",
-          "date": "2026-12-23",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12582",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12531": {
-        "hash": "6c166261734ea953e05c3c83adc16aa3bc28b653e7d27737811dd4ac175cb073",
-        "item": {
-          "title": "テレビ朝日系「くりぃむクイズ ミラク...",
-          "date": "2026-12-23",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12531",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12562": {
         "hash": "5e37aa6a6fbfcd30df100787b02b50ebe38df8e0e03de6194e4c537b1959a310",
         "item": {
@@ -105,6 +75,36 @@
           "date": "2026-12-26",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12556",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12415": {
+        "hash": "4fe8a3ef027574a86501ba73b221c9bb70573a4e3bae1d95ee1a28d9cc0820fd",
+        "item": {
+          "title": "TBS系「坂上&指原のつぶれない店」...",
+          "date": "2026-12-27",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12415",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12529": {
+        "hash": "1ae0e42b357de4fab902b1313b6e84560ccb75f663bba4998ae56267ba71096e",
+        "item": {
+          "title": "日本テレビ系「発表！今年イチバン聴い...",
+          "date": "2026-12-28",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12529",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/10457": {
+        "hash": "7224d37850547b7e363368c6aeaeeda786bd8435de7eb8df264e960a76a3d7a0",
+        "item": {
+          "title": "ニッポン放送「＝LOVEのイコラフ」",
+          "date": "2026-12-28",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10457",
           "category": "メディア"
         }
       }
@@ -499,6 +499,30 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12529:1ae0e42b357d",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-23T19:56:18.968Z",
+      "title": "日本テレビ系「発表！今年イチバン聴い...",
+      "url": "https://equal-love.jp/schedule/detail/12529",
+      "date": "2026-12-28",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/10457:7224d3785054",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-23T19:56:18.968Z",
+      "title": "ニッポン放送「＝LOVEのイコラフ」",
+      "url": "https://equal-love.jp/schedule/detail/10457",
+      "date": "2026-12-28",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12580:0b4d5bafa5e4",
       "type": "news",
@@ -1679,30 +1703,6 @@
       "title": "ニッポン放送「＝LOVEのイコラフ」",
       "url": "https://equal-love.jp/schedule/detail/10455",
       "date": "2026-12-14",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12507:9a1801d3dd71",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-01T02:45:11.056Z",
-      "title": "TBS系「CDTVライブ！ライブ！ク...",
-      "url": "https://equal-love.jp/schedule/detail/12507",
-      "date": "2026-12-14",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12506:922577d04025",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-30T12:17:25.197Z",
-      "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」※＝LOVE",
-      "url": "https://sp.equal-love.jp/news/detail/12506",
-      "date": "2026-11-30",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
