@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-23T02:46:47.351Z",
-    "updatedAt": "2026-12-22T20:32:36.255Z",
+    "checkedAt": "2026-12-23T08:44:27.932Z",
+    "updatedAt": "2026-12-23T08:44:27.932Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -16,6 +16,16 @@
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12282",
           "category": "リリース"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12582": {
+        "hash": "8c9aa5e0d39c73782bf243a1fdf0d74811a5eb8d222b294c2bca006fa38b0d92",
+        "item": {
+          "title": "「オリコンニュース」※佐々木舞香、山...",
+          "date": "2026-12-23",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12582",
+          "category": "メディア"
         }
       },
       "https://equal-love.jp/schedule/detail/12531": {
@@ -45,16 +55,6 @@
           "date": "2026-12-25",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12543",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/10752": {
-        "hash": "556bd53a82926db3f20656ca1d16d215869f4e29807a41732c44eb14b851d021",
-        "item": {
-          "title": "Artistspoken「イマフレラ...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10752",
           "category": "メディア"
         }
       },
@@ -88,6 +88,16 @@
           "category": "メディア"
         }
       },
+      "https://equal-love.jp/schedule/detail/10752": {
+        "hash": "556bd53a82926db3f20656ca1d16d215869f4e29807a41732c44eb14b851d021",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10752",
+          "category": "メディア"
+        }
+      },
       "https://equal-love.jp/schedule/detail/12556": {
         "hash": "7e4db415ebae72ad7a5066abdef6f81b7ebacd396da8ee7e0f1e07a67baed9d5",
         "item": {
@@ -95,16 +105,6 @@
           "date": "2026-12-26",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12556",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12415": {
-        "hash": "4fe8a3ef027574a86501ba73b221c9bb70573a4e3bae1d95ee1a28d9cc0820fd",
-        "item": {
-          "title": "TBS系「坂上&指原のつぶれない店」...",
-          "date": "2026-12-27",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12415",
           "category": "メディア"
         }
       }
@@ -499,6 +499,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12582:8c9aa5e0d39c",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-23T08:44:27.932Z",
+      "title": "「オリコンニュース」※佐々木舞香、山...",
+      "url": "https://equal-love.jp/schedule/detail/12582",
+      "date": "2026-12-23",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "youtube:changed:XuKtlVN8LiU:b48da55f7a05",
       "type": "youtube",
@@ -1694,20 +1706,6 @@
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
-    },
-    {
-      "id": "youtube:added:FefRNzUE97I:2434ef9425e2",
-      "type": "youtube",
-      "action": "added",
-      "occurredAt": "2026-11-29T14:44:49.175Z",
-      "title": "【蟹旅行】富山に初上陸！🦀地元グルメを食べ飲み歩きで大優勝！！！🍺【珍道中】",
-      "url": "https://www.youtube.com/watch?v=FefRNzUE97I",
-      "date": "2026-11-29T11:30:13Z",
-      "category": "",
-      "memberNames": [
-        "諸橋 沙夏"
-      ],
-      "sourceName": "諸橋 沙夏"
     }
   ]
 }

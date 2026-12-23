@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-23T02:46:47.218Z",
-    "updatedAt": "2026-12-22T20:24:40.186Z"
+    "checkedAt": "2026-12-23T08:44:27.797Z",
+    "updatedAt": "2026-12-23T08:44:27.797Z"
   },
   "schedule": [
     {
@@ -9,6 +9,13 @@
       "date": "2026-12-23",
       "url": "https://equal-love.jp/schedule/detail/12282",
       "category": "リリース",
+      "time": ""
+    },
+    {
+      "title": "「オリコンニュース」※佐々木舞香、山...",
+      "date": "2026-12-23",
+      "url": "https://equal-love.jp/schedule/detail/12582",
+      "category": "メディア",
       "time": ""
     },
     {
@@ -29,13 +36,6 @@
       "title": "「PECHE012」※音嶋莉沙、齋藤...",
       "date": "2026-12-25",
       "url": "https://equal-love.jp/schedule/detail/12543",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "Artistspoken「イマフレラ...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/10752",
       "category": "メディア",
       "time": ""
     },
@@ -61,16 +61,16 @@
       "time": ""
     },
     {
-      "title": "TELASAオリジナル「アイ=ラブ！...",
-      "date": "2026-12-26",
-      "url": "https://equal-love.jp/schedule/detail/12556",
+      "title": "Artistspoken「イマフレラ...",
+      "date": "2026-12-25",
+      "url": "https://equal-love.jp/schedule/detail/10752",
       "category": "メディア",
       "time": ""
     },
     {
-      "title": "TBS系「坂上&指原のつぶれない店」...",
-      "date": "2026-12-27",
-      "url": "https://equal-love.jp/schedule/detail/12415",
+      "title": "TELASAオリジナル「アイ=ラブ！...",
+      "date": "2026-12-26",
+      "url": "https://equal-love.jp/schedule/detail/12556",
       "category": "メディア",
       "time": ""
     }
