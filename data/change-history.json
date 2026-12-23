@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-23T20:45:23.169Z",
-    "updatedAt": "2026-12-23T20:11:58.113Z",
+    "checkedAt": "2026-12-23T20:46:02.725Z",
+    "updatedAt": "2026-12-23T20:46:02.725Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -88,16 +88,6 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12529": {
-        "hash": "1ae0e42b357de4fab902b1313b6e84560ccb75f663bba4998ae56267ba71096e",
-        "item": {
-          "title": "日本テレビ系「発表！今年イチバン聴い...",
-          "date": "2026-12-28",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12529",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/10457": {
         "hash": "7224d37850547b7e363368c6aeaeeda786bd8435de7eb8df264e960a76a3d7a0",
         "item": {
@@ -105,6 +95,16 @@
           "date": "2026-12-28",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10457",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12585": {
+        "hash": "66f964797d64ee6b67a9fe40c36b300ce73b4e11eb950270b4574d27fb4ec5d8",
+        "item": {
+          "title": "日本テレビ系「発表！今年イチバン聴い...",
+          "date": "2026-12-28",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12585",
           "category": "メディア"
         }
       }
@@ -499,6 +499,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12585:66f964797d64",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-23T20:46:02.725Z",
+      "title": "日本テレビ系「発表！今年イチバン聴い...",
+      "url": "https://equal-love.jp/schedule/detail/12585",
+      "date": "2026-12-28",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12583:9159f9a910f5",
       "type": "news",
@@ -1691,18 +1703,6 @@
       "title": "ニッポン放送「＝LOVEのイコラフ」",
       "url": "https://equal-love.jp/schedule/detail/10454",
       "date": "2026-12-07",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10750:39b5fc662d4e",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-01T02:45:11.056Z",
-      "title": "Artistspoken「イマフレラ...",
-      "url": "https://equal-love.jp/schedule/detail/10750",
-      "date": "2026-12-11",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
