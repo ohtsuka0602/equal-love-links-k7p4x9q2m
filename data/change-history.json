@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-23T08:44:27.932Z",
-    "updatedAt": "2026-12-23T08:44:27.932Z",
+    "checkedAt": "2026-12-23T08:46:03.189Z",
+    "updatedAt": "2026-12-23T08:46:03.189Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,26 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12580": {
+        "hash": "0b4d5bafa5e4d4612be3f88bddbd030eaa343e267f5a4567906f2288e368f397",
+        "item": {
+          "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」開催記念 東京ドームシティコラボレーション決定！",
+          "date": "2026-12-23",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12580",
+          "category": "お知らせ"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12581": {
+        "hash": "d94b810d9e2dcd740c38d1a576878ad27444cf802a4cc14354ab4c16a379173a",
+        "item": {
+          "title": "【掲載情報】「オリコンニュース」※佐々木舞香、山本杏奈",
+          "date": "2026-12-23",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12581",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12544": {
         "hash": "4abb57ae5f77a0a3d0b09efca6df2b30905027ce772d4cf621790926e77347ad",
         "item": {
@@ -188,26 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12576",
           "category": "お知らせ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12560": {
-        "hash": "3c682924fec4b0dda0e0fb481e41a0d4c3aac15cf3ef410e42c4e743fd3252db",
-        "item": {
-          "title": "【＝LOVE Official Fan Club】齋藤樹愛羅・山本杏奈バースデーコンテンツ更新！",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12560",
-          "category": "お知らせ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12568": {
-        "hash": "7bbaa150137f4cd4d866a206e394990dd83924d94c3911931d8190d2c343425e",
-        "item": {
-          "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」一般先行チケット受付開始のお知らせ",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12568",
-          "category": "ライブ/イベント"
         }
       }
     },
@@ -499,6 +499,30 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12580:0b4d5bafa5e4",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-23T08:46:03.189Z",
+      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」開催記念 東京ドームシティコラボレーション決定！",
+      "url": "https://sp.equal-love.jp/news/detail/12580",
+      "date": "2026-12-23",
+      "category": "お知らせ",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12581:d94b810d9e2d",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-23T08:46:03.189Z",
+      "title": "【掲載情報】「オリコンニュース」※佐々木舞香、山本杏奈",
+      "url": "https://sp.equal-love.jp/news/detail/12581",
+      "date": "2026-12-23",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12582:8c9aa5e0d39c",
       "type": "schedule",
@@ -1678,30 +1702,6 @@
       "occurredAt": "2026-11-30T12:17:25.197Z",
       "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス LOVE SONG Fes.」※＝LOVE",
       "url": "https://sp.equal-love.jp/news/detail/12506",
-      "date": "2026-11-30",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12500:faa4e5670744",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-30T12:17:25.197Z",
-      "title": "【出演情報】YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#4※野口衣織",
-      "url": "https://sp.equal-love.jp/news/detail/12500",
-      "date": "2026-11-30",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12494:2a43b54cbab7",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-11-30T02:47:11.734Z",
-      "title": "【出演情報】TBS系「ラヴィット！」※齋藤樹愛羅",
-      "url": "https://sp.equal-love.jp/news/detail/12494",
       "date": "2026-11-30",
       "category": "メディア",
       "memberNames": [],
