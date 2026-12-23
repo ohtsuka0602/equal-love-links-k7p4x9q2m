@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-23T19:56:18.968Z",
-    "updatedAt": "2026-12-23T19:56:18.968Z",
+    "checkedAt": "2026-12-23T20:11:58.113Z",
+    "updatedAt": "2026-12-23T20:11:58.113Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12583": {
+        "hash": "9159f9a910f533393e3099ef21c2fffc6d292ac88e6fa4ce6cef04792d2cf7ae",
+        "item": {
+          "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
+          "date": "2026-12-24",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12583",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12580": {
         "hash": "0b4d5bafa5e4d4612be3f88bddbd030eaa343e267f5a4567906f2288e368f397",
         "item": {
@@ -199,19 +209,37 @@
           "url": "https://sp.equal-love.jp/news/detail/12570",
           "category": "メディア"
         }
-      },
-      "https://sp.equal-love.jp/news/detail/12576": {
-        "hash": "b0985823f3acfae0ade2fbd89f4a4693a900bacb2c47e9236e0a392018feab88",
-        "item": {
-          "title": "＝LOVE『恋、はじめました。』コンサート音源 LINE MUSICキャンペーン実施決定！",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12576",
-          "category": "お知らせ"
-        }
       }
     },
     "youtube": {
+      "VOgnz5VXBJI": {
+        "hash": "f3709b6f4db823a053298286d440d9d46400f68eb14ce5a9fc8591bbc93a86aa",
+        "item": {
+          "videoId": "VOgnz5VXBJI",
+          "title": "＝LOVE（イコールラブ）/ それでは聴いてください #06 齋藤樹愛羅×野口衣織 ＜後篇＞『とくべチュ、して』",
+          "url": "https://www.youtube.com/watch?v=VOgnz5VXBJI",
+          "thumbnail": "https://i.ytimg.com/vi/VOgnz5VXBJI/maxresdefault.jpg",
+          "publishedAt": "2026-12-23T15:01:12Z",
+          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+          "sourceName": "=LOVE オフィシャル",
+          "memberNames": []
+        }
+      },
+      "66TRIhLISBY": {
+        "hash": "cbbf99f34098ec286f4f4b3badefbf118ee401a02afeb5e648e9b69a0cbe8810",
+        "item": {
+          "videoId": "66TRIhLISBY",
+          "title": "＝LOVE（イコールラブ）/ それでは聴いてください #05 野口衣織×齋藤樹愛羅 ＜前篇＞『恋、はじめました。』",
+          "url": "https://www.youtube.com/watch?v=66TRIhLISBY",
+          "thumbnail": "https://i.ytimg.com/vi/66TRIhLISBY/maxresdefault.jpg",
+          "publishedAt": "2026-12-23T15:00:12Z",
+          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+          "sourceName": "=LOVE オフィシャル",
+          "memberNames": []
+        }
+      },
       "XuKtlVN8LiU": {
         "hash": "b48da55f7a051ea1133b501d6bd39e5bd9d14d36e316c095a44a74ae18caae16",
         "item": {
@@ -250,34 +278,6 @@
           "url": "https://www.youtube.com/watch?v=UlYk63I4KNk",
           "thumbnail": "https://i.ytimg.com/vi/UlYk63I4KNk/maxresdefault.jpg",
           "publishedAt": "2026-12-22T15:00:35Z",
-          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
-          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
-          "sourceName": "=LOVE オフィシャル",
-          "memberNames": []
-        }
-      },
-      "9NvttCwINa0": {
-        "hash": "8b38c0b3392951aaf770a2739b3fd4641716d017f30f92ab43e862f01a0400fc",
-        "item": {
-          "videoId": "9NvttCwINa0",
-          "title": "＝LOVE（イコールラブ）/ それでは聴いてください #02 大谷映美里×大場花菜 ＜後篇＞『恋、はじめました。』",
-          "url": "https://www.youtube.com/watch?v=9NvttCwINa0",
-          "thumbnail": "https://i.ytimg.com/vi/9NvttCwINa0/maxresdefault.jpg",
-          "publishedAt": "2026-12-21T15:01:01Z",
-          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
-          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
-          "sourceName": "=LOVE オフィシャル",
-          "memberNames": []
-        }
-      },
-      "AhfOAk6iHoM": {
-        "hash": "bbfc9f1278e5fa03fac75282c44af333dc436dc323613b99969d62c9b3eb9767",
-        "item": {
-          "videoId": "AhfOAk6iHoM",
-          "title": "＝LOVE（イコールラブ）/ それでは聴いてください #01 大場花菜×大谷映美里 ＜前篇＞『とくべチュ、して』",
-          "url": "https://www.youtube.com/watch?v=AhfOAk6iHoM",
-          "thumbnail": "https://i.ytimg.com/vi/AhfOAk6iHoM/maxresdefault.jpg",
-          "publishedAt": "2026-12-21T15:00:39Z",
           "channelId": "UCv7VutirxDn3RWIJXI68n_A",
           "channelName": "＝LOVE（イコールラブ）公式チャンネル",
           "sourceName": "=LOVE オフィシャル",
@@ -499,6 +499,42 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12583:9159f9a910f5",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-23T20:11:58.113Z",
+      "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12583",
+      "date": "2026-12-24",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "youtube:added:VOgnz5VXBJI:f3709b6f4db8",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-23T20:11:58.113Z",
+      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #06 齋藤樹愛羅×野口衣織 ＜後篇＞『とくべチュ、して』",
+      "url": "https://www.youtube.com/watch?v=VOgnz5VXBJI",
+      "date": "2026-12-23T15:01:12Z",
+      "category": "",
+      "memberNames": [],
+      "sourceName": "=LOVE オフィシャル"
+    },
+    {
+      "id": "youtube:added:66TRIhLISBY:cbbf99f34098",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-23T20:11:58.113Z",
+      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #05 野口衣織×齋藤樹愛羅 ＜前篇＞『恋、はじめました。』",
+      "url": "https://www.youtube.com/watch?v=66TRIhLISBY",
+      "date": "2026-12-23T15:00:12Z",
+      "category": "",
+      "memberNames": [],
+      "sourceName": "=LOVE オフィシャル"
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12529:1ae0e42b357d",
       "type": "schedule",
@@ -1667,42 +1703,6 @@
       "title": "Artistspoken「イマフレラ...",
       "url": "https://equal-love.jp/schedule/detail/10750",
       "date": "2026-12-11",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12501:ffcdfc985f8a",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-01T02:45:11.056Z",
-      "title": "YouTube「マヂラブ・野口衣織の...",
-      "url": "https://equal-love.jp/schedule/detail/12501",
-      "date": "2026-12-11",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12505:4d1cf689ea3e",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-01T02:45:11.056Z",
-      "title": "テレビ東京「出没！アド街ック天国」※...",
-      "url": "https://equal-love.jp/schedule/detail/12505",
-      "date": "2026-12-12",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10455:163514ee0ed5",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-01T02:45:11.056Z",
-      "title": "ニッポン放送「＝LOVEのイコラフ」",
-      "url": "https://equal-love.jp/schedule/detail/10455",
-      "date": "2026-12-14",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""

@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-23T14:46:43.398Z",
-    "updatedAt": "2026-12-23T08:46:03.000Z"
+    "checkedAt": "2026-12-23T20:11:57.970Z",
+    "updatedAt": "2026-12-23T20:11:57.970Z"
   },
   "news": [
+    {
+      "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
+      "date": "2026-12-24",
+      "url": "https://sp.equal-love.jp/news/detail/12583",
+      "category": "メディア"
+    },
     {
       "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」開催記念 東京ドームシティコラボレーション決定！",
       "date": "2026-12-23",
@@ -57,12 +63,6 @@
       "date": "2026-12-18",
       "url": "https://sp.equal-love.jp/news/detail/12570",
       "category": "メディア"
-    },
-    {
-      "title": "＝LOVE『恋、はじめました。』コンサート音源 LINE MUSICキャンペーン実施決定！",
-      "date": "2026-12-18",
-      "url": "https://sp.equal-love.jp/news/detail/12576",
-      "category": "お知らせ"
     }
   ]
 }
