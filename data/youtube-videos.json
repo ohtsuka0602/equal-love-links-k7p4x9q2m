@@ -1,9 +1,31 @@
 {
   "meta": {
-    "checkedAt": "2026-12-24T14:45:30.085Z",
-    "updatedAt": "2026-12-23T20:11:51.355Z"
+    "checkedAt": "2026-12-24T20:14:57.885Z",
+    "updatedAt": "2026-12-24T20:14:57.885Z"
   },
   "videos": [
+    {
+      "videoId": "oT5iyD1oXRs",
+      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #08 瀧脇笙古×音嶋莉沙 ＜後篇＞『恋、はじめました。』",
+      "url": "https://www.youtube.com/watch?v=oT5iyD1oXRs",
+      "thumbnail": "https://i.ytimg.com/vi/oT5iyD1oXRs/maxresdefault.jpg",
+      "publishedAt": "2026-12-24T15:01:16Z",
+      "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+      "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+      "sourceName": "=LOVE オフィシャル",
+      "memberNames": []
+    },
+    {
+      "videoId": "BDkp-PTfBUw",
+      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #07 音嶋莉沙×瀧脇笙古 ＜前篇＞『とくべチュ、して』",
+      "url": "https://www.youtube.com/watch?v=BDkp-PTfBUw",
+      "thumbnail": "https://i.ytimg.com/vi/BDkp-PTfBUw/maxresdefault.jpg",
+      "publishedAt": "2026-12-24T15:00:22Z",
+      "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+      "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+      "sourceName": "=LOVE オフィシャル",
+      "memberNames": []
+    },
     {
       "videoId": "VOgnz5VXBJI",
       "title": "＝LOVE（イコールラブ）/ それでは聴いてください #06 齋藤樹愛羅×野口衣織 ＜後篇＞『とくべチュ、して』",
@@ -38,28 +60,6 @@
       "memberNames": [
         "音嶋 莉沙"
       ]
-    },
-    {
-      "videoId": "Nnq2PlX9xIg",
-      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #04 山本杏奈×諸橋沙夏 ＜後篇＞『とくべチュ、して』",
-      "url": "https://www.youtube.com/watch?v=Nnq2PlX9xIg",
-      "thumbnail": "https://i.ytimg.com/vi/Nnq2PlX9xIg/maxresdefault.jpg",
-      "publishedAt": "2026-12-22T15:01:28Z",
-      "channelId": "UCv7VutirxDn3RWIJXI68n_A",
-      "channelName": "＝LOVE（イコールラブ）公式チャンネル",
-      "sourceName": "=LOVE オフィシャル",
-      "memberNames": []
-    },
-    {
-      "videoId": "UlYk63I4KNk",
-      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #03 諸橋沙夏×山本杏奈 ＜前篇＞『恋、はじめました。』",
-      "url": "https://www.youtube.com/watch?v=UlYk63I4KNk",
-      "thumbnail": "https://i.ytimg.com/vi/UlYk63I4KNk/maxresdefault.jpg",
-      "publishedAt": "2026-12-22T15:00:35Z",
-      "channelId": "UCv7VutirxDn3RWIJXI68n_A",
-      "channelName": "＝LOVE（イコールラブ）公式チャンネル",
-      "sourceName": "=LOVE オフィシャル",
-      "memberNames": []
     }
   ]
 }
