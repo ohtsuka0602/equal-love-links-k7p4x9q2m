@@ -1,33 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-24T14:46:16.911Z",
-    "updatedAt": "2026-12-24T02:46:08.661Z",
+    "checkedAt": "2026-12-24T19:57:43.371Z",
+    "updatedAt": "2026-12-24T19:57:43.371Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12562": {
-        "hash": "5e37aa6a6fbfcd30df100787b02b50ebe38df8e0e03de6194e4c537b1959a310",
-        "item": {
-          "title": "日本テレビ系「ぐるぐるナインティナイ...",
-          "date": "2026-12-24",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12562",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12519": {
-        "hash": "4a23bf96a7c2aeee93fa1bb041996ff72b8137758a1743bd1ec3d361cfef00fd",
-        "item": {
-          "title": "「市報さいたま新春対談」※大場花菜",
-          "date": "2026-12-24",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12519",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12543": {
         "hash": "39ecd44891a86045869ff36cf34a653b04e9559883b5baa0cd02fd88c972d91c",
         "item": {
@@ -105,6 +85,26 @@
           "date": "2026-12-28",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10457",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12585": {
+        "hash": "66f964797d64ee6b67a9fe40c36b300ce73b4e11eb950270b4574d27fb4ec5d8",
+        "item": {
+          "title": "日本テレビ系「発表！今年イチバン聴い...",
+          "date": "2026-12-28",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12585",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12545": {
+        "hash": "4ba27190e1185d61cba0a1994c5dbf3b16d8f915d763bfadb061dc842e6a871e",
+        "item": {
+          "title": "YouTube「マヂラブ・野口衣織の...",
+          "date": "2026-12-29",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12545",
           "category": "メディア"
         }
       }
@@ -499,6 +499,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12545:4ba27190e118",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-24T19:57:43.371Z",
+      "title": "YouTube「マヂラブ・野口衣織の...",
+      "url": "https://equal-love.jp/schedule/detail/12545",
+      "date": "2026-12-29",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12519:4a23bf96a7c2",
       "type": "schedule",
@@ -1691,18 +1703,6 @@
       "title": "フジテレビ系列「2026 FNS歌謡...",
       "url": "https://equal-love.jp/schedule/detail/12386",
       "date": "2026-12-02",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10749:4c36c8bba4a0",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-01T02:45:11.056Z",
-      "title": "Artistspoken「イマフレラ...",
-      "url": "https://equal-love.jp/schedule/detail/10749",
-      "date": "2026-12-04",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
