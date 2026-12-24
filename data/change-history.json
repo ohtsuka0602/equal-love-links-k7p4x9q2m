@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-24T02:45:25.035Z",
-    "updatedAt": "2026-12-24T00:48:01.276Z",
+    "checkedAt": "2026-12-24T02:46:08.661Z",
+    "updatedAt": "2026-12-24T02:46:08.661Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -15,6 +15,16 @@
           "date": "2026-12-24",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12562",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12519": {
+        "hash": "4a23bf96a7c2aeee93fa1bb041996ff72b8137758a1743bd1ec3d361cfef00fd",
+        "item": {
+          "title": "「市報さいたま新春対談」※大場花菜",
+          "date": "2026-12-24",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12519",
           "category": "メディア"
         }
       },
@@ -95,16 +105,6 @@
           "date": "2026-12-28",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10457",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12585": {
-        "hash": "66f964797d64ee6b67a9fe40c36b300ce73b4e11eb950270b4574d27fb4ec5d8",
-        "item": {
-          "title": "日本テレビ系「発表！今年イチバン聴い...",
-          "date": "2026-12-28",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12585",
           "category": "メディア"
         }
       }
@@ -499,6 +499,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12519:4a23bf96a7c2",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-24T02:46:08.661Z",
+      "title": "「市報さいたま新春対談」※大場花菜",
+      "url": "https://equal-love.jp/schedule/detail/12519",
+      "date": "2026-12-24",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12518:6e7ce6e93ef8",
       "type": "news",
@@ -1690,18 +1702,6 @@
       "occurredAt": "2026-12-01T02:45:11.056Z",
       "title": "Artistspoken「イマフレラ...",
       "url": "https://equal-love.jp/schedule/detail/10749",
-      "date": "2026-12-04",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12472:d518892b9c38",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-01T02:45:11.056Z",
-      "title": "テレビ朝日「ラブ!!Jリーグ」 ※大...",
-      "url": "https://equal-love.jp/schedule/detail/12472",
       "date": "2026-12-04",
       "category": "メディア",
       "memberNames": [],
