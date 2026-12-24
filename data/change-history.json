@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-23T20:46:02.725Z",
-    "updatedAt": "2026-12-23T20:46:02.725Z",
+    "checkedAt": "2026-12-24T00:48:01.276Z",
+    "updatedAt": "2026-12-24T00:48:01.276Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12518": {
+        "hash": "6e7ce6e93ef885bf81f435bab18548709e92b1311c7d38dabb33548f26d28d3b",
+        "item": {
+          "title": "【出演情報】「市報さいたま新春対談」※大場花菜",
+          "date": "2026-12-24",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12518",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12583": {
         "hash": "9159f9a910f533393e3099ef21c2fffc6d292ac88e6fa4ce6cef04792d2cf7ae",
         "item": {
@@ -197,16 +207,6 @@
           "date": "2026-12-19",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12512",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12570": {
-        "hash": "cf194522dc11a4ddd2a9b32870cf66f9f8c32526881db04daecc5c24625d65b7",
-        "item": {
-          "title": "【出演情報】NHK総合「おはよう日本」※＝LOVE",
-          "date": "2026-12-18",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12570",
           "category": "メディア"
         }
       }
@@ -499,6 +499,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12518:6e7ce6e93ef8",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-24T00:48:01.276Z",
+      "title": "【出演情報】「市報さいたま新春対談」※大場花菜",
+      "url": "https://sp.equal-love.jp/news/detail/12518",
+      "date": "2026-12-24",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12585:66f964797d64",
       "type": "schedule",
@@ -1691,18 +1703,6 @@
       "title": "テレビ朝日「ラブ!!Jリーグ」 ※大...",
       "url": "https://equal-love.jp/schedule/detail/12472",
       "date": "2026-12-04",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10454:24dc4679f457",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-01T02:45:11.056Z",
-      "title": "ニッポン放送「＝LOVEのイコラフ」",
-      "url": "https://equal-love.jp/schedule/detail/10454",
-      "date": "2026-12-07",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""

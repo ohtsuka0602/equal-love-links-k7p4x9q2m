@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-23T20:45:22.983Z",
-    "updatedAt": "2026-12-23T20:11:57.970Z"
+    "checkedAt": "2026-12-24T00:48:01.077Z",
+    "updatedAt": "2026-12-24T00:48:01.077Z"
   },
   "news": [
+    {
+      "title": "【出演情報】「市報さいたま新春対談」※大場花菜",
+      "date": "2026-12-24",
+      "url": "https://sp.equal-love.jp/news/detail/12518",
+      "category": "メディア"
+    },
     {
       "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
       "date": "2026-12-24",
@@ -56,12 +62,6 @@
       "title": "【掲載情報】光文社「FLASH」※瀧脇笙古",
       "date": "2026-12-19",
       "url": "https://sp.equal-love.jp/news/detail/12512",
-      "category": "メディア"
-    },
-    {
-      "title": "【出演情報】NHK総合「おはよう日本」※＝LOVE",
-      "date": "2026-12-18",
-      "url": "https://sp.equal-love.jp/news/detail/12570",
       "category": "メディア"
     }
   ]
