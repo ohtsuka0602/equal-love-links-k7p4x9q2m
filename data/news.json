@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-24T20:45:41.505Z",
-    "updatedAt": "2026-12-24T00:48:01.077Z"
+    "checkedAt": "2026-12-25T00:44:34.641Z",
+    "updatedAt": "2026-12-25T00:44:34.641Z"
   },
   "news": [
+    {
+      "title": "【出演情報】テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
+      "date": "2026-12-25",
+      "url": "https://sp.equal-love.jp/news/detail/12600",
+      "category": "メディア"
+    },
     {
       "title": "【出演情報】「市報さいたま新春対談」※大場花菜",
       "date": "2026-12-24",
@@ -56,12 +62,6 @@
       "title": "【出演情報】カンテレ・フジテレビ系「さんまのまんま 43年目突入！大新年会SP」※＝LOVE",
       "date": "2026-12-19",
       "url": "https://sp.equal-love.jp/news/detail/12563",
-      "category": "メディア"
-    },
-    {
-      "title": "【掲載情報】光文社「FLASH」※瀧脇笙古",
-      "date": "2026-12-19",
-      "url": "https://sp.equal-love.jp/news/detail/12512",
       "category": "メディア"
     }
   ]
