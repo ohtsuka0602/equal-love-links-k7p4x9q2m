@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-25T02:46:34.372Z",
+    "checkedAt": "2026-12-25T08:44:41.033Z",
     "updatedAt": "2026-12-25T02:46:34.372Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -15,26 +15,6 @@
           "date": "2026-12-25",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12543",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12571": {
-        "hash": "dbb0cff3f7cefee86656986f0d42d4ac63caf7092c0e1af39163c4de9d59678e",
-        "item": {
-          "title": "NHK総合「おはよう日本」※＝LOV...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12571",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12575": {
-        "hash": "d8e7a06ff7fc6252229f26dcf5a6bb363d4b6104abdf0e88fa424a514c2cfb02",
-        "item": {
-          "title": "テレビ朝日(関東地区のみ)「とってお...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12575",
           "category": "メディア"
         }
       },
@@ -55,6 +35,26 @@
           "date": "2026-12-25",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/10752",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12571": {
+        "hash": "dbb0cff3f7cefee86656986f0d42d4ac63caf7092c0e1af39163c4de9d59678e",
+        "item": {
+          "title": "NHK総合「おはよう日本」※＝LOV...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12571",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12575": {
+        "hash": "d8e7a06ff7fc6252229f26dcf5a6bb363d4b6104abdf0e88fa424a514c2cfb02",
+        "item": {
+          "title": "テレビ朝日(関東地区のみ)「とってお...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12575",
           "category": "メディア"
         }
       },
