@@ -1,9 +1,31 @@
 {
   "meta": {
-    "checkedAt": "2026-12-25T14:46:05.328Z",
-    "updatedAt": "2026-12-24T20:14:57.885Z"
+    "checkedAt": "2026-12-25T20:06:30.914Z",
+    "updatedAt": "2026-12-25T20:06:30.914Z"
   },
   "videos": [
+    {
+      "videoId": "plNfMhhJg6Q",
+      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #10 佐々木舞香×髙松瞳 ＜後篇＞『とくべチュ、して』",
+      "url": "https://www.youtube.com/watch?v=plNfMhhJg6Q",
+      "thumbnail": "https://i.ytimg.com/vi/plNfMhhJg6Q/maxresdefault.jpg",
+      "publishedAt": "2026-12-25T15:01:16Z",
+      "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+      "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+      "sourceName": "=LOVE オフィシャル",
+      "memberNames": []
+    },
+    {
+      "videoId": "ZNY7EOheyis",
+      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #09 髙松瞳×佐々木舞香 ＜前篇＞『恋、はじめました。』",
+      "url": "https://www.youtube.com/watch?v=ZNY7EOheyis",
+      "thumbnail": "https://i.ytimg.com/vi/ZNY7EOheyis/maxresdefault.jpg",
+      "publishedAt": "2026-12-25T15:00:22Z",
+      "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+      "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+      "sourceName": "=LOVE オフィシャル",
+      "memberNames": []
+    },
     {
       "videoId": "oT5iyD1oXRs",
       "title": "＝LOVE（イコールラブ）/ それでは聴いてください #08 瀧脇笙古×音嶋莉沙 ＜後篇＞『恋、はじめました。』",
@@ -36,30 +58,6 @@
       "channelName": "＝LOVE（イコールラブ）公式チャンネル",
       "sourceName": "=LOVE オフィシャル",
       "memberNames": []
-    },
-    {
-      "videoId": "66TRIhLISBY",
-      "title": "＝LOVE（イコールラブ）/ それでは聴いてください #05 野口衣織×齋藤樹愛羅 ＜前篇＞『恋、はじめました。』",
-      "url": "https://www.youtube.com/watch?v=66TRIhLISBY",
-      "thumbnail": "https://i.ytimg.com/vi/66TRIhLISBY/maxresdefault.jpg",
-      "publishedAt": "2026-12-23T15:00:12Z",
-      "channelId": "UCv7VutirxDn3RWIJXI68n_A",
-      "channelName": "＝LOVE（イコールラブ）公式チャンネル",
-      "sourceName": "=LOVE オフィシャル",
-      "memberNames": []
-    },
-    {
-      "videoId": "XuKtlVN8LiU",
-      "title": "銀の盾開封緊急生配信",
-      "url": "https://www.youtube.com/watch?v=XuKtlVN8LiU",
-      "thumbnail": "https://i.ytimg.com/vi/XuKtlVN8LiU/maxresdefault.jpg",
-      "publishedAt": "2026-12-22T15:03:29Z",
-      "channelId": "UCcsyyry5bsjTeqqJ_Yz9TiA",
-      "channelName": "音嶋莉沙の様子がおかしいチャンネル",
-      "sourceName": "音嶋 莉沙",
-      "memberNames": [
-        "音嶋 莉沙"
-      ]
     }
   ]
 }
