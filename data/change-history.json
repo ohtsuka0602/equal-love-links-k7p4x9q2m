@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-25T02:45:47.963Z",
-    "updatedAt": "2026-12-25T00:44:34.778Z",
+    "checkedAt": "2026-12-25T02:46:34.372Z",
+    "updatedAt": "2026-12-25T02:46:34.372Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -15,16 +15,6 @@
           "date": "2026-12-25",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12543",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12559": {
-        "hash": "37d97b0d92096904bf1f4f24247a21261af1d27527871b99077ef16d980c2c8d",
-        "item": {
-          "title": "テレビ朝日系「MUSIC STATI...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12559",
           "category": "メディア"
         }
       },
@@ -45,6 +35,16 @@
           "date": "2026-12-25",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12575",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12601": {
+        "hash": "85c8849e430312ac2d691cdc5556ac188fe3174138997f8830583e770e2a7fc2",
+        "item": {
+          "title": "テレビ朝日系「MUSIC STATI...",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12601",
           "category": "メディア"
         }
       },
@@ -499,6 +499,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12601:85c8849e4303",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-25T02:46:34.372Z",
+      "title": "テレビ朝日系「MUSIC STATI...",
+      "url": "https://equal-love.jp/schedule/detail/12601",
+      "date": "2026-12-25",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12600:248bce9d7250",
       "type": "news",
@@ -1691,18 +1703,6 @@
       "title": "SHOWROOM『＝LOVE 山本杏...",
       "url": "https://equal-love.jp/schedule/detail/10506",
       "date": "2026-12-10",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12510:25df8be08de5",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-01T14:49:10.337Z",
-      "title": "【掲載情報】光文社「FLASH」※瀧脇笙古",
-      "url": "https://sp.equal-love.jp/news/detail/12510",
-      "date": "2026-12-01",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""

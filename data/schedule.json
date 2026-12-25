@@ -1,20 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-24T20:46:18.686Z",
-    "updatedAt": "2026-12-24T19:57:43.236Z"
+    "checkedAt": "2026-12-25T02:46:34.212Z",
+    "updatedAt": "2026-12-25T02:46:34.212Z"
   },
   "schedule": [
     {
       "title": "「PECHE012」※音嶋莉沙、齋藤...",
       "date": "2026-12-25",
       "url": "https://equal-love.jp/schedule/detail/12543",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "テレビ朝日系「MUSIC STATI...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/12559",
       "category": "メディア",
       "time": ""
     },
@@ -29,6 +22,13 @@
       "title": "テレビ朝日(関東地区のみ)「とってお...",
       "date": "2026-12-25",
       "url": "https://equal-love.jp/schedule/detail/12575",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "テレビ朝日系「MUSIC STATI...",
+      "date": "2026-12-25",
+      "url": "https://equal-love.jp/schedule/detail/12601",
       "category": "メディア",
       "time": ""
     },
