@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-25T08:44:41.033Z",
-    "updatedAt": "2026-12-25T02:46:34.372Z",
+    "checkedAt": "2026-12-25T08:46:05.386Z",
+    "updatedAt": "2026-12-25T08:46:05.386Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,26 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12602": {
+        "hash": "b36eccb5e9caf3a930c3a2e1a675b8ca9a5037e91ede9afc3f149c33c85e4fb1",
+        "item": {
+          "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12602",
+          "category": "メディア"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12586": {
+        "hash": "22ed80882cea2f542f62a889b75224e28cecaa8dac127f515283a98049b31bb1",
+        "item": {
+          "title": "【出演情報】読売テレビ・日本テレビ系「上沼×サンドの最幸運グランプリ2027」※野口衣織",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12586",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12600": {
         "hash": "248bce9d72507b1930b2471f46aa374592ac761542e99cade7d6adcb7f325565",
         "item": {
@@ -187,26 +207,6 @@
           "date": "2026-12-20",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12414",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12542": {
-        "hash": "9dcd7101785b3f0e7b1f222c8088cf3b3d776945c97bd802b13c6dada0a9fa44",
-        "item": {
-          "title": "【掲載情報】「PECHE012」※音嶋莉沙、齋藤樹愛羅、諸橋沙夏",
-          "date": "2026-12-20",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12542",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12563": {
-        "hash": "471333bd456d909a8f508b35bbd61341e207004d86aaa52d483fe1d7df77c652",
-        "item": {
-          "title": "【出演情報】カンテレ・フジテレビ系「さんまのまんま 43年目突入！大新年会SP」※＝LOVE",
-          "date": "2026-12-19",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12563",
           "category": "メディア"
         }
       }
@@ -499,6 +499,30 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12602:b36eccb5e9ca",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-25T08:46:05.386Z",
+      "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12602",
+      "date": "2026-12-25",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12586:22ed80882cea",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-25T08:46:05.386Z",
+      "title": "【出演情報】読売テレビ・日本テレビ系「上沼×サンドの最幸運グランプリ2027」※野口衣織",
+      "url": "https://sp.equal-love.jp/news/detail/12586",
+      "date": "2026-12-25",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12601:85c8849e4303",
       "type": "schedule",
@@ -1679,30 +1703,6 @@
       "title": "Artistspoken「イマフレラ...",
       "url": "https://equal-love.jp/schedule/detail/10751",
       "date": "2026-12-18",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12509:ec97b82a1148",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-02T08:48:09.828Z",
-      "title": "生写真セット(21stcw「夏名残サマーチューン」)発売！",
-      "url": "https://sp.equal-love.jp/news/detail/12509",
-      "date": "2026-12-02",
-      "category": "グッズ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10506:c61a0fee7faf",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-01T20:49:13.393Z",
-      "title": "SHOWROOM『＝LOVE 山本杏...",
-      "url": "https://equal-love.jp/schedule/detail/10506",
-      "date": "2026-12-10",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""

@@ -1,9 +1,21 @@
 {
   "meta": {
-    "checkedAt": "2026-12-25T02:45:47.831Z",
-    "updatedAt": "2026-12-25T00:44:34.641Z"
+    "checkedAt": "2026-12-25T08:46:05.255Z",
+    "updatedAt": "2026-12-25T08:46:05.255Z"
   },
   "news": [
+    {
+      "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
+      "date": "2026-12-25",
+      "url": "https://sp.equal-love.jp/news/detail/12602",
+      "category": "メディア"
+    },
+    {
+      "title": "【出演情報】読売テレビ・日本テレビ系「上沼×サンドの最幸運グランプリ2027」※野口衣織",
+      "date": "2026-12-25",
+      "url": "https://sp.equal-love.jp/news/detail/12586",
+      "category": "メディア"
+    },
     {
       "title": "【出演情報】テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
       "date": "2026-12-25",
@@ -50,18 +62,6 @@
       "title": "【出演情報】TBS系「坂上&指原のつぶれない店」※大谷映美里",
       "date": "2026-12-20",
       "url": "https://sp.equal-love.jp/news/detail/12414",
-      "category": "メディア"
-    },
-    {
-      "title": "【掲載情報】「PECHE012」※音嶋莉沙、齋藤樹愛羅、諸橋沙夏",
-      "date": "2026-12-20",
-      "url": "https://sp.equal-love.jp/news/detail/12542",
-      "category": "メディア"
-    },
-    {
-      "title": "【出演情報】カンテレ・フジテレビ系「さんまのまんま 43年目突入！大新年会SP」※＝LOVE",
-      "date": "2026-12-19",
-      "url": "https://sp.equal-love.jp/news/detail/12563",
       "category": "メディア"
     }
   ]
