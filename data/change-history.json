@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-25T14:44:26.563Z",
-    "updatedAt": "2026-12-25T14:44:26.563Z",
+    "checkedAt": "2026-12-25T14:46:11.445Z",
+    "updatedAt": "2026-12-25T14:46:11.445Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12606": {
+        "hash": "a1a209916662e91a9fb6696702caee982fd584b1202193963021821f45edc8b7",
+        "item": {
+          "title": "【出演情報】読売テレビ「元日午後２時２０分からは上沼×サンドの最幸運GP」※野口衣織",
+          "date": "2026-12-25",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12606",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12602": {
         "hash": "b36eccb5e9caf3a930c3a2e1a675b8ca9a5037e91ede9afc3f149c33c85e4fb1",
         "item": {
@@ -197,16 +207,6 @@
           "date": "2026-12-21",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12577",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12414": {
-        "hash": "b639359145688e46ba42edf1859a3c1a8602960f8465d3a32b6adac4d4b755e8",
-        "item": {
-          "title": "【出演情報】TBS系「坂上&指原のつぶれない店」※大谷映美里",
-          "date": "2026-12-20",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12414",
           "category": "メディア"
         }
       }
@@ -499,6 +499,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12606:a1a209916662",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-25T14:46:11.445Z",
+      "title": "【出演情報】読売テレビ「元日午後２時２０分からは上沼×サンドの最幸運GP」※野口衣織",
+      "url": "https://sp.equal-love.jp/news/detail/12606",
+      "date": "2026-12-25",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12607:b68b13007767",
       "type": "schedule",
@@ -1692,18 +1704,6 @@
       "url": "https://equal-love.jp/schedule/detail/12496",
       "date": "2026-12-05",
       "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12514:cf7d7b944717",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-03T08:46:46.279Z",
-      "title": "『生誕祭イベント~supported by IKONOIJOY Puzzle~』（1月）FC限定チケット受付開始のお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12514",
-      "date": "2026-12-03",
-      "category": "ライブ/イベント",
       "memberNames": [],
       "sourceName": ""
     }
