@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-25T09:30:35.654Z",
-    "updatedAt": "2026-12-25T08:46:05.386Z",
+    "checkedAt": "2026-12-25T14:44:26.563Z",
+    "updatedAt": "2026-12-25T14:44:26.563Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -98,13 +98,13 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12545": {
-        "hash": "4ba27190e1185d61cba0a1994c5dbf3b16d8f915d763bfadb061dc842e6a871e",
+      "https://equal-love.jp/schedule/detail/12607": {
+        "hash": "b68b130077676125443fb2fe35572398361cc6129f6c12ee4589e24b03b7ea04",
         "item": {
-          "title": "YouTube「マヂラブ・野口衣織の...",
-          "date": "2026-12-29",
+          "title": "読売テレビ「元日午後２時２０分からは...",
+          "date": "2026-12-28",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12545",
+          "url": "https://equal-love.jp/schedule/detail/12607",
           "category": "メディア"
         }
       }
@@ -499,6 +499,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12607:b68b13007767",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-25T14:44:26.563Z",
+      "title": "読売テレビ「元日午後２時２０分からは...",
+      "url": "https://equal-love.jp/schedule/detail/12607",
+      "date": "2026-12-28",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12602:b36eccb5e9ca",
       "type": "news",
@@ -1692,18 +1704,6 @@
       "url": "https://sp.equal-love.jp/news/detail/12514",
       "date": "2026-12-03",
       "category": "ライブ/イベント",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10751:b7159fc9aa1f",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-02T20:44:49.500Z",
-      "title": "Artistspoken「イマフレラ...",
-      "url": "https://equal-love.jp/schedule/detail/10751",
-      "date": "2026-12-18",
-      "category": "メディア",
       "memberNames": [],
       "sourceName": ""
     }
