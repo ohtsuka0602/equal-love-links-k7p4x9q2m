@@ -1,44 +1,9 @@
 {
   "meta": {
-    "checkedAt": "2026-12-25T14:44:26.419Z",
-    "updatedAt": "2026-12-25T14:44:26.419Z"
+    "checkedAt": "2026-12-25T19:47:25.553Z",
+    "updatedAt": "2026-12-25T19:47:25.553Z"
   },
   "schedule": [
-    {
-      "title": "「PECHE012」※音嶋莉沙、齋藤...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/12543",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "テレビ朝日系「MUSIC STATI...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/12601",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "Artistspoken「イマフレラ...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/10752",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "NHK総合「おはよう日本」※＝LOV...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/12571",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "テレビ朝日(関東地区のみ)「とってお...",
-      "date": "2026-12-25",
-      "url": "https://equal-love.jp/schedule/detail/12575",
-      "category": "メディア",
-      "time": ""
-    },
     {
       "title": "TELASAオリジナル「アイ=ラブ！...",
       "date": "2026-12-26",
@@ -71,6 +36,41 @@
       "title": "読売テレビ「元日午後２時２０分からは...",
       "date": "2026-12-28",
       "url": "https://equal-love.jp/schedule/detail/12607",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "YouTube「マヂラブ・野口衣織の...",
+      "date": "2026-12-29",
+      "url": "https://equal-love.jp/schedule/detail/12545",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "NHK総合「Venue101」再放送...",
+      "date": "2026-12-29",
+      "url": "https://equal-love.jp/schedule/detail/12603",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "読売テレビ「元日午後２時２０分からは...",
+      "date": "2026-12-29",
+      "url": "https://equal-love.jp/schedule/detail/12608",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "読売テレビ「元日午後２時２０分からは...",
+      "date": "2026-12-30",
+      "url": "https://equal-love.jp/schedule/detail/12609",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "TBS系「第68回 輝く！日本レコー...",
+      "date": "2026-12-30",
+      "url": "https://equal-love.jp/schedule/detail/12540",
       "category": "メディア",
       "time": ""
     }

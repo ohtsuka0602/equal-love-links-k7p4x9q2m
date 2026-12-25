@@ -1,63 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-25T14:46:11.445Z",
-    "updatedAt": "2026-12-25T14:46:11.445Z",
+    "checkedAt": "2026-12-25T19:47:25.685Z",
+    "updatedAt": "2026-12-25T19:47:25.685Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12543": {
-        "hash": "39ecd44891a86045869ff36cf34a653b04e9559883b5baa0cd02fd88c972d91c",
-        "item": {
-          "title": "「PECHE012」※音嶋莉沙、齋藤...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12543",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12601": {
-        "hash": "85c8849e430312ac2d691cdc5556ac188fe3174138997f8830583e770e2a7fc2",
-        "item": {
-          "title": "テレビ朝日系「MUSIC STATI...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12601",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/10752": {
-        "hash": "556bd53a82926db3f20656ca1d16d215869f4e29807a41732c44eb14b851d021",
-        "item": {
-          "title": "Artistspoken「イマフレラ...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10752",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12571": {
-        "hash": "dbb0cff3f7cefee86656986f0d42d4ac63caf7092c0e1af39163c4de9d59678e",
-        "item": {
-          "title": "NHK総合「おはよう日本」※＝LOV...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12571",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12575": {
-        "hash": "d8e7a06ff7fc6252229f26dcf5a6bb363d4b6104abdf0e88fa424a514c2cfb02",
-        "item": {
-          "title": "テレビ朝日(関東地区のみ)「とってお...",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12575",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12556": {
         "hash": "7e4db415ebae72ad7a5066abdef6f81b7ebacd396da8ee7e0f1e07a67baed9d5",
         "item": {
@@ -105,6 +55,56 @@
           "date": "2026-12-28",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12607",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12545": {
+        "hash": "4ba27190e1185d61cba0a1994c5dbf3b16d8f915d763bfadb061dc842e6a871e",
+        "item": {
+          "title": "YouTube「マヂラブ・野口衣織の...",
+          "date": "2026-12-29",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12545",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12603": {
+        "hash": "8ac5310222541e3f80c98ed6358b8681d584e0595c2b705394a391f700827762",
+        "item": {
+          "title": "NHK総合「Venue101」再放送...",
+          "date": "2026-12-29",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12603",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12608": {
+        "hash": "bd0bc2daf630871bd884b0261964d8301c4c23c1d66e3513d621ac968a77e753",
+        "item": {
+          "title": "読売テレビ「元日午後２時２０分からは...",
+          "date": "2026-12-29",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12608",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12609": {
+        "hash": "6824196dcf97ec7278450d21ddb2c94186ca9ada22d871c4bb000045e43d8a0f",
+        "item": {
+          "title": "読売テレビ「元日午後２時２０分からは...",
+          "date": "2026-12-30",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12609",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12540": {
+        "hash": "a73ba9f323c64f57d3d3f957c14dbcc18d75208767ef831610bec27d9eeb5574",
+        "item": {
+          "title": "TBS系「第68回 輝く！日本レコー...",
+          "date": "2026-12-30",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12540",
           "category": "メディア"
         }
       }
@@ -499,6 +499,54 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12603:8ac531022254",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-25T19:47:25.685Z",
+      "title": "NHK総合「Venue101」再放送...",
+      "url": "https://equal-love.jp/schedule/detail/12603",
+      "date": "2026-12-29",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12608:bd0bc2daf630",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-25T19:47:25.685Z",
+      "title": "読売テレビ「元日午後２時２０分からは...",
+      "url": "https://equal-love.jp/schedule/detail/12608",
+      "date": "2026-12-29",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12609:6824196dcf97",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-25T19:47:25.685Z",
+      "title": "読売テレビ「元日午後２時２０分からは...",
+      "url": "https://equal-love.jp/schedule/detail/12609",
+      "date": "2026-12-30",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12540:a73ba9f323c6",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-25T19:47:25.685Z",
+      "title": "TBS系「第68回 輝く！日本レコー...",
+      "url": "https://equal-love.jp/schedule/detail/12540",
+      "date": "2026-12-30",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12606:a1a209916662",
       "type": "news",
@@ -1655,54 +1703,6 @@
       "title": "NHK総合「Venue101」※＝L...",
       "url": "https://equal-love.jp/schedule/detail/12523",
       "date": "2026-12-12",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12521:b725c803efe8",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-05T14:43:47.055Z",
-      "title": "日本テレビ系「1億人の大質問!?笑っ...",
-      "url": "https://equal-love.jp/schedule/detail/12521",
-      "date": "2026-12-12",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12515:959eb85cc9c0",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-05T08:46:05.924Z",
-      "title": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」FC先行チケット受付開始のお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12515",
-      "date": "2026-12-05",
-      "category": "ライブ/イベント",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12398:b31ef7251a49",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-04T20:45:29.343Z",
-      "title": "AT-X「マヂラブ・野口衣織のマヂで...",
-      "url": "https://equal-love.jp/schedule/detail/12398",
-      "date": "2026-12-19",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12496:3f91e3ac5517",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-04T14:45:27.914Z",
-      "title": "TBS系「夜明けのラヴィット！」※齋...",
-      "url": "https://equal-love.jp/schedule/detail/12496",
-      "date": "2026-12-05",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
