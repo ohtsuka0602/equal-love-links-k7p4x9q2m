@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-26T09:03:26.178Z",
-    "updatedAt": "2026-12-25T20:06:37.035Z",
+    "checkedAt": "2026-12-26T14:45:27.645Z",
+    "updatedAt": "2026-12-26T14:45:27.645Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12592": {
+        "hash": "a218c206f4a7bdad76edf51b54bebd8f184bd43ef9a2bc5dc72b009cc7832614",
+        "item": {
+          "title": "【出演情報】日本テレビ「嗚呼!!みんなの動物園」※大谷映美里、髙松瞳",
+          "date": "2026-12-26",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12592",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12606": {
         "hash": "a1a209916662e91a9fb6696702caee982fd584b1202193963021821f45edc8b7",
         "item": {
@@ -199,19 +209,23 @@
           "url": "https://sp.equal-love.jp/news/detail/12544",
           "category": "メディア"
         }
-      },
-      "https://sp.equal-love.jp/news/detail/12577": {
-        "hash": "ece473e352b2a0bcf5389eb6415b35c78eb032083a0bdf2eae1a214a308fbbd9",
-        "item": {
-          "title": "【出演情報】TBS系「CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027」※＝LOVE",
-          "date": "2026-12-21",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12577",
-          "category": "メディア"
-        }
       }
     },
     "youtube": {
+      "owmcci6KuGU": {
+        "hash": "7e85146a005d6dd9368c609448ed9f29c38b8be52ed8ea1617046dea92dad968",
+        "item": {
+          "videoId": "owmcci6KuGU",
+          "title": "＝LOVE（イコールラブ）/『とくべチュ、して ～X'mas ver.～』『ラブソングに襲われる ～X'mas ver.～』2026.12.14 TBS系 CDTVライブ！ライブ！【期間限定公開】",
+          "url": "https://www.youtube.com/watch?v=owmcci6KuGU",
+          "thumbnail": "https://i.ytimg.com/vi/owmcci6KuGU/maxresdefault.jpg",
+          "publishedAt": "2026-12-26T11:00:33Z",
+          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
+          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
+          "sourceName": "=LOVE オフィシャル",
+          "memberNames": []
+        }
+      },
       "plNfMhhJg6Q": {
         "hash": "bd6af7e05441bb4e87dd5c536d6d82ff5c00595f7d3ba650857f39962ff39039",
         "item": {
@@ -262,20 +276,6 @@
           "url": "https://www.youtube.com/watch?v=BDkp-PTfBUw",
           "thumbnail": "https://i.ytimg.com/vi/BDkp-PTfBUw/maxresdefault.jpg",
           "publishedAt": "2026-12-24T15:00:22Z",
-          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
-          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
-          "sourceName": "=LOVE オフィシャル",
-          "memberNames": []
-        }
-      },
-      "VOgnz5VXBJI": {
-        "hash": "f3709b6f4db823a053298286d440d9d46400f68eb14ce5a9fc8591bbc93a86aa",
-        "item": {
-          "videoId": "VOgnz5VXBJI",
-          "title": "＝LOVE（イコールラブ）/ それでは聴いてください #06 齋藤樹愛羅×野口衣織 ＜後篇＞『とくべチュ、して』",
-          "url": "https://www.youtube.com/watch?v=VOgnz5VXBJI",
-          "thumbnail": "https://i.ytimg.com/vi/VOgnz5VXBJI/maxresdefault.jpg",
-          "publishedAt": "2026-12-23T15:01:12Z",
           "channelId": "UCv7VutirxDn3RWIJXI68n_A",
           "channelName": "＝LOVE（イコールラブ）公式チャンネル",
           "sourceName": "=LOVE オフィシャル",
@@ -497,6 +497,30 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12592:a218c206f4a7",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-26T14:45:27.645Z",
+      "title": "【出演情報】日本テレビ「嗚呼!!みんなの動物園」※大谷映美里、髙松瞳",
+      "url": "https://sp.equal-love.jp/news/detail/12592",
+      "date": "2026-12-26",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "youtube:added:owmcci6KuGU:7e85146a005d",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-26T14:45:27.645Z",
+      "title": "＝LOVE（イコールラブ）/『とくべチュ、して ～X'mas ver.～』『ラブソングに襲われる ～X'mas ver.～』2026.12.14 TBS系 CDTVライブ！ライブ！【期間限定公開】",
+      "url": "https://www.youtube.com/watch?v=owmcci6KuGU",
+      "date": "2026-12-26T11:00:33Z",
+      "category": "",
+      "memberNames": [],
+      "sourceName": "=LOVE オフィシャル"
+    },
     {
       "id": "youtube:added:plNfMhhJg6Q:bd6af7e05441",
       "type": "youtube",
@@ -1677,30 +1701,6 @@
       "title": "FM NACK5『＝LOVE大場花菜...",
       "url": "https://equal-love.jp/schedule/detail/12310",
       "date": "2026-12-06",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12469:a2b229786b31",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-06T02:45:48.511Z",
-      "title": "TELASAオリジナル「アイ=ラブ！...",
-      "url": "https://equal-love.jp/schedule/detail/12469",
-      "date": "2026-12-12",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12522:d6b1b04da2f9",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-05T14:45:21.508Z",
-      "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
-      "url": "https://sp.equal-love.jp/news/detail/12522",
-      "date": "2026-12-05",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
