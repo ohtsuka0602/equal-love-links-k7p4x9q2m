@@ -1,23 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-26T14:46:09.359Z",
-    "updatedAt": "2026-12-26T14:45:27.645Z",
+    "checkedAt": "2026-12-26T18:49:53.030Z",
+    "updatedAt": "2026-12-26T18:49:53.030Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12556": {
-        "hash": "7e4db415ebae72ad7a5066abdef6f81b7ebacd396da8ee7e0f1e07a67baed9d5",
-        "item": {
-          "title": "TELASAオリジナル「アイ=ラブ！...",
-          "date": "2026-12-26",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12556",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12415": {
         "hash": "4fe8a3ef027574a86501ba73b221c9bb70573a4e3bae1d95ee1a28d9cc0820fd",
         "item": {
@@ -105,6 +95,16 @@
           "date": "2026-12-30",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12540",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12573": {
+        "hash": "0a9551dba40c08565ae40e9b1a4df9fb02bcd09f9268fd23d50f19a8d0643f76",
+        "item": {
+          "title": "NHK「第77回NHK紅白歌合戦」※...",
+          "date": "2026-12-31",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12573",
           "category": "メディア"
         }
       }
@@ -497,6 +497,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12573:0a9551dba40c",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-26T18:49:53.030Z",
+      "title": "NHK「第77回NHK紅白歌合戦」※...",
+      "url": "https://equal-love.jp/schedule/detail/12573",
+      "date": "2026-12-31",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12592:a218c206f4a7",
       "type": "news",
@@ -1688,18 +1700,6 @@
       "occurredAt": "2026-12-06T02:45:48.511Z",
       "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
       "url": "https://equal-love.jp/schedule/detail/11192",
-      "date": "2026-12-06",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12310:aa02ad72b822",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-06T02:45:48.511Z",
-      "title": "FM NACK5『＝LOVE大場花菜...",
-      "url": "https://equal-love.jp/schedule/detail/12310",
       "date": "2026-12-06",
       "category": "メディア",
       "memberNames": [],

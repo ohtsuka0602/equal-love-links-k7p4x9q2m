@@ -1,16 +1,9 @@
 {
   "meta": {
-    "checkedAt": "2026-12-26T14:46:09.195Z",
-    "updatedAt": "2026-12-25T19:47:25.553Z"
+    "checkedAt": "2026-12-26T18:49:52.825Z",
+    "updatedAt": "2026-12-26T18:49:52.825Z"
   },
   "schedule": [
-    {
-      "title": "TELASAオリジナル「アイ=ラブ！...",
-      "date": "2026-12-26",
-      "url": "https://equal-love.jp/schedule/detail/12556",
-      "category": "メディア",
-      "time": ""
-    },
     {
       "title": "TBS系「坂上&指原のつぶれない店」...",
       "date": "2026-12-27",
@@ -71,6 +64,13 @@
       "title": "TBS系「第68回 輝く！日本レコー...",
       "date": "2026-12-30",
       "url": "https://equal-love.jp/schedule/detail/12540",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "NHK「第77回NHK紅白歌合戦」※...",
+      "date": "2026-12-31",
+      "url": "https://equal-love.jp/schedule/detail/12573",
       "category": "メディア",
       "time": ""
     }
