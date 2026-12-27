@@ -1,43 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-27T14:46:18.646Z",
-    "updatedAt": "2026-12-27T08:45:26.365Z",
+    "checkedAt": "2026-12-27T18:51:15.232Z",
+    "updatedAt": "2026-12-27T18:51:15.232Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/11195": {
-        "hash": "2e2cc23c5c501a8aacfdace8f47a061cafae63c94deb6c819475d43d7371bb6a",
-        "item": {
-          "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
-          "date": "2026-12-27",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/11195",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12415": {
-        "hash": "4fe8a3ef027574a86501ba73b221c9bb70573a4e3bae1d95ee1a28d9cc0820fd",
-        "item": {
-          "title": "TBS系「坂上&指原のつぶれない店」...",
-          "date": "2026-12-27",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12415",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12313": {
-        "hash": "07ffe04844b27b430fdde4b2aa177c1fc8dce24764f2d112dec96f70a71c1fd0",
-        "item": {
-          "title": "FM NACK5『＝LOVE大場花菜...",
-          "date": "2026-12-27",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12313",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/10457": {
         "hash": "7224d37850547b7e363368c6aeaeeda786bd8435de7eb8df264e960a76a3d7a0",
         "item": {
@@ -105,6 +75,36 @@
           "date": "2026-12-30",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12540",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12609": {
+        "hash": "6824196dcf97ec7278450d21ddb2c94186ca9ada22d871c4bb000045e43d8a0f",
+        "item": {
+          "title": "読売テレビ「元日午後２時２０分からは...",
+          "date": "2026-12-30",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12609",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12612": {
+        "hash": "bf42a350df45c281b31d0d763e031521fda22a011fcc7a61a1d240a3a2007d9f",
+        "item": {
+          "title": "NHK-FM「ミュージックライン 紅...",
+          "date": "2026-12-30",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12612",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12578": {
+        "hash": "c6ac71ca812d57c2d14f3c22d59333835246677cca42aaf0120833144e3f6fc5",
+        "item": {
+          "title": "TBS系「CDTVライブ！ライブ！年...",
+          "date": "2026-12-31",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12578",
           "category": "メディア"
         }
       }
@@ -499,6 +499,30 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12612:bf42a350df45",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-27T18:51:15.232Z",
+      "title": "NHK-FM「ミュージックライン 紅...",
+      "url": "https://equal-love.jp/schedule/detail/12612",
+      "date": "2026-12-30",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12578:c6ac71ca812d",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-27T18:51:15.232Z",
+      "title": "TBS系「CDTVライブ！ライブ！年...",
+      "url": "https://equal-love.jp/schedule/detail/12578",
+      "date": "2026-12-31",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12611:4e66b6789f7c",
       "type": "news",
@@ -1681,30 +1705,6 @@
       "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
       "url": "https://sp.equal-love.jp/news/detail/12528",
       "date": "2026-12-11",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12530:6d5d58761f86",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-09T14:45:34.256Z",
-      "title": "【出演情報】テレビ朝日系「くりぃむクイズ ミラクル9」※音嶋莉沙、瀧脇笙古",
-      "url": "https://sp.equal-love.jp/news/detail/12530",
-      "date": "2026-12-09",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12524:1f481dec6abd",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-08T02:45:33.140Z",
-      "title": "【出演情報】TVアニメ「雑用付与術師が自分の最強に気付くまで」ラウラ役で野口衣織の出演決定！",
-      "url": "https://sp.equal-love.jp/news/detail/12524",
-      "date": "2026-12-08",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""

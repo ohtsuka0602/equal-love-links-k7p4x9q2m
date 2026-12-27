@@ -1,30 +1,9 @@
 {
   "meta": {
-    "checkedAt": "2026-12-27T14:46:18.515Z",
-    "updatedAt": "2026-12-27T08:46:08.985Z"
+    "checkedAt": "2026-12-27T18:51:15.075Z",
+    "updatedAt": "2026-12-27T18:51:15.075Z"
   },
   "schedule": [
-    {
-      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
-      "date": "2026-12-27",
-      "url": "https://equal-love.jp/schedule/detail/11195",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "TBS系「坂上&指原のつぶれない店」...",
-      "date": "2026-12-27",
-      "url": "https://equal-love.jp/schedule/detail/12415",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "FM NACK5『＝LOVE大場花菜...",
-      "date": "2026-12-27",
-      "url": "https://equal-love.jp/schedule/detail/12313",
-      "category": "メディア",
-      "time": ""
-    },
     {
       "title": "ニッポン放送「＝LOVEのイコラフ」",
       "date": "2026-12-28",
@@ -71,6 +50,27 @@
       "title": "TBS系「第68回 輝く！日本レコー...",
       "date": "2026-12-30",
       "url": "https://equal-love.jp/schedule/detail/12540",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "読売テレビ「元日午後２時２０分からは...",
+      "date": "2026-12-30",
+      "url": "https://equal-love.jp/schedule/detail/12609",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "NHK-FM「ミュージックライン 紅...",
+      "date": "2026-12-30",
+      "url": "https://equal-love.jp/schedule/detail/12612",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "TBS系「CDTVライブ！ライブ！年...",
+      "date": "2026-12-31",
+      "url": "https://equal-love.jp/schedule/detail/12578",
       "category": "メディア",
       "time": ""
     }
