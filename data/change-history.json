@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-27T02:46:18.489Z",
-    "updatedAt": "2026-12-27T02:46:18.489Z",
+    "checkedAt": "2026-12-27T08:45:26.365Z",
+    "updatedAt": "2026-12-27T08:45:26.365Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12611": {
+        "hash": "4e66b6789f7c225bceffa1206f8dd9bc02ac3c8a66361e4ac12955f97ec6c452",
+        "item": {
+          "title": "【出演情報】NHK-FM「ミュージックライン 紅白スペシャル」 ※＝LOVE",
+          "date": "2026-12-27",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12611",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12592": {
         "hash": "a218c206f4a7bdad76edf51b54bebd8f184bd43ef9a2bc5dc72b009cc7832614",
         "item": {
@@ -199,19 +209,25 @@
           "url": "https://sp.equal-love.jp/news/detail/12581",
           "category": "メディア"
         }
-      },
-      "https://sp.equal-love.jp/news/detail/12544": {
-        "hash": "4abb57ae5f77a0a3d0b09efca6df2b30905027ce772d4cf621790926e77347ad",
-        "item": {
-          "title": "【出演情報】YouTube「マヂラブ・野口衣織のマヂでラブになるTV」#5※野口衣織",
-          "date": "2026-12-22",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12544",
-          "category": "メディア"
-        }
       }
     },
     "youtube": {
+      "IbhYU5Ib5yw": {
+        "hash": "1740caea0aca6e58f3ccfebd0fa7fd2ba638fde94e4784d3e9e7e10a760712a3",
+        "item": {
+          "videoId": "IbhYU5Ib5yw",
+          "title": "忘年会2026",
+          "url": "https://www.youtube.com/watch?v=IbhYU5Ib5yw",
+          "thumbnail": "https://i.ytimg.com/vi/IbhYU5Ib5yw/maxresdefault.jpg",
+          "publishedAt": "2026-12-27T08:00:03Z",
+          "channelId": "UCGxaJ2y2Le9jST3Me2aMPrw",
+          "channelName": "みりにゃと申します。",
+          "sourceName": "大谷 映美里",
+          "memberNames": [
+            "大谷 映美里"
+          ]
+        }
+      },
       "owmcci6KuGU": {
         "hash": "7e85146a005d6dd9368c609448ed9f29c38b8be52ed8ea1617046dea92dad968",
         "item": {
@@ -262,20 +278,6 @@
           "url": "https://www.youtube.com/watch?v=oT5iyD1oXRs",
           "thumbnail": "https://i.ytimg.com/vi/oT5iyD1oXRs/maxresdefault.jpg",
           "publishedAt": "2026-12-24T15:01:16Z",
-          "channelId": "UCv7VutirxDn3RWIJXI68n_A",
-          "channelName": "＝LOVE（イコールラブ）公式チャンネル",
-          "sourceName": "=LOVE オフィシャル",
-          "memberNames": []
-        }
-      },
-      "BDkp-PTfBUw": {
-        "hash": "5ad47a2f2ae88ede474451712ad193e55dfbccc0a559712a874d170bda3e6aea",
-        "item": {
-          "videoId": "BDkp-PTfBUw",
-          "title": "＝LOVE（イコールラブ）/ それでは聴いてください #07 音嶋莉沙×瀧脇笙古 ＜前篇＞『とくべチュ、して』",
-          "url": "https://www.youtube.com/watch?v=BDkp-PTfBUw",
-          "thumbnail": "https://i.ytimg.com/vi/BDkp-PTfBUw/maxresdefault.jpg",
-          "publishedAt": "2026-12-24T15:00:22Z",
           "channelId": "UCv7VutirxDn3RWIJXI68n_A",
           "channelName": "＝LOVE（イコールラブ）公式チャンネル",
           "sourceName": "=LOVE オフィシャル",
@@ -497,6 +499,32 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12611:4e66b6789f7c",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-27T08:45:26.365Z",
+      "title": "【出演情報】NHK-FM「ミュージックライン 紅白スペシャル」 ※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12611",
+      "date": "2026-12-27",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "youtube:added:IbhYU5Ib5yw:1740caea0aca",
+      "type": "youtube",
+      "action": "added",
+      "occurredAt": "2026-12-27T08:45:26.365Z",
+      "title": "忘年会2026",
+      "url": "https://www.youtube.com/watch?v=IbhYU5Ib5yw",
+      "date": "2026-12-27T08:00:03Z",
+      "category": "",
+      "memberNames": [
+        "大谷 映美里"
+      ],
+      "sourceName": "大谷 映美里"
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12313:07ffe04844b2",
       "type": "schedule",
@@ -1678,30 +1706,6 @@
       "url": "https://sp.equal-love.jp/news/detail/12524",
       "date": "2026-12-08",
       "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/11689:c69e362dcc18",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-08T02:43:57.270Z",
-      "title": "フジテレビ・FODプレミアム「キミは...",
-      "url": "https://equal-love.jp/schedule/detail/11689",
-      "date": "2026-12-08",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12517:09eaeb1f927d",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-07T12:05:52.490Z",
-      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」特殊席＆注釈付き一般席＆ステージ見切れ席＆ステージバック席販売決定・FC販売受付開始のお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12517",
-      "date": "2026-12-07",
-      "category": "ライブ/イベント",
       "memberNames": [],
       "sourceName": ""
     }
