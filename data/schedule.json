@@ -1,13 +1,27 @@
 {
   "meta": {
-    "checkedAt": "2026-12-26T20:46:33.663Z",
-    "updatedAt": "2026-12-26T18:49:52.825Z"
+    "checkedAt": "2026-12-27T02:46:18.335Z",
+    "updatedAt": "2026-12-27T02:46:18.335Z"
   },
   "schedule": [
+    {
+      "title": "FM NACK5『＝LOVE大場花菜...",
+      "date": "2026-12-27",
+      "url": "https://equal-love.jp/schedule/detail/12313",
+      "category": "メディア",
+      "time": ""
+    },
     {
       "title": "TBS系「坂上&指原のつぶれない店」...",
       "date": "2026-12-27",
       "url": "https://equal-love.jp/schedule/detail/12415",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
+      "date": "2026-12-27",
+      "url": "https://equal-love.jp/schedule/detail/11195",
       "category": "メディア",
       "time": ""
     },
@@ -54,23 +68,9 @@
       "time": ""
     },
     {
-      "title": "読売テレビ「元日午後２時２０分からは...",
-      "date": "2026-12-30",
-      "url": "https://equal-love.jp/schedule/detail/12609",
-      "category": "メディア",
-      "time": ""
-    },
-    {
       "title": "TBS系「第68回 輝く！日本レコー...",
       "date": "2026-12-30",
       "url": "https://equal-love.jp/schedule/detail/12540",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "NHK「第77回NHK紅白歌合戦」※...",
-      "date": "2026-12-31",
-      "url": "https://equal-love.jp/schedule/detail/12573",
       "category": "メディア",
       "time": ""
     }

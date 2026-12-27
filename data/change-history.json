@@ -1,13 +1,23 @@
 {
   "meta": {
-    "checkedAt": "2026-12-27T02:45:39.976Z",
-    "updatedAt": "2026-12-26T18:49:53.030Z",
+    "checkedAt": "2026-12-27T02:46:18.489Z",
+    "updatedAt": "2026-12-27T02:46:18.489Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
+      "https://equal-love.jp/schedule/detail/12313": {
+        "hash": "07ffe04844b27b430fdde4b2aa177c1fc8dce24764f2d112dec96f70a71c1fd0",
+        "item": {
+          "title": "FM NACK5『＝LOVE大場花菜...",
+          "date": "2026-12-27",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12313",
+          "category": "メディア"
+        }
+      },
       "https://equal-love.jp/schedule/detail/12415": {
         "hash": "4fe8a3ef027574a86501ba73b221c9bb70573a4e3bae1d95ee1a28d9cc0820fd",
         "item": {
@@ -15,6 +25,16 @@
           "date": "2026-12-27",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12415",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/11195": {
+        "hash": "2e2cc23c5c501a8aacfdace8f47a061cafae63c94deb6c819475d43d7371bb6a",
+        "item": {
+          "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
+          "date": "2026-12-27",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/11195",
           "category": "メディア"
         }
       },
@@ -78,16 +98,6 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12609": {
-        "hash": "6824196dcf97ec7278450d21ddb2c94186ca9ada22d871c4bb000045e43d8a0f",
-        "item": {
-          "title": "読売テレビ「元日午後２時２０分からは...",
-          "date": "2026-12-30",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12609",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12540": {
         "hash": "a73ba9f323c64f57d3d3f957c14dbcc18d75208767ef831610bec27d9eeb5574",
         "item": {
@@ -95,16 +105,6 @@
           "date": "2026-12-30",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12540",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12573": {
-        "hash": "0a9551dba40c08565ae40e9b1a4df9fb02bcd09f9268fd23d50f19a8d0643f76",
-        "item": {
-          "title": "NHK「第77回NHK紅白歌合戦」※...",
-          "date": "2026-12-31",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12573",
           "category": "メディア"
         }
       }
@@ -497,6 +497,30 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12313:07ffe04844b2",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-27T02:46:18.489Z",
+      "title": "FM NACK5『＝LOVE大場花菜...",
+      "url": "https://equal-love.jp/schedule/detail/12313",
+      "date": "2026-12-27",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/11195:2e2cc23c5c50",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-27T02:46:18.489Z",
+      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
+      "url": "https://equal-love.jp/schedule/detail/11195",
+      "date": "2026-12-27",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12573:0a9551dba40c",
       "type": "schedule",
@@ -1678,30 +1702,6 @@
       "url": "https://sp.equal-love.jp/news/detail/12517",
       "date": "2026-12-07",
       "category": "ライブ/イベント",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12516:9a5ca0408fae",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-07T08:45:30.731Z",
-      "title": "テレビ朝日系「MUSIC STATION SUPER LIVE 2026」番組観覧ご招待のお知らせ",
-      "url": "https://sp.equal-love.jp/news/detail/12516",
-      "date": "2026-12-07",
-      "category": "ライブ/イベント",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/11192:8847ce318d6d",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-06T02:45:48.511Z",
-      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
-      "url": "https://equal-love.jp/schedule/detail/11192",
-      "date": "2026-12-06",
-      "category": "メディア",
       "memberNames": [],
       "sourceName": ""
     }
