@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-27T08:45:26.365Z",
+    "checkedAt": "2026-12-27T08:46:09.157Z",
     "updatedAt": "2026-12-27T08:45:26.365Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -8,13 +8,13 @@
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12313": {
-        "hash": "07ffe04844b27b430fdde4b2aa177c1fc8dce24764f2d112dec96f70a71c1fd0",
+      "https://equal-love.jp/schedule/detail/11195": {
+        "hash": "2e2cc23c5c501a8aacfdace8f47a061cafae63c94deb6c819475d43d7371bb6a",
         "item": {
-          "title": "FM NACK5『＝LOVE大場花菜...",
+          "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
           "date": "2026-12-27",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12313",
+          "url": "https://equal-love.jp/schedule/detail/11195",
           "category": "メディア"
         }
       },
@@ -28,13 +28,13 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/11195": {
-        "hash": "2e2cc23c5c501a8aacfdace8f47a061cafae63c94deb6c819475d43d7371bb6a",
+      "https://equal-love.jp/schedule/detail/12313": {
+        "hash": "07ffe04844b27b430fdde4b2aa177c1fc8dce24764f2d112dec96f70a71c1fd0",
         "item": {
-          "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
+          "title": "FM NACK5『＝LOVE大場花菜...",
           "date": "2026-12-27",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/11195",
+          "url": "https://equal-love.jp/schedule/detail/12313",
           "category": "メディア"
         }
       },
@@ -68,16 +68,6 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12545": {
-        "hash": "4ba27190e1185d61cba0a1994c5dbf3b16d8f915d763bfadb061dc842e6a871e",
-        "item": {
-          "title": "YouTube「マヂラブ・野口衣織の...",
-          "date": "2026-12-29",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12545",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12603": {
         "hash": "8ac5310222541e3f80c98ed6358b8681d584e0595c2b705394a391f700827762",
         "item": {
@@ -95,6 +85,16 @@
           "date": "2026-12-29",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12608",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12545": {
+        "hash": "4ba27190e1185d61cba0a1994c5dbf3b16d8f915d763bfadb061dc842e6a871e",
+        "item": {
+          "title": "YouTube「マヂラブ・野口衣織の...",
+          "date": "2026-12-29",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12545",
           "category": "メディア"
         }
       },

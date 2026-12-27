@@ -1,13 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-27T02:46:18.335Z",
-    "updatedAt": "2026-12-27T02:46:18.335Z"
+    "checkedAt": "2026-12-27T08:46:08.985Z",
+    "updatedAt": "2026-12-27T08:46:08.985Z"
   },
   "schedule": [
     {
-      "title": "FM NACK5『＝LOVE大場花菜...",
+      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
       "date": "2026-12-27",
-      "url": "https://equal-love.jp/schedule/detail/12313",
+      "url": "https://equal-love.jp/schedule/detail/11195",
       "category": "メディア",
       "time": ""
     },
@@ -19,9 +19,9 @@
       "time": ""
     },
     {
-      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
+      "title": "FM NACK5『＝LOVE大場花菜...",
       "date": "2026-12-27",
-      "url": "https://equal-love.jp/schedule/detail/11195",
+      "url": "https://equal-love.jp/schedule/detail/12313",
       "category": "メディア",
       "time": ""
     },
@@ -47,13 +47,6 @@
       "time": ""
     },
     {
-      "title": "YouTube「マヂラブ・野口衣織の...",
-      "date": "2026-12-29",
-      "url": "https://equal-love.jp/schedule/detail/12545",
-      "category": "メディア",
-      "time": ""
-    },
-    {
       "title": "NHK総合「Venue101」再放送...",
       "date": "2026-12-29",
       "url": "https://equal-love.jp/schedule/detail/12603",
@@ -64,6 +57,13 @@
       "title": "読売テレビ「元日午後２時２０分からは...",
       "date": "2026-12-29",
       "url": "https://equal-love.jp/schedule/detail/12608",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "YouTube「マヂラブ・野口衣織の...",
+      "date": "2026-12-29",
+      "url": "https://equal-love.jp/schedule/detail/12545",
       "category": "メディア",
       "time": ""
     },
