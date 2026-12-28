@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-28T10:22:27.612Z",
-    "updatedAt": "2026-12-28T08:46:32.153Z",
+    "checkedAt": "2026-12-28T14:45:30.010Z",
+    "updatedAt": "2026-12-28T14:45:30.010Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12630": {
+        "hash": "48306119a304d46afdee3907aead4a1a2cf84a8df8930353b5d034115165345c",
+        "item": {
+          "title": "【出演情報】NHK総合「まもなく紅白！今年もすごいぞスペシャル2026」※＝LOVE",
+          "date": "2026-12-28",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12630",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12596": {
         "hash": "5ef9e6da087dda0bbba64f18d73fa9fd64080eab48d21fed067c7ad8f7b8519a",
         "item": {
@@ -198,16 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12583",
           "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12580": {
-        "hash": "0b4d5bafa5e4d4612be3f88bddbd030eaa343e267f5a4567906f2288e368f397",
-        "item": {
-          "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」開催記念 東京ドームシティコラボレーション決定！",
-          "date": "2026-12-23",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12580",
-          "category": "お知らせ"
         }
       }
     },
@@ -499,6 +499,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12630:48306119a304",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-28T14:45:30.010Z",
+      "title": "【出演情報】NHK総合「まもなく紅白！今年もすごいぞスペシャル2026」※＝LOVE",
+      "url": "https://sp.equal-love.jp/news/detail/12630",
+      "date": "2026-12-28",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12596:5ef9e6da087d",
       "type": "news",
@@ -1692,18 +1704,6 @@
       "occurredAt": "2026-12-11T07:18:16.508Z",
       "title": "【掲載情報】宝島社「sweet 1月号」※髙松瞳",
       "url": "https://sp.equal-love.jp/news/detail/12546",
-      "date": "2026-12-11",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12547:be7e48680ce3",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-11T07:06:43.715Z",
-      "title": "宝島社「sweet 1月号」※髙松瞳",
-      "url": "https://equal-love.jp/schedule/detail/12547",
       "date": "2026-12-11",
       "category": "メディア",
       "memberNames": [],

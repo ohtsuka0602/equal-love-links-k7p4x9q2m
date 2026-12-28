@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-28T10:22:27.442Z",
-    "updatedAt": "2026-12-28T08:46:32.017Z"
+    "checkedAt": "2026-12-28T14:45:29.852Z",
+    "updatedAt": "2026-12-28T14:45:29.852Z"
   },
   "news": [
+    {
+      "title": "【出演情報】NHK総合「まもなく紅白！今年もすごいぞスペシャル2026」※＝LOVE",
+      "date": "2026-12-28",
+      "url": "https://sp.equal-love.jp/news/detail/12630",
+      "category": "メディア"
+    },
     {
       "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」配信チケット発売のお知らせ",
       "date": "2026-12-28",
@@ -57,12 +63,6 @@
       "date": "2026-12-24",
       "url": "https://sp.equal-love.jp/news/detail/12583",
       "category": "メディア"
-    },
-    {
-      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」開催記念 東京ドームシティコラボレーション決定！",
-      "date": "2026-12-23",
-      "url": "https://sp.equal-love.jp/news/detail/12580",
-      "category": "お知らせ"
     }
   ]
 }
