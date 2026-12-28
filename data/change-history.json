@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-28T14:45:30.010Z",
+    "checkedAt": "2026-12-28T14:46:37.562Z",
     "updatedAt": "2026-12-28T14:45:30.010Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -8,16 +8,6 @@
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/10457": {
-        "hash": "7224d37850547b7e363368c6aeaeeda786bd8435de7eb8df264e960a76a3d7a0",
-        "item": {
-          "title": "ニッポン放送「＝LOVEのイコラフ」",
-          "date": "2026-12-28",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10457",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12585": {
         "hash": "66f964797d64ee6b67a9fe40c36b300ce73b4e11eb950270b4574d27fb4ec5d8",
         "item": {
@@ -38,6 +28,26 @@
           "category": "メディア"
         }
       },
+      "https://equal-love.jp/schedule/detail/10457": {
+        "hash": "7224d37850547b7e363368c6aeaeeda786bd8435de7eb8df264e960a76a3d7a0",
+        "item": {
+          "title": "ニッポン放送「＝LOVEのイコラフ」",
+          "date": "2026-12-28",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/10457",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12545": {
+        "hash": "4ba27190e1185d61cba0a1994c5dbf3b16d8f915d763bfadb061dc842e6a871e",
+        "item": {
+          "title": "YouTube「マヂラブ・野口衣織の...",
+          "date": "2026-12-29",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12545",
+          "category": "メディア"
+        }
+      },
       "https://equal-love.jp/schedule/detail/12603": {
         "hash": "8ac5310222541e3f80c98ed6358b8681d584e0595c2b705394a391f700827762",
         "item": {
@@ -55,16 +65,6 @@
           "date": "2026-12-29",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12608",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12545": {
-        "hash": "4ba27190e1185d61cba0a1994c5dbf3b16d8f915d763bfadb061dc842e6a871e",
-        "item": {
-          "title": "YouTube「マヂラブ・野口衣織の...",
-          "date": "2026-12-29",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12545",
           "category": "メディア"
         }
       },
@@ -98,13 +98,13 @@
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12578": {
-        "hash": "c6ac71ca812d57c2d14f3c22d59333835246677cca42aaf0120833144e3f6fc5",
+      "https://equal-love.jp/schedule/detail/12573": {
+        "hash": "0a9551dba40c08565ae40e9b1a4df9fb02bcd09f9268fd23d50f19a8d0643f76",
         "item": {
-          "title": "TBS系「CDTVライブ！ライブ！年...",
+          "title": "NHK「第77回NHK紅白歌合戦」※...",
           "date": "2026-12-31",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12578",
+          "url": "https://equal-love.jp/schedule/detail/12573",
           "category": "メディア"
         }
       }
