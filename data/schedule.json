@@ -1,30 +1,9 @@
 {
   "meta": {
-    "checkedAt": "2026-12-28T14:46:37.406Z",
-    "updatedAt": "2026-12-28T14:46:37.406Z"
+    "checkedAt": "2026-12-28T20:44:16.177Z",
+    "updatedAt": "2026-12-28T20:44:16.177Z"
   },
   "schedule": [
-    {
-      "title": "日本テレビ系「発表！今年イチバン聴い...",
-      "date": "2026-12-28",
-      "url": "https://equal-love.jp/schedule/detail/12585",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "読売テレビ「元日午後２時２０分からは...",
-      "date": "2026-12-28",
-      "url": "https://equal-love.jp/schedule/detail/12607",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "ニッポン放送「＝LOVEのイコラフ」",
-      "date": "2026-12-28",
-      "url": "https://equal-love.jp/schedule/detail/10457",
-      "category": "メディア",
-      "time": ""
-    },
     {
       "title": "YouTube「マヂラブ・野口衣織の...",
       "date": "2026-12-29",
@@ -71,6 +50,27 @@
       "title": "NHK「第77回NHK紅白歌合戦」※...",
       "date": "2026-12-31",
       "url": "https://equal-love.jp/schedule/detail/12573",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "TBS系「CDTVライブ！ライブ！年...",
+      "date": "2026-12-31",
+      "url": "https://equal-love.jp/schedule/detail/12578",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "読売テレビ「元日午後２時２０分からは...",
+      "date": "2026-12-31",
+      "url": "https://equal-love.jp/schedule/detail/12610",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "NHK総合「まもなく紅白！今年もすご...",
+      "date": "2026-12-31",
+      "url": "https://equal-love.jp/schedule/detail/12631",
       "category": "メディア",
       "time": ""
     }

@@ -1,43 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2026-12-28T14:46:37.562Z",
-    "updatedAt": "2026-12-28T14:45:30.010Z",
+    "checkedAt": "2026-12-28T20:44:16.337Z",
+    "updatedAt": "2026-12-28T20:44:16.337Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12585": {
-        "hash": "66f964797d64ee6b67a9fe40c36b300ce73b4e11eb950270b4574d27fb4ec5d8",
-        "item": {
-          "title": "日本テレビ系「発表！今年イチバン聴い...",
-          "date": "2026-12-28",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12585",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12607": {
-        "hash": "b68b130077676125443fb2fe35572398361cc6129f6c12ee4589e24b03b7ea04",
-        "item": {
-          "title": "読売テレビ「元日午後２時２０分からは...",
-          "date": "2026-12-28",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12607",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/10457": {
-        "hash": "7224d37850547b7e363368c6aeaeeda786bd8435de7eb8df264e960a76a3d7a0",
-        "item": {
-          "title": "ニッポン放送「＝LOVEのイコラフ」",
-          "date": "2026-12-28",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/10457",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12545": {
         "hash": "4ba27190e1185d61cba0a1994c5dbf3b16d8f915d763bfadb061dc842e6a871e",
         "item": {
@@ -105,6 +75,36 @@
           "date": "2026-12-31",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12573",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12578": {
+        "hash": "c6ac71ca812d57c2d14f3c22d59333835246677cca42aaf0120833144e3f6fc5",
+        "item": {
+          "title": "TBS系「CDTVライブ！ライブ！年...",
+          "date": "2026-12-31",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12578",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12610": {
+        "hash": "26e033834c07b2ad885fc182d44ddc0f3526fbc3c003e545a07c0e75794ee7b9",
+        "item": {
+          "title": "読売テレビ「元日午後２時２０分からは...",
+          "date": "2026-12-31",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12610",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12631": {
+        "hash": "3653cf1f48f8d171ef276c575690a64502bedf51b58f06dbcef60b501f10fb57",
+        "item": {
+          "title": "NHK総合「まもなく紅白！今年もすご...",
+          "date": "2026-12-31",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12631",
           "category": "メディア"
         }
       }
@@ -499,6 +499,30 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12610:26e033834c07",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-28T20:44:16.337Z",
+      "title": "読売テレビ「元日午後２時２０分からは...",
+      "url": "https://equal-love.jp/schedule/detail/12610",
+      "date": "2026-12-31",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12631:3653cf1f48f8",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-28T20:44:16.337Z",
+      "title": "NHK総合「まもなく紅白！今年もすご...",
+      "url": "https://equal-love.jp/schedule/detail/12631",
+      "date": "2026-12-31",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12630:48306119a304",
       "type": "news",
@@ -1680,30 +1704,6 @@
       "occurredAt": "2026-12-11T14:46:11.748Z",
       "title": "【出演情報】TBS系「第68回 輝く！日本レコード大賞」※＝LOVE",
       "url": "https://sp.equal-love.jp/news/detail/12539",
-      "date": "2026-12-11",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12527:db6ecfe45cf6",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-11T07:18:16.508Z",
-      "title": "【出演情報】「evelyn 2027 New season collection モデル」※音嶋莉沙",
-      "url": "https://sp.equal-love.jp/news/detail/12527",
-      "date": "2026-12-11",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12546:ccbdce49cb67",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-11T07:18:16.508Z",
-      "title": "【掲載情報】宝島社「sweet 1月号」※髙松瞳",
-      "url": "https://sp.equal-love.jp/news/detail/12546",
       "date": "2026-12-11",
       "category": "メディア",
       "memberNames": [],
