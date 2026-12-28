@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-28T08:44:32.091Z",
-    "updatedAt": "2026-12-27T18:51:15.232Z",
+    "checkedAt": "2026-12-28T08:46:32.153Z",
+    "updatedAt": "2026-12-28T08:46:32.153Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12596": {
+        "hash": "5ef9e6da087dda0bbba64f18d73fa9fd64080eab48d21fed067c7ad8f7b8519a",
+        "item": {
+          "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」配信チケット発売のお知らせ",
+          "date": "2026-12-28",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12596",
+          "category": "ライブ/イベント"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12611": {
         "hash": "4e66b6789f7c225bceffa1206f8dd9bc02ac3c8a66361e4ac12955f97ec6c452",
         "item": {
@@ -198,16 +208,6 @@
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12580",
           "category": "お知らせ"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12581": {
-        "hash": "d94b810d9e2dcd740c38d1a576878ad27444cf802a4cc14354ab4c16a379173a",
-        "item": {
-          "title": "【掲載情報】「オリコンニュース」※佐々木舞香、山本杏奈",
-          "date": "2026-12-23",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12581",
-          "category": "メディア"
         }
       }
     },
@@ -499,6 +499,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12596:5ef9e6da087d",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-28T08:46:32.153Z",
+      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」配信チケット発売のお知らせ",
+      "url": "https://sp.equal-love.jp/news/detail/12596",
+      "date": "2026-12-28",
+      "category": "ライブ/イベント",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12612:bf42a350df45",
       "type": "schedule",
@@ -1692,18 +1704,6 @@
       "occurredAt": "2026-12-11T07:06:43.715Z",
       "title": "宝島社「sweet 1月号」※髙松瞳",
       "url": "https://equal-love.jp/schedule/detail/12547",
-      "date": "2026-12-11",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12528:e9eb8cb5cf58",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-10T20:46:28.394Z",
-      "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
-      "url": "https://sp.equal-love.jp/news/detail/12528",
       "date": "2026-12-11",
       "category": "メディア",
       "memberNames": [],

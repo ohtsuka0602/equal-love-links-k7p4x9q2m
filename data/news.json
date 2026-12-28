@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-28T02:45:27.626Z",
-    "updatedAt": "2026-12-27T08:45:26.172Z"
+    "checkedAt": "2026-12-28T08:46:32.017Z",
+    "updatedAt": "2026-12-28T08:46:32.017Z"
   },
   "news": [
+    {
+      "title": "＝LOVE in TOKYO DOME「全ては＝LOVE」配信チケット発売のお知らせ",
+      "date": "2026-12-28",
+      "url": "https://sp.equal-love.jp/news/detail/12596",
+      "category": "ライブ/イベント"
+    },
     {
       "title": "【出演情報】NHK-FM「ミュージックライン 紅白スペシャル」 ※＝LOVE",
       "date": "2026-12-27",
@@ -57,12 +63,6 @@
       "date": "2026-12-23",
       "url": "https://sp.equal-love.jp/news/detail/12580",
       "category": "お知らせ"
-    },
-    {
-      "title": "【掲載情報】「オリコンニュース」※佐々木舞香、山本杏奈",
-      "date": "2026-12-23",
-      "url": "https://sp.equal-love.jp/news/detail/12581",
-      "category": "メディア"
     }
   ]
 }
