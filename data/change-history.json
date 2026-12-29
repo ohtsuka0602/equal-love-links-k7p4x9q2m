@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-29T08:45:22.879Z",
-    "updatedAt": "2026-12-29T08:45:22.879Z",
+    "checkedAt": "2026-12-29T08:46:30.566Z",
+    "updatedAt": "2026-12-29T08:46:30.566Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -68,6 +68,16 @@
           "category": "メディア"
         }
       },
+      "https://equal-love.jp/schedule/detail/12634": {
+        "hash": "92d317c6db265ad7011904be3b25980ba78ff2be503413015c876ec5f9e96cd4",
+        "item": {
+          "title": "TBSラジオ「第68回 輝く！日本レ...",
+          "date": "2026-12-30",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12634",
+          "category": "メディア"
+        }
+      },
       "https://equal-love.jp/schedule/detail/12573": {
         "hash": "0a9551dba40c08565ae40e9b1a4df9fb02bcd09f9268fd23d50f19a8d0643f76",
         "item": {
@@ -95,16 +105,6 @@
           "date": "2026-12-31",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12610",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12631": {
-        "hash": "3653cf1f48f8d171ef276c575690a64502bedf51b58f06dbcef60b501f10fb57",
-        "item": {
-          "title": "NHK総合「まもなく紅白！今年もすご...",
-          "date": "2026-12-31",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12631",
           "category": "メディア"
         }
       }
@@ -499,6 +499,18 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12634:92d317c6db26",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2026-12-29T08:46:30.566Z",
+      "title": "TBSラジオ「第68回 輝く！日本レ...",
+      "url": "https://equal-love.jp/schedule/detail/12634",
+      "date": "2026-12-30",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12633:ab68906aff96",
       "type": "news",
@@ -1696,18 +1708,6 @@
       "category": "グッズ",
       "memberNames": [],
       "sourceName": ""
-    },
-    {
-      "id": "youtube:added:-Ek030kiS4w:6b3e4510c922",
-      "type": "youtube",
-      "action": "added",
-      "occurredAt": "2026-12-12T14:45:26.830Z",
-      "title": "【祝】「第77回NHK紅白歌合戦」初出場決定 / ＝LOVE（イコールラブ）",
-      "url": "https://www.youtube.com/watch?v=-Ek030kiS4w",
-      "date": "2026-12-12T10:30:26Z",
-      "category": "",
-      "memberNames": [],
-      "sourceName": "=LOVE オフィシャル"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-29T02:44:03.901Z",
-    "updatedAt": "2026-12-28T20:44:16.177Z"
+    "checkedAt": "2026-12-29T08:46:30.429Z",
+    "updatedAt": "2026-12-29T08:46:30.429Z"
   },
   "schedule": [
     {
@@ -47,6 +47,13 @@
       "time": ""
     },
     {
+      "title": "TBSラジオ「第68回 輝く！日本レ...",
+      "date": "2026-12-30",
+      "url": "https://equal-love.jp/schedule/detail/12634",
+      "category": "メディア",
+      "time": ""
+    },
+    {
       "title": "NHK「第77回NHK紅白歌合戦」※...",
       "date": "2026-12-31",
       "url": "https://equal-love.jp/schedule/detail/12573",
@@ -64,13 +71,6 @@
       "title": "読売テレビ「元日午後２時２０分からは...",
       "date": "2026-12-31",
       "url": "https://equal-love.jp/schedule/detail/12610",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "NHK総合「まもなく紅白！今年もすご...",
-      "date": "2026-12-31",
-      "url": "https://equal-love.jp/schedule/detail/12631",
       "category": "メディア",
       "time": ""
     }
