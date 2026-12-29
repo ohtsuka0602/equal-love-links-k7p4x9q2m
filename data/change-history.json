@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-29T14:46:05.216Z",
+    "checkedAt": "2026-12-29T20:44:14.722Z",
     "updatedAt": "2026-12-29T08:46:30.566Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -8,36 +8,6 @@
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12545": {
-        "hash": "4ba27190e1185d61cba0a1994c5dbf3b16d8f915d763bfadb061dc842e6a871e",
-        "item": {
-          "title": "YouTube「マヂラブ・野口衣織の...",
-          "date": "2026-12-29",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12545",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12603": {
-        "hash": "8ac5310222541e3f80c98ed6358b8681d584e0595c2b705394a391f700827762",
-        "item": {
-          "title": "NHK総合「Venue101」再放送...",
-          "date": "2026-12-29",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12603",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12608": {
-        "hash": "bd0bc2daf630871bd884b0261964d8301c4c23c1d66e3513d621ac968a77e753",
-        "item": {
-          "title": "読売テレビ「元日午後２時２０分からは...",
-          "date": "2026-12-29",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12608",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12540": {
         "hash": "a73ba9f323c64f57d3d3f957c14dbcc18d75208767ef831610bec27d9eeb5574",
         "item": {
@@ -105,6 +75,16 @@
           "date": "2026-12-31",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/12610",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12631": {
+        "hash": "3653cf1f48f8d171ef276c575690a64502bedf51b58f06dbcef60b501f10fb57",
+        "item": {
+          "title": "NHK総合「まもなく紅白！今年もすご...",
+          "date": "2026-12-31",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12631",
           "category": "メディア"
         }
       }

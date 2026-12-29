@@ -1,30 +1,9 @@
 {
   "meta": {
-    "checkedAt": "2026-12-29T14:46:05.085Z",
-    "updatedAt": "2026-12-29T08:46:30.429Z"
+    "checkedAt": "2026-12-29T20:44:14.540Z",
+    "updatedAt": "2026-12-29T20:44:14.540Z"
   },
   "schedule": [
-    {
-      "title": "YouTube「マヂラブ・野口衣織の...",
-      "date": "2026-12-29",
-      "url": "https://equal-love.jp/schedule/detail/12545",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "NHK総合「Venue101」再放送...",
-      "date": "2026-12-29",
-      "url": "https://equal-love.jp/schedule/detail/12603",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "読売テレビ「元日午後２時２０分からは...",
-      "date": "2026-12-29",
-      "url": "https://equal-love.jp/schedule/detail/12608",
-      "category": "メディア",
-      "time": ""
-    },
     {
       "title": "TBS系「第68回 輝く！日本レコー...",
       "date": "2026-12-30",
@@ -71,6 +50,13 @@
       "title": "読売テレビ「元日午後２時２０分からは...",
       "date": "2026-12-31",
       "url": "https://equal-love.jp/schedule/detail/12610",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "NHK総合「まもなく紅白！今年もすご...",
+      "date": "2026-12-31",
+      "url": "https://equal-love.jp/schedule/detail/12631",
       "category": "メディア",
       "time": ""
     }
