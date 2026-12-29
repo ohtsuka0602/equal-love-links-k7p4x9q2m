@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-29T02:45:37.228Z",
-    "updatedAt": "2026-12-29T02:45:37.228Z",
+    "checkedAt": "2026-12-29T08:45:22.879Z",
+    "updatedAt": "2026-12-29T08:45:22.879Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,36 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12633": {
+        "hash": "ab68906aff96ace4503bfe61ce5abfcf9bd9314a1a29f2f31b51cea48ed0cb45",
+        "item": {
+          "title": "【出演情報】TBSラジオ「第68回 輝く！日本レコード大賞」※野口衣織、山本杏奈",
+          "date": "2026-12-29",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12633",
+          "category": "メディア"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12597": {
+        "hash": "679883e06e0b58224ea9871007f6020e61d53d97df85ed84b787229ee858a044",
+        "item": {
+          "title": "『生誕祭イベント~supported by IKONOIJOY Puzzle~』（2月）FC限定チケット受付開始のお知らせ",
+          "date": "2026-12-29",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12597",
+          "category": "ライブ/イベント"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12579": {
+        "hash": "0ffe1edb52997d153847c9fc351a1b9e4ad554005212fda6ef6ec56ba3fd0522",
+        "item": {
+          "title": "『生誕祭イベント~supported by IKONOIJOY Puzzle~』（1月）FC限定チケット2次受付開始のお知らせ",
+          "date": "2026-12-29",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12579",
+          "category": "ライブ/イベント"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12537": {
         "hash": "db675f63629fe1e167e4aa7299a12945285d532647fa51b1b941cca6acd7af88",
         "item": {
@@ -177,36 +207,6 @@
           "date": "2026-12-25",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12602",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12586": {
-        "hash": "22ed80882cea2f542f62a889b75224e28cecaa8dac127f515283a98049b31bb1",
-        "item": {
-          "title": "【出演情報】読売テレビ・日本テレビ系「上沼×サンドの最幸運グランプリ2027」※野口衣織",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12586",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12600": {
-        "hash": "248bce9d72507b1930b2471f46aa374592ac761542e99cade7d6adcb7f325565",
-        "item": {
-          "title": "【出演情報】テレビ朝日系「MUSIC STATION SUPER LIVE 2026」※＝LOVE",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12600",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12518": {
-        "hash": "6e7ce6e93ef885bf81f435bab18548709e92b1311c7d38dabb33548f26d28d3b",
-        "item": {
-          "title": "【出演情報】「市報さいたま新春対談」※大場花菜",
-          "date": "2026-12-24",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12518",
           "category": "メディア"
         }
       }
@@ -499,6 +499,42 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12633:ab68906aff96",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-29T08:45:22.879Z",
+      "title": "【出演情報】TBSラジオ「第68回 輝く！日本レコード大賞」※野口衣織、山本杏奈",
+      "url": "https://sp.equal-love.jp/news/detail/12633",
+      "date": "2026-12-29",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12597:679883e06e0b",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-29T08:45:22.879Z",
+      "title": "『生誕祭イベント~supported by IKONOIJOY Puzzle~』（2月）FC限定チケット受付開始のお知らせ",
+      "url": "https://sp.equal-love.jp/news/detail/12597",
+      "date": "2026-12-29",
+      "category": "ライブ/イベント",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12579:0ffe1edb5299",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-29T08:45:22.879Z",
+      "title": "『生誕祭イベント~supported by IKONOIJOY Puzzle~』（1月）FC限定チケット2次受付開始のお知らせ",
+      "url": "https://sp.equal-love.jp/news/detail/12579",
+      "date": "2026-12-29",
+      "category": "ライブ/イベント",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12537:db675f63629f",
       "type": "news",
@@ -1672,42 +1708,6 @@
       "category": "",
       "memberNames": [],
       "sourceName": "=LOVE オフィシャル"
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12535:1a28aebe99ba",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-11T20:46:19.490Z",
-      "title": "【出演情報】フジテレビ「PITARI」※野口衣織",
-      "url": "https://sp.equal-love.jp/news/detail/12535",
-      "date": "2026-12-12",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12536:a53df91f7629",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-11T20:44:37.492Z",
-      "title": "フジテレビ「PITARI」※野口衣織",
-      "url": "https://equal-love.jp/schedule/detail/12536",
-      "date": "2026-12-19",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10456:6ccc6662dde3",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-11T20:44:37.492Z",
-      "title": "ニッポン放送「＝LOVEのイコラフ」",
-      "url": "https://equal-love.jp/schedule/detail/10456",
-      "date": "2026-12-21",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
     }
   ]
 }
