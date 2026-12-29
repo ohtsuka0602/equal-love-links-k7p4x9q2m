@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-29T02:44:04.033Z",
-    "updatedAt": "2026-12-28T20:44:16.337Z",
+    "checkedAt": "2026-12-29T02:45:37.228Z",
+    "updatedAt": "2026-12-29T02:45:37.228Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12537": {
+        "hash": "db675f63629fe1e167e4aa7299a12945285d532647fa51b1b941cca6acd7af88",
+        "item": {
+          "title": "【出演情報】NHK福島放送局「はまなかあいづTODAY」※諸橋沙夏",
+          "date": "2026-12-29",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12537",
+          "category": "メディア"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12630": {
         "hash": "48306119a304d46afdee3907aead4a1a2cf84a8df8930353b5d034115165345c",
         "item": {
@@ -197,16 +207,6 @@
           "date": "2026-12-24",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12518",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12583": {
-        "hash": "9159f9a910f533393e3099ef21c2fffc6d292ac88e6fa4ce6cef04792d2cf7ae",
-        "item": {
-          "title": "【出演情報】日本テレビ系「発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜」※＝LOVE",
-          "date": "2026-12-24",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12583",
           "category": "メディア"
         }
       }
@@ -499,6 +499,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12537:db675f63629f",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2026-12-29T02:45:37.228Z",
+      "title": "【出演情報】NHK福島放送局「はまなかあいづTODAY」※諸橋沙夏",
+      "url": "https://sp.equal-love.jp/news/detail/12537",
+      "date": "2026-12-29",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12610:26e033834c07",
       "type": "schedule",
@@ -1693,18 +1705,6 @@
       "title": "ニッポン放送「＝LOVEのイコラフ」",
       "url": "https://equal-love.jp/schedule/detail/10456",
       "date": "2026-12-21",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12539:582e44523839",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-11T14:46:11.748Z",
-      "title": "【出演情報】TBS系「第68回 輝く！日本レコード大賞」※＝LOVE",
-      "url": "https://sp.equal-love.jp/news/detail/12539",
-      "date": "2026-12-11",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
