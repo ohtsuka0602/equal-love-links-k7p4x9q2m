@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checkedAt": "2026-12-30T14:45:46.860Z",
+    "checkedAt": "2026-12-30T20:43:55.676Z",
     "updatedAt": "2026-12-29T08:46:30.566Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
@@ -8,46 +8,6 @@
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12540": {
-        "hash": "a73ba9f323c64f57d3d3f957c14dbcc18d75208767ef831610bec27d9eeb5574",
-        "item": {
-          "title": "TBS系「第68回 輝く！日本レコー...",
-          "date": "2026-12-30",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12540",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12609": {
-        "hash": "6824196dcf97ec7278450d21ddb2c94186ca9ada22d871c4bb000045e43d8a0f",
-        "item": {
-          "title": "読売テレビ「元日午後２時２０分からは...",
-          "date": "2026-12-30",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12609",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12612": {
-        "hash": "bf42a350df45c281b31d0d763e031521fda22a011fcc7a61a1d240a3a2007d9f",
-        "item": {
-          "title": "NHK-FM「ミュージックライン 紅...",
-          "date": "2026-12-30",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12612",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12634": {
-        "hash": "92d317c6db265ad7011904be3b25980ba78ff2be503413015c876ec5f9e96cd4",
-        "item": {
-          "title": "TBSラジオ「第68回 輝く！日本レ...",
-          "date": "2026-12-30",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12634",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12573": {
         "hash": "0a9551dba40c08565ae40e9b1a4df9fb02bcd09f9268fd23d50f19a8d0643f76",
         "item": {
