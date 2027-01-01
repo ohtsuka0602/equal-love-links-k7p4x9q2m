@@ -1,50 +1,110 @@
 {
   "meta": {
-    "checkedAt": "2027-01-01T02:45:17.464Z",
-    "updatedAt": "2027-01-01T02:45:17.464Z",
+    "checkedAt": "2027-01-01T02:46:09.432Z",
+    "updatedAt": "2027-01-01T02:46:09.432Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12573": {
-        "hash": "0a9551dba40c08565ae40e9b1a4df9fb02bcd09f9268fd23d50f19a8d0643f76",
+      "https://equal-love.jp/schedule/detail/12587": {
+        "hash": "4924f122b0b5c1218c74cab50e5ab4e9dc4ac0aec5d3c3dc347ee7db1f15274b",
         "item": {
-          "title": "NHK「第77回NHK紅白歌合戦」※...",
-          "date": "2026-12-31",
+          "title": "読売テレビ・日本テレビ系「上沼×サン...",
+          "date": "2027-01-01",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12573",
+          "url": "https://equal-love.jp/schedule/detail/12587",
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12578": {
-        "hash": "c6ac71ca812d57c2d14f3c22d59333835246677cca42aaf0120833144e3f6fc5",
+      "https://equal-love.jp/schedule/detail/12106": {
+        "hash": "93295e24decc4bed7ba8ae02be9e1dc39b2bf67a0d779afa93355472c591252a",
         "item": {
-          "title": "TBS系「CDTVライブ！ライブ！年...",
-          "date": "2026-12-31",
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2027-01-01",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12578",
+          "url": "https://equal-love.jp/schedule/detail/12106",
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12610": {
-        "hash": "26e033834c07b2ad885fc182d44ddc0f3526fbc3c003e545a07c0e75794ee7b9",
+      "https://equal-love.jp/schedule/detail/12534": {
+        "hash": "8f792aa77a1135e8bd5d2b48b109252c76ef044bf933569f6460c04d51ff6576",
         "item": {
-          "title": "読売テレビ「元日午後２時２０分からは...",
-          "date": "2026-12-31",
+          "title": "ABCテレビ・テレビ朝日系「芸能人格...",
+          "date": "2027-01-01",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12610",
+          "url": "https://equal-love.jp/schedule/detail/12534",
           "category": "メディア"
         }
       },
-      "https://equal-love.jp/schedule/detail/12631": {
-        "hash": "3653cf1f48f8d171ef276c575690a64502bedf51b58f06dbcef60b501f10fb57",
+      "https://equal-love.jp/schedule/detail/12564": {
+        "hash": "d0b095c351fbdfca3c1e00e0576a9526667f99aa0db81abc3c0d9cfcfb5afe28",
         "item": {
-          "title": "NHK総合「まもなく紅白！今年もすご...",
-          "date": "2026-12-31",
+          "title": "カンテレ・フジテレビ系「さんまのまん...",
+          "date": "2027-01-02",
           "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12631",
+          "url": "https://equal-love.jp/schedule/detail/12564",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/11965": {
+        "hash": "2064662774f062d57b48467718204b06746c1ef0002597b5e61f17543d29061a",
+        "item": {
+          "title": "ニッポン放送「＝LOVEのイコラフ」",
+          "date": "2027-01-04",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/11965",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12538": {
+        "hash": "2e82d41a33d539a80e220a6e9354aa0d509634711562fef781ec6ae59d0ec239",
+        "item": {
+          "title": "NHK福島放送局「はまなかあいづTO...",
+          "date": "2027-01-05",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12538",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12017": {
+        "hash": "d4d7361d5c34c34f376cccf6e6d8b73f43c5f5a402d2799b8c8b81e1b1eb543b",
+        "item": {
+          "title": "SHOWROOM『＝LOVE 山本杏...",
+          "date": "2027-01-07",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12017",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12107": {
+        "hash": "2fce5e914e564519c695a4a76a67a77fddd6c30fd5c1dfc07c876e956e9f15a8",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2027-01-08",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12107",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12390": {
+        "hash": "26d09bf20ad8ecabacf9b45f706891b21b0aa93a4906e124d4d2b1964dd3f106",
+        "item": {
+          "title": "TVアニメ『ガチャを回して仲間を増や...",
+          "date": "2027-01-10",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12390",
+          "category": "ライブ/イベント"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/11966": {
+        "hash": "c6ab8dc6951db074a34fc6dcb2c964bfa6953b25a762f11758fe9e263237a874",
+        "item": {
+          "title": "ニッポン放送「＝LOVEのイコラフ」",
+          "date": "2027-01-11",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/11966",
           "category": "メディア"
         }
       }
@@ -439,6 +499,126 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12587:4924f122b0b5",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T02:46:09.432Z",
+      "title": "読売テレビ・日本テレビ系「上沼×サン...",
+      "url": "https://equal-love.jp/schedule/detail/12587",
+      "date": "2027-01-01",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12106:93295e24decc",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T02:46:09.432Z",
+      "title": "Artistspoken「イマフレラ...",
+      "url": "https://equal-love.jp/schedule/detail/12106",
+      "date": "2027-01-01",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12534:8f792aa77a11",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T02:46:09.432Z",
+      "title": "ABCテレビ・テレビ朝日系「芸能人格...",
+      "url": "https://equal-love.jp/schedule/detail/12534",
+      "date": "2027-01-01",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12564:d0b095c351fb",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T02:46:09.432Z",
+      "title": "カンテレ・フジテレビ系「さんまのまん...",
+      "url": "https://equal-love.jp/schedule/detail/12564",
+      "date": "2027-01-02",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/11965:2064662774f0",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T02:46:09.432Z",
+      "title": "ニッポン放送「＝LOVEのイコラフ」",
+      "url": "https://equal-love.jp/schedule/detail/11965",
+      "date": "2027-01-04",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12538:2e82d41a33d5",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T02:46:09.432Z",
+      "title": "NHK福島放送局「はまなかあいづTO...",
+      "url": "https://equal-love.jp/schedule/detail/12538",
+      "date": "2027-01-05",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12017:d4d7361d5c34",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T02:46:09.432Z",
+      "title": "SHOWROOM『＝LOVE 山本杏...",
+      "url": "https://equal-love.jp/schedule/detail/12017",
+      "date": "2027-01-07",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12107:2fce5e914e56",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T02:46:09.432Z",
+      "title": "Artistspoken「イマフレラ...",
+      "url": "https://equal-love.jp/schedule/detail/12107",
+      "date": "2027-01-08",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12390:26d09bf20ad8",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T02:46:09.432Z",
+      "title": "TVアニメ『ガチャを回して仲間を増や...",
+      "url": "https://equal-love.jp/schedule/detail/12390",
+      "date": "2027-01-10",
+      "category": "ライブ/イベント",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/11966:c6ab8dc6951d",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T02:46:09.432Z",
+      "title": "ニッポン放送「＝LOVEのイコラフ」",
+      "url": "https://equal-love.jp/schedule/detail/11966",
+      "date": "2027-01-11",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12565:d103017dd580",
       "type": "news",
@@ -1526,126 +1706,6 @@
       "url": "https://equal-love.jp/schedule/detail/12555",
       "date": "2026-12-21",
       "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12554:dcb16a6a201d",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-14T14:44:56.739Z",
-      "title": "【出演情報】TBS系「CDTVライブ！ライブ！クリスマス年間ランキングFes.」 ※＝LOVE",
-      "url": "https://sp.equal-love.jp/news/detail/12554",
-      "date": "2026-12-14",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12552:39019cc57c0e",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-14T14:44:56.739Z",
-      "title": "【出演情報】「CDTVライブ！ライブ！春の大感謝祭2027」に＝LOVEの出演が決定！",
-      "url": "https://sp.equal-love.jp/news/detail/12552",
-      "date": "2026-12-14",
-      "category": "ライブ/イベント",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12548:d5f85f9e5350",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-14T02:44:52.032Z",
-      "title": "【出演情報】Netflixシリーズ「フジヤマBOY」小雪役として大谷映美里の出演が決定！",
-      "url": "https://sp.equal-love.jp/news/detail/12548",
-      "date": "2026-12-14",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12311:2dc0abef7f0b",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-13T02:44:56.610Z",
-      "title": "FM NACK5『＝LOVE大場花菜...",
-      "url": "https://equal-love.jp/schedule/detail/12311",
-      "date": "2026-12-13",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/11193:df00a4929b06",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-13T02:44:56.610Z",
-      "title": "文化放送「＝LOVE 齋藤樹愛羅・≠...",
-      "url": "https://equal-love.jp/schedule/detail/11193",
-      "date": "2026-12-13",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12393:00d3b414fe9a",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-12T20:46:08.642Z",
-      "title": "小学館「美的 2027年2月号」※＝...",
-      "url": "https://equal-love.jp/schedule/detail/12393",
-      "date": "2026-12-22",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12531:6c166261734e",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-12T20:46:08.642Z",
-      "title": "テレビ朝日系「くりぃむクイズ ミラク...",
-      "url": "https://equal-love.jp/schedule/detail/12531",
-      "date": "2026-12-23",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12282:fafbf586e3e9",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-12T20:46:08.642Z",
-      "title": "【発売日】＝LOVE STADIUM...",
-      "url": "https://equal-love.jp/schedule/detail/12282",
-      "date": "2026-12-23",
-      "category": "リリース",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12503:b35fc1baba0e",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-12T20:46:08.642Z",
-      "title": "テレビ朝日系「MUSIC STATI...",
-      "url": "https://equal-love.jp/schedule/detail/12503",
-      "date": "2026-12-25",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12541:b721dbb398a2",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-12T14:45:26.830Z",
-      "title": "【お知らせ】メンバーへのファンレター・プレゼントについて",
-      "url": "https://sp.equal-love.jp/news/detail/12541",
-      "date": "2026-12-12",
-      "category": "お知らせ",
       "memberNames": [],
       "sourceName": ""
     }

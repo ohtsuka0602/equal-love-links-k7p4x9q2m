@@ -1,34 +1,76 @@
 {
   "meta": {
-    "checkedAt": "2026-12-31T20:55:05.664Z",
-    "updatedAt": "2026-12-30T20:43:55.485Z"
+    "checkedAt": "2027-01-01T02:46:09.235Z",
+    "updatedAt": "2027-01-01T02:46:09.235Z"
   },
   "schedule": [
     {
-      "title": "NHK「第77回NHK紅白歌合戦」※...",
-      "date": "2026-12-31",
-      "url": "https://equal-love.jp/schedule/detail/12573",
+      "title": "読売テレビ・日本テレビ系「上沼×サン...",
+      "date": "2027-01-01",
+      "url": "https://equal-love.jp/schedule/detail/12587",
       "category": "メディア",
       "time": ""
     },
     {
-      "title": "TBS系「CDTVライブ！ライブ！年...",
-      "date": "2026-12-31",
-      "url": "https://equal-love.jp/schedule/detail/12578",
+      "title": "Artistspoken「イマフレラ...",
+      "date": "2027-01-01",
+      "url": "https://equal-love.jp/schedule/detail/12106",
       "category": "メディア",
       "time": ""
     },
     {
-      "title": "読売テレビ「元日午後２時２０分からは...",
-      "date": "2026-12-31",
-      "url": "https://equal-love.jp/schedule/detail/12610",
+      "title": "ABCテレビ・テレビ朝日系「芸能人格...",
+      "date": "2027-01-01",
+      "url": "https://equal-love.jp/schedule/detail/12534",
       "category": "メディア",
       "time": ""
     },
     {
-      "title": "NHK総合「まもなく紅白！今年もすご...",
-      "date": "2026-12-31",
-      "url": "https://equal-love.jp/schedule/detail/12631",
+      "title": "カンテレ・フジテレビ系「さんまのまん...",
+      "date": "2027-01-02",
+      "url": "https://equal-love.jp/schedule/detail/12564",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "ニッポン放送「＝LOVEのイコラフ」",
+      "date": "2027-01-04",
+      "url": "https://equal-love.jp/schedule/detail/11965",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "NHK福島放送局「はまなかあいづTO...",
+      "date": "2027-01-05",
+      "url": "https://equal-love.jp/schedule/detail/12538",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "SHOWROOM『＝LOVE 山本杏...",
+      "date": "2027-01-07",
+      "url": "https://equal-love.jp/schedule/detail/12017",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "Artistspoken「イマフレラ...",
+      "date": "2027-01-08",
+      "url": "https://equal-love.jp/schedule/detail/12107",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "TVアニメ『ガチャを回して仲間を増や...",
+      "date": "2027-01-10",
+      "url": "https://equal-love.jp/schedule/detail/12390",
+      "category": "ライブ/イベント",
+      "time": ""
+    },
+    {
+      "title": "ニッポン放送「＝LOVEのイコラフ」",
+      "date": "2027-01-11",
+      "url": "https://equal-love.jp/schedule/detail/11966",
       "category": "メディア",
       "time": ""
     }
