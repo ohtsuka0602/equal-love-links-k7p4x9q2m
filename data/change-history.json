@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2027-01-01T08:44:09.563Z",
-    "updatedAt": "2027-01-01T02:46:09.432Z",
+    "checkedAt": "2027-01-01T08:45:48.328Z",
+    "updatedAt": "2027-01-01T08:45:48.328Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -110,6 +110,26 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12599": {
+        "hash": "6802b54f75d39913e5f70454d5df332ffc1f20021c8087142f5fed01718a4551",
+        "item": {
+          "title": "生写真セット(STADIUM LIVE衣装③)・アクリルスタンドキーホルダー(STADIUM LIVE衣装③) 発売！",
+          "date": "2027-01-01",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12599",
+          "category": "グッズ"
+        }
+      },
+      "https://sp.equal-love.jp/news/detail/12598": {
+        "hash": "03f8c95ef93958fdcef05d7ddeb2e1e68f6b7143e9e252b0acdbde07886598b7",
+        "item": {
+          "title": "＝LOVE2027福袋発売！",
+          "date": "2027-01-01",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12598",
+          "category": "グッズ"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12565": {
         "hash": "d103017dd5804b500f68a70d1fb19879b06b95b250d8d5569a2576e8363b0b61",
         "item": {
@@ -187,26 +207,6 @@
           "date": "2026-12-27",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12611",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12592": {
-        "hash": "a218c206f4a7bdad76edf51b54bebd8f184bd43ef9a2bc5dc72b009cc7832614",
-        "item": {
-          "title": "【出演情報】日本テレビ「嗚呼!!みんなの動物園」※大谷映美里、髙松瞳",
-          "date": "2026-12-26",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12592",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12606": {
-        "hash": "a1a209916662e91a9fb6696702caee982fd584b1202193963021821f45edc8b7",
-        "item": {
-          "title": "【出演情報】読売テレビ「元日午後２時２０分からは上沼×サンドの最幸運GP」※野口衣織",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12606",
           "category": "メディア"
         }
       }
@@ -499,6 +499,30 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12599:6802b54f75d3",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2027-01-01T08:45:48.328Z",
+      "title": "生写真セット(STADIUM LIVE衣装③)・アクリルスタンドキーホルダー(STADIUM LIVE衣装③) 発売！",
+      "url": "https://sp.equal-love.jp/news/detail/12599",
+      "date": "2027-01-01",
+      "category": "グッズ",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12598:03f8c95ef939",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2027-01-01T08:45:48.328Z",
+      "title": "＝LOVE2027福袋発売！",
+      "url": "https://sp.equal-love.jp/news/detail/12598",
+      "date": "2027-01-01",
+      "category": "グッズ",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12587:4924f122b0b5",
       "type": "schedule",
@@ -1681,30 +1705,6 @@
       "title": "双葉社「EX大衆1・2月合併号」※大...",
       "url": "https://equal-love.jp/schedule/detail/12526",
       "date": "2026-12-15",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/10752:556bd53a8292",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-14T20:43:51.745Z",
-      "title": "Artistspoken「イマフレラ...",
-      "url": "https://equal-love.jp/schedule/detail/10752",
-      "date": "2026-12-25",
-      "category": "メディア",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12555:2d85260cd2bd",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-14T14:45:43.170Z",
-      "title": "TBS系「CDTVライブ！ライブ！ク...",
-      "url": "https://equal-love.jp/schedule/detail/12555",
-      "date": "2026-12-21",
       "category": "メディア",
       "memberNames": [],
       "sourceName": ""
