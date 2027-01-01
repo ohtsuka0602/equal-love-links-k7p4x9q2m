@@ -1,7 +1,7 @@
 {
   "meta": {
-    "checkedAt": "2026-12-31T21:03:09.647Z",
-    "updatedAt": "2026-12-29T08:46:30.566Z",
+    "checkedAt": "2027-01-01T02:45:17.464Z",
+    "updatedAt": "2027-01-01T02:45:17.464Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
@@ -50,6 +50,16 @@
       }
     },
     "news": {
+      "https://sp.equal-love.jp/news/detail/12565": {
+        "hash": "d103017dd5804b500f68a70d1fb19879b06b95b250d8d5569a2576e8363b0b61",
+        "item": {
+          "title": "【＝LOVE Official Fan Club】2027年、年始特別企画スタート！",
+          "date": "2027-01-01",
+          "time": "",
+          "url": "https://sp.equal-love.jp/news/detail/12565",
+          "category": "お知らせ"
+        }
+      },
       "https://sp.equal-love.jp/news/detail/12633": {
         "hash": "ab68906aff96ace4503bfe61ce5abfcf9bd9314a1a29f2f31b51cea48ed0cb45",
         "item": {
@@ -137,16 +147,6 @@
           "date": "2026-12-25",
           "time": "",
           "url": "https://sp.equal-love.jp/news/detail/12606",
-          "category": "メディア"
-        }
-      },
-      "https://sp.equal-love.jp/news/detail/12602": {
-        "hash": "b36eccb5e9caf3a930c3a2e1a675b8ca9a5037e91ede9afc3f149c33c85e4fb1",
-        "item": {
-          "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
-          "date": "2026-12-25",
-          "time": "",
-          "url": "https://sp.equal-love.jp/news/detail/12602",
           "category": "メディア"
         }
       }
@@ -439,6 +439,18 @@
     }
   },
   "history": [
+    {
+      "id": "news:added:https://sp.equal-love.jp/news/detail/12565:d103017dd580",
+      "type": "news",
+      "action": "added",
+      "occurredAt": "2027-01-01T02:45:17.464Z",
+      "title": "【＝LOVE Official Fan Club】2027年、年始特別企画スタート！",
+      "url": "https://sp.equal-love.jp/news/detail/12565",
+      "date": "2027-01-01",
+      "category": "お知らせ",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "schedule:added:https://equal-love.jp/schedule/detail/12634:92d317c6db26",
       "type": "schedule",
@@ -1634,18 +1646,6 @@
       "url": "https://sp.equal-love.jp/news/detail/12541",
       "date": "2026-12-12",
       "category": "お知らせ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12532:fe62b0e939e5",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-12T14:45:26.830Z",
-      "title": "生写真セット(ぬいぐるみマスコット②)発売！",
-      "url": "https://sp.equal-love.jp/news/detail/12532",
-      "date": "2026-12-12",
-      "category": "グッズ",
       "memberNames": [],
       "sourceName": ""
     }

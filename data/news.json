@@ -1,9 +1,15 @@
 {
   "meta": {
-    "checkedAt": "2026-12-31T21:03:09.482Z",
-    "updatedAt": "2026-12-29T08:45:22.741Z"
+    "checkedAt": "2027-01-01T02:45:17.326Z",
+    "updatedAt": "2027-01-01T02:45:17.326Z"
   },
   "news": [
+    {
+      "title": "【＝LOVE Official Fan Club】2027年、年始特別企画スタート！",
+      "date": "2027-01-01",
+      "url": "https://sp.equal-love.jp/news/detail/12565",
+      "category": "お知らせ"
+    },
     {
       "title": "【出演情報】TBSラジオ「第68回 輝く！日本レコード大賞」※野口衣織、山本杏奈",
       "date": "2026-12-29",
@@ -56,12 +62,6 @@
       "title": "【出演情報】読売テレビ「元日午後２時２０分からは上沼×サンドの最幸運GP」※野口衣織",
       "date": "2026-12-25",
       "url": "https://sp.equal-love.jp/news/detail/12606",
-      "category": "メディア"
-    },
-    {
-      "title": "【出演情報】NHK総合「Venue101」※＝LOVE",
-      "date": "2026-12-25",
-      "url": "https://sp.equal-love.jp/news/detail/12602",
       "category": "メディア"
     }
   ]
