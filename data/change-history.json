@@ -1,43 +1,13 @@
 {
   "meta": {
-    "checkedAt": "2027-01-01T20:44:58.180Z",
-    "updatedAt": "2027-01-01T08:45:48.328Z",
+    "checkedAt": "2027-01-01T20:45:39.090Z",
+    "updatedAt": "2027-01-01T20:45:39.090Z",
     "baselineCreatedAt": "2026-09-07T01:24:11.468Z",
     "retentionDays": 30,
     "maxItems": 100
   },
   "baseline": {
     "schedule": {
-      "https://equal-love.jp/schedule/detail/12587": {
-        "hash": "4924f122b0b5c1218c74cab50e5ab4e9dc4ac0aec5d3c3dc347ee7db1f15274b",
-        "item": {
-          "title": "読売テレビ・日本テレビ系「上沼×サン...",
-          "date": "2027-01-01",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12587",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12106": {
-        "hash": "93295e24decc4bed7ba8ae02be9e1dc39b2bf67a0d779afa93355472c591252a",
-        "item": {
-          "title": "Artistspoken「イマフレラ...",
-          "date": "2027-01-01",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12106",
-          "category": "メディア"
-        }
-      },
-      "https://equal-love.jp/schedule/detail/12534": {
-        "hash": "8f792aa77a1135e8bd5d2b48b109252c76ef044bf933569f6460c04d51ff6576",
-        "item": {
-          "title": "ABCテレビ・テレビ朝日系「芸能人格...",
-          "date": "2027-01-01",
-          "time": "",
-          "url": "https://equal-love.jp/schedule/detail/12534",
-          "category": "メディア"
-        }
-      },
       "https://equal-love.jp/schedule/detail/12564": {
         "hash": "d0b095c351fbdfca3c1e00e0576a9526667f99aa0db81abc3c0d9cfcfb5afe28",
         "item": {
@@ -105,6 +75,36 @@
           "date": "2027-01-11",
           "time": "",
           "url": "https://equal-love.jp/schedule/detail/11966",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12108": {
+        "hash": "338048cb7c8ed9f82e4dbd133036c1f87f8a84be026eed053d8f5e983b6d3dcb",
+        "item": {
+          "title": "Artistspoken「イマフレラ...",
+          "date": "2027-01-15",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12108",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/12593": {
+        "hash": "fac016e3ce0581dff846cbce7e1214a34e68add2138e1d101cb1cd1c091e9b64",
+        "item": {
+          "title": "日本テレビ「嗚呼!!みんなの動物園」...",
+          "date": "2027-01-16",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/12593",
+          "category": "メディア"
+        }
+      },
+      "https://equal-love.jp/schedule/detail/11967": {
+        "hash": "bd380681832c5994b270c8deb4d1e8e1045e473567d1d0685c72d19a2df3a33b",
+        "item": {
+          "title": "ニッポン放送「＝LOVEのイコラフ」",
+          "date": "2027-01-18",
+          "time": "",
+          "url": "https://equal-love.jp/schedule/detail/11967",
           "category": "メディア"
         }
       }
@@ -499,6 +499,42 @@
     }
   },
   "history": [
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12108:338048cb7c8e",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T20:45:39.090Z",
+      "title": "Artistspoken「イマフレラ...",
+      "url": "https://equal-love.jp/schedule/detail/12108",
+      "date": "2027-01-15",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/12593:fac016e3ce05",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T20:45:39.090Z",
+      "title": "日本テレビ「嗚呼!!みんなの動物園」...",
+      "url": "https://equal-love.jp/schedule/detail/12593",
+      "date": "2027-01-16",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
+    {
+      "id": "schedule:added:https://equal-love.jp/schedule/detail/11967:bd380681832c",
+      "type": "schedule",
+      "action": "added",
+      "occurredAt": "2027-01-01T20:45:39.090Z",
+      "title": "ニッポン放送「＝LOVEのイコラフ」",
+      "url": "https://equal-love.jp/schedule/detail/11967",
+      "date": "2027-01-18",
+      "category": "メディア",
+      "memberNames": [],
+      "sourceName": ""
+    },
     {
       "id": "news:added:https://sp.equal-love.jp/news/detail/12599:6802b54f75d3",
       "type": "news",
@@ -1668,44 +1704,6 @@
       "url": "https://sp.equal-love.jp/news/detail/12550",
       "date": "2026-12-16",
       "category": "お知らせ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "news:added:https://sp.equal-love.jp/news/detail/12551:e48c53259519",
-      "type": "news",
-      "action": "added",
-      "occurredAt": "2026-12-16T08:44:41.920Z",
-      "title": "12月23日(水)発売 『＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」』 店舗購入者特典決定！",
-      "url": "https://sp.equal-love.jp/news/detail/12551",
-      "date": "2026-12-16",
-      "category": "お知らせ",
-      "memberNames": [],
-      "sourceName": ""
-    },
-    {
-      "id": "youtube:added:knjfNCFqTbI:6836c24b1a25",
-      "type": "youtube",
-      "action": "added",
-      "occurredAt": "2026-12-15T14:46:07.418Z",
-      "title": "ほぼ初めてカルディ、みりにゃは何を買う？【予算1万円】",
-      "url": "https://www.youtube.com/watch?v=knjfNCFqTbI",
-      "date": "2026-12-15T11:00:01Z",
-      "category": "",
-      "memberNames": [
-        "大谷 映美里"
-      ],
-      "sourceName": "大谷 映美里"
-    },
-    {
-      "id": "schedule:added:https://equal-love.jp/schedule/detail/12526:42135d860baf",
-      "type": "schedule",
-      "action": "added",
-      "occurredAt": "2026-12-15T02:44:14.710Z",
-      "title": "双葉社「EX大衆1・2月合併号」※大...",
-      "url": "https://equal-love.jp/schedule/detail/12526",
-      "date": "2026-12-15",
-      "category": "メディア",
       "memberNames": [],
       "sourceName": ""
     }

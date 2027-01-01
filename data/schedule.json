@@ -1,30 +1,9 @@
 {
   "meta": {
-    "checkedAt": "2027-01-01T14:44:28.029Z",
-    "updatedAt": "2027-01-01T02:46:09.235Z"
+    "checkedAt": "2027-01-01T20:45:38.931Z",
+    "updatedAt": "2027-01-01T20:45:38.931Z"
   },
   "schedule": [
-    {
-      "title": "読売テレビ・日本テレビ系「上沼×サン...",
-      "date": "2027-01-01",
-      "url": "https://equal-love.jp/schedule/detail/12587",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "Artistspoken「イマフレラ...",
-      "date": "2027-01-01",
-      "url": "https://equal-love.jp/schedule/detail/12106",
-      "category": "メディア",
-      "time": ""
-    },
-    {
-      "title": "ABCテレビ・テレビ朝日系「芸能人格...",
-      "date": "2027-01-01",
-      "url": "https://equal-love.jp/schedule/detail/12534",
-      "category": "メディア",
-      "time": ""
-    },
     {
       "title": "カンテレ・フジテレビ系「さんまのまん...",
       "date": "2027-01-02",
@@ -71,6 +50,27 @@
       "title": "ニッポン放送「＝LOVEのイコラフ」",
       "date": "2027-01-11",
       "url": "https://equal-love.jp/schedule/detail/11966",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "Artistspoken「イマフレラ...",
+      "date": "2027-01-15",
+      "url": "https://equal-love.jp/schedule/detail/12108",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "日本テレビ「嗚呼!!みんなの動物園」...",
+      "date": "2027-01-16",
+      "url": "https://equal-love.jp/schedule/detail/12593",
+      "category": "メディア",
+      "time": ""
+    },
+    {
+      "title": "ニッポン放送「＝LOVEのイコラフ」",
+      "date": "2027-01-18",
+      "url": "https://equal-love.jp/schedule/detail/11967",
       "category": "メディア",
       "time": ""
     }
